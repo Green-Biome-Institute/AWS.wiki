@@ -4,7 +4,7 @@ Contents:
 
 - [Introduction to Amazon Web Services (AWS)](https://github.com/Green-Biome-Institute/AWS/wiki/Introduction-to-Amazon-Web-Services-(AWS)) 
 - [Identity and Account Management (IAM) users and logging into the Green Biome Institute AWS account](https://github.com/Green-Biome-Institute/AWS/wiki/Identity-and-Account-Management-(IAM)-users-and-logging-into-the-Green-Biome-Institute-AWS-account)
-- Navigating the AWS website
+- [Navigating the AWS Website](https://github.com/Green-Biome-Institute/AWS/wiki/Logging-In-and-Navigating-the-AWS-website)
 - Creating a new S3 bucket
 - Uploading data into an S3 bucket
 - EC2 Instances
