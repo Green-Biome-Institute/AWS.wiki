@@ -3,10 +3,10 @@ Welcome to the AWS wiki!
 Contents:
 
 - [Introduction to Amazon Web Services (AWS)](https://github.com/Green-Biome-Institute/AWS/wiki/Introduction-to-Amazon-Web-Services-(AWS)) 
+- [Identity and Account Management (IAM) users and logging into the Green Biome Institute AWS account](https://github.com/Green-Biome-Institute/AWS/wiki/Identity-and-Account-Management-(IAM)-users-and-logging-into-the-Green-Biome-Institute-AWS-account)
 - Navigating the AWS website
-- IAM users within the Green Biome Institute AWS account
 - Creating a new S3 bucket
-  - Uploading data into an S3 bucket
+- Uploading data into an S3 bucket
 - EC2 Instances
   - (maybe) Creating a new instance, reviewing the existing instances
   - Connecting to an instance
