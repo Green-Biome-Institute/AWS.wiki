@@ -2,7 +2,7 @@ Welcome to the AWS wiki!
 
 Contents:
 
-- Introduction to Amazon Web Services (AWS)
+- [Introduction to Amazon Web Services (AWS)](https://github.com/Green-Biome-Institute/AWS/wiki/Introduction-to-Amazon-Web-Services-(AWS)) 
 - Navigating the AWS website
 - IAM users within the Green Biome Institute AWS account
 - Creating a new S3 bucket
