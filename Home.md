@@ -18,4 +18,4 @@ Contents:
 - Final Checks
   - Deleting the S3 bucket
   - Stopping the instance
- - Making sure nothing is running/being paid for
+  - Making sure nothing is running/being paid for
