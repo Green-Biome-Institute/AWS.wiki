@@ -58,9 +58,14 @@ Finally, to delete a bucket itself, it must be empty of all objects, then you ca
 
 
 
+***
+
 
 More information:
 https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html
+
 https://docs.aws.amazon.com/cli/latest/userguide/cli-services-s3-commands.html
+
 https://www.sqlshack.com/learn-aws-cli-interact-with-aws-s3-buckets-using-aws-cli/
+
 https://www.youtube.com/watch?v=NHAuCWIHevk
