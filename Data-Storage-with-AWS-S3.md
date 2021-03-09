@@ -31,11 +31,11 @@ Now, interacting with S3 using the command line. In order to interface from the 
 
 To create a new bucket:
 
-`aws s3 mb s3://[bucket-name]`
+`aws s3 mb s3://[bucket-name]  --region [region-name]`
 
-For example to create the bucket my-first-bucket the command would be:
+For example to create the bucket my-first-bucket in the us-west-1 region, the command would be:
 
-`aws s3 mb s3://my-first-bucket`
+`aws s3 mb s3://my-first-bucket --region us-west-1`
 
 Where [bucket-name] is the name of the bucket you want to create, which still must follow the naming rules from (3) above.
 
@@ -51,6 +51,9 @@ To delete a file from your bucket:
 
 `aws s3 rm s3://[bucket-name]/[path-to-file-you-want-to-delete]/[filename.filetype]`
 
+Finally, to delete a bucket itself, it must be empty of all objects, then you can use:
+
+`aws s3 rb s3://[bucket-name]`
 
 
 
