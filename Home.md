@@ -12,7 +12,7 @@ Contents:
 - Key tags
   - Organization
   - Cost allocation
-- [Key tags](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances)
+- [AWS Elastic Cloud Computing (EC2) Instances](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances)
   - (maybe) Creating a new instance, reviewing the existing instances
   - Connecting to an instance
     - EC2 Connect
