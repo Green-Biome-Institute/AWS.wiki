@@ -1,0 +1,62 @@
+**Elastic Cloud Computing (EC2) Instances**
+
+Alright! We’ve made it to the good stuff. Elastic Cloud Computing, or EC2, is the cerebral cortex of our bioinformatics pipeline. EC2 instances are effectively private virtual computers where you can customize your CPU, memory, storage, networking, and security capacity. You can customize these instances yourself or build off of existing instances, called Amazon Machine Images, or AMIs. AMIs are simply instances that have already been set up with an operating system (like Linux) and any software that that AMI would need to host a specific service. For our purposes, there will most likely be pre-set up instances that the software that we aim to use to do genome assembly. This means all you will have to do is log in, upload data (and know how to access it), and run the assembly software!
+
+Here, I’ll briefly go over creating EC2 instances, assigning the correct permissions (or checking that a pre-made instance already has them), connecting to the instance, uploading software to the instance (if needed), running software on an instance, interfacing with data stored in S3, and downloading the results to your local computer/data storage location afterwards.
+
+_Creating new EC2 instances_
+
+Sign into the AWS website using your IAM role and search EC2 in the search bar at the top of the page. An option for EC2 with the description “Virtual Servers in the Cloud” will pop up, click on that and it will take you to the EC2 dashboard. This is where you can find all the information about instances that are running on the GBI AWS account. In the future there will be instances already created for you to run specific softwares, so these instructions will only be for if you have to create a new instance with specific configurations. 
+
+1. On the left sidebar, under the dropdown menu “Instances” click on “Instances. 
+2. At the top right, click on the orange button labelled “Launch instances.”
+3. Select “Amazon Linux 2 AMI (HVM), SSD Volume Type,” which should be the first option.
+4. Choose the instance type that reflects the needs of your computation and then select “Next: Configure Instance Details.”
+5. Your data is stored in S3 and not in the instance, so you only need as much memory as the software needs to run. Select “Next: Add Tags.”
+6. Here you add several keytags to associate the instance to yourself, your project, and to track its costs. The three keys you should add are:
+6a. User : [your name]
+6b. Project : [description of what you will be doing on the instance, for example “assembly of Adensiflora”]
+6c. The cost allocation tags given to you
+7. For the security group, currently we will allow access from anywhere, so simply click “Review and Launch.” In the future we will set up a security protocol that only allows traffic from university-related resources/people. Click “Review and launch.”
+8. Now click “Launch” to launch the instance.
+9. This will open up a window to select key pairs. There is a public and a private keypair. The public keypair is stored by AWS  and the private keypair is stored by the user. Key pairs are used as credentials to log into your account. Before starting the instance, you will need to download this keypair and store it in a folder that you know the path to. 
+10. Your instance will now start up and you can go back to the EC2 Instances dashboard to check its status. It may take a few minutes to load. 
+
+_To create an EC2 Instance from an existing AMI_
+
+This will be the way you most likely create EC2 instances. As mentioned above, Amazon Machine Images, or AMIs, are templates for creating EC2 images. To create an EC2 instance from an existing AMI, go to the EC2 dashboard and select “Launch instance,” like you would from the directions to create a custom EC2 instance. Then, on the left sidebar, select “My AMIs.” From here, select the size of the instance you will need for the computation, and click “Review and Launch.” 
+
+_Connecting to an instance_
+
+Let’s SSH connect to your EC2 instance to do computing! 
+
+Go to the EC2 dashboard and then into the Instances dashboard by selecting Instances on the left-hand sidebar. Check your instance status and make sure it’s running.
+Get the ID of the instance. It will look something like: _i-068defc9b3515fe33_
+Get the public DNS name of the instance. It will change occasionally, so if you are logging in for a second time (or later) and it is not working, you should check to make sure this is correct again. It will look like this: _ec2-54-67-42-117.us-west-1.compute.amazonaws.com_
+Get the user name for your instance. This is the first column of the instances dashboard.
+Enable inbound SSH traffic from your IP address to your instance. This will most likely already be set when we created the instance, but if you are not allowed to SSH in this is something to check. The security group must allow SSH access from your computer (this is why we currently have it set to allow access from anywhere (that has the key pairs).
+Locate the private key. I have this secure in a folder on my desktop. In terminal, using cd, navigate into the folder containing your keypairs and press pwd. This gives you the path to the current folder. Next copy the keypair file name and add it to this path. For example: _/Users/flintmitchell/Desktop/AWS/instance-test/flints-keypair.pem_
+Set the permissions of your private key. If you will use an SSH client on a macOS or Linux computer to connect to your Linux instance, use the following command to set the permissions of your private key file so that only you can read it. ‘chmod’ is a command that sets the permissions for read, write, and execute for users trying to access it. If you do not set these permissions, then you cannot connect to your instance using this key pair.
+
+	`chmod 400 my-key-pair.pem`
+
+Where ‘_my-key-pair.pem_’ is the unique key pair filename. Mine here is flints-keypair.pem. So for me it would be `chmod 400 flints-keypair.pem`.
+
+Install an SSH client on your local computer as needed. Your Linux systems most likely already have this installed.
+Now, in a terminal window, use the ssh command to connect to the instance:
+
+	`ssh -i /path/my-key-pair.pem ec2-user@my-instance-public-dns-name`
+
+For example a test instance for me might look like:
+	`ssh -i /Users/flintmitchell/Desktop/AWS/instance-test/flints-keypair.pem ec2-user@ec2-54-67-42-117.us-west-1.compute.amazonaws.com`
+
+
+
+***
+
+
+More information:
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html
+https://docs.aws.amazon.com/cli/latest/userguide/cli-services-s3-commands.html
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connection-prereqs.html
+
