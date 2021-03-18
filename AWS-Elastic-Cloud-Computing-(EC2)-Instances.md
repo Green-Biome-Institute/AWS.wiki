@@ -14,9 +14,9 @@ Sign into the AWS website using your IAM role and search EC2 in the search bar a
 4. Choose the instance type that reflects the needs of your computation and then select “Next: Configure Instance Details.”
 5. Your data is stored in S3 and not in the instance, so you only need as much memory as the software needs to run. Select “Next: Add Tags.”
 6. Here you add several keytags to associate the instance to yourself, your project, and to track its costs. The three keys you should add are:
-6a. User : [your name]
-6b. Project : [description of what you will be doing on the instance, for example “assembly of Adensiflora”]
-6c. The cost allocation tags given to you
+-  User : [your name]
+-  Project : [description of what you will be doing on the instance, for example “assembly of Adensiflora”]
+-  The cost allocation tags given to you
 7. For the security group, currently we will allow access from anywhere, so simply click “Review and Launch.” In the future we will set up a security protocol that only allows traffic from university-related resources/people. Click “Review and launch.”
 8. Now click “Launch” to launch the instance.
 9. This will open up a window to select key pairs. There is a public and a private keypair. The public keypair is stored by AWS  and the private keypair is stored by the user. Key pairs are used as credentials to log into your account. Before starting the instance, you will need to download this keypair and store it in a folder that you know the path to. 
@@ -30,20 +30,15 @@ _Connecting to an instance_
 
 Let’s SSH connect to your EC2 instance to do computing! 
 
-Go to the EC2 dashboard and then into the Instances dashboard by selecting Instances on the left-hand sidebar. Check your instance status and make sure it’s running.
-Get the ID of the instance. It will look something like: _i-068defc9b3515fe33_
-Get the public DNS name of the instance. It will change occasionally, so if you are logging in for a second time (or later) and it is not working, you should check to make sure this is correct again. It will look like this: _ec2-54-67-42-117.us-west-1.compute.amazonaws.com_
-Get the user name for your instance. This is the first column of the instances dashboard.
-Enable inbound SSH traffic from your IP address to your instance. This will most likely already be set when we created the instance, but if you are not allowed to SSH in this is something to check. The security group must allow SSH access from your computer (this is why we currently have it set to allow access from anywhere (that has the key pairs).
-Locate the private key. I have this secure in a folder on my desktop. In terminal, using cd, navigate into the folder containing your keypairs and press pwd. This gives you the path to the current folder. Next copy the keypair file name and add it to this path. For example: _/Users/flintmitchell/Desktop/AWS/instance-test/flints-keypair.pem_
-Set the permissions of your private key. If you will use an SSH client on a macOS or Linux computer to connect to your Linux instance, use the following command to set the permissions of your private key file so that only you can read it. ‘chmod’ is a command that sets the permissions for read, write, and execute for users trying to access it. If you do not set these permissions, then you cannot connect to your instance using this key pair.
-
-	`chmod 400 my-key-pair.pem`
-
-Where ‘_my-key-pair.pem_’ is the unique key pair filename. Mine here is flints-keypair.pem. So for me it would be `chmod 400 flints-keypair.pem`.
-
-Install an SSH client on your local computer as needed. Your Linux systems most likely already have this installed.
-Now, in a terminal window, use the ssh command to connect to the instance:
+1. Go to the EC2 dashboard and then into the Instances dashboard by selecting Instances on the left-hand sidebar. Check your instance status and make sure it’s running.
+2. Get the ID of the instance. It will look something like: _i-068defc9b3515fe33_
+3. Get the public DNS name of the instance. It will change occasionally, so if you are logging in for a second time (or later) and it is not working, you should check to make sure this is correct again. It will look like this: _ec2-54-67-42-117.us-west-1.compute.amazonaws.com_
+4. Get the user name for your instance. This is the first column of the instances dashboard.
+5. Enable inbound SSH traffic from your IP address to your instance. This will most likely already be set when we created the instance, but if you are not allowed to SSH in this is something to check. The security group must allow SSH access from your computer (this is why we currently have it set to allow access from anywhere (that has the key pairs).
+6. Locate the private key. I have this secure in a folder on my desktop. In terminal, using cd, navigate into the folder containing your keypairs and press pwd. This gives you the path to the current folder. Next copy the keypair file name and add it to this path. For example: _/Users/flintmitchell/Desktop/AWS/instance-test/flints-keypair.pem_
+7. Set the permissions of your private key. If you will use an SSH client on a macOS or Linux computer to connect to your Linux instance, use the following command to set the permissions of your private key file so that only you can read it. ‘chmod’ is a command that sets the permissions for read, write, and execute for users trying to access it. If you do not set these permissions, then you cannot connect to your instance using this key pair.`chmod 400 my-key-pair.pem`Where ‘_my-key-pair.pem_’ is the unique key pair filename. Mine here is flints-keypair.pem. So for me it would be `chmod 400 flints-keypair.pem`.
+8. Install an SSH client on your local computer as needed. Your Linux systems most likely already have this installed.
+9. Now, in a terminal window, use the ssh command to connect to the instance:
 
 	`ssh -i /path/my-key-pair.pem ec2-user@my-instance-public-dns-name`
 
