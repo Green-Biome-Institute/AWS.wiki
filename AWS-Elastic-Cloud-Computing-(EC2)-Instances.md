@@ -49,7 +49,17 @@ Where ‘_my-key-pair.pem_’ is your unique key pair filename. For example, one
 For example a test instance for me might look like:
 	`ssh -i /Users/flintmitchell/Desktop/AWS/instance-test/flints-keypair.pem ec2-user@ec2-54-67-42-117.us-west-1.compute.amazonaws.com`
 
+Make sure that the 'ssh -i' is all in lowercase. Also if you are creating an instance that is not Linux or Linux 2, you must replace 'ec2-user' with one of the following:
 
+`For Amazon Linux 2 or the Amazon Linux AMI, the user name is ec2-user.`
+`For a CentOS AMI, the user name is centos.`
+`For a Debian AMI, the user name is admin.`
+`For a Fedora AMI, the user name is ec2-user or fedora.`
+`For a RHEL AMI, the user name is ec2-user or root.`
+`For a SUSE AMI, the user name is ec2-user or root.`
+`For an Ubuntu AMI, the user name is ubuntu.`
+`Otherwise, if ec2-user and root don't work, check with the AMI provider.`
+from [https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#TroubleshootingInstancesConnectingMindTerm](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#TroubleshootingInstancesConnectingMindTerm)
 
 ***
 
