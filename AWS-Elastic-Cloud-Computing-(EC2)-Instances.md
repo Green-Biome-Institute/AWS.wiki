@@ -59,7 +59,7 @@ For an Ubuntu AMI, the user name is `ubuntu.`
 
 from [https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#TroubleshootingInstancesConnectingMindTerm](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#TroubleshootingInstancesConnectingMindTerm)
 
-For copying data from your computer to the EC2 instance or vice versa, you can use the `scp` command. 
+_For copying data from your computer to the EC2 instance or vice versa, you can use the `scp` command. _
 
 `scp -i /path/my-key-pair.pem /local_path/file.filename ec2-user@my-instance-public-dns-name.compute-1.amazonaws.com:ec2_path/destination`
 
