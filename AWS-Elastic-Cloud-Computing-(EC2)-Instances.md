@@ -12,7 +12,7 @@ Sign into the AWS website using your IAM role and search EC2 in the search bar a
 2. At the top right, click on the orange button labelled “Launch instances.”
 3. Select “Amazon Linux 2 AMI (HVM), SSD Volume Type,” which should be the first option.
 4. Choose the instance type that reflects the needs of your computation and then select “Next: Configure Instance Details.”
-5. Your data is stored in S3 and not in the instance, so you only need as much memory as the software needs to run. Select “Next: Add Tags.”
+5. EBS volumes are your hard drive. You will need enough storage to hold you operating system and any software that is required (usually under several GB, the sequencing data you have to be assembled, and any room required by the assembler software itself. This will be optimized as we gain more experience, but for now we will be assuming that a repetitive plant genome ~1GB long will require 2 TB of storage for the assembler to run. 1 TB of EBS storage costs $80/month (and therefore ~$2.75 per TB/day or $5.50 per 2TB/day). Once you stop using the instance, if you do not terminate it and unmount the storage, even if you are not doing anything with it, it will continue to accrue costs. [Remember after the assembly to terminate this instance, unmounting this storage so it no longer gets paid for](https://github.com/Green-Biome-Institute/AWS/wiki/Finishing-up-after-an-assembly)! Select “Next: Add Tags.”
 6. Here you add several keytags to associate the instance to yourself, your project, and to track its costs. The three keys you should add are:
 -  User : [your name]
 -  Project : [description of what you will be doing on the instance, for example “assembly of Adensiflora”]
