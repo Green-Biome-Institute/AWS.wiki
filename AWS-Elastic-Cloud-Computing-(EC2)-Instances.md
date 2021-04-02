@@ -47,7 +47,7 @@ Where `my-key-pair.pem` is your unique key pair filename. For example, one of my
 	`ssh -i /path/my-key-pair.pem ec2-user@my-instance-public-dns-name`
 
 For example a test instance for me might look like:
-	`ssh -i /Users/flintmitchell/Desktop/AWS/instance-test/flints-keypair.pem ec2-user@ec2-54-67-42-117.us-west-1.compute.amazonaws.com`
+	`ssh -i /Users/flintmitchell/Desktop/AWS/keypairs/flints-keypair.pem ec2-user@ec2-54-67-42-117.us-west-1.compute.amazonaws.com`
 
 Make sure that the `ssh -i` is all in lowercase. Also if you are creating an instance that is not Linux or Linux 2, you must replace `ec2-user` with one of the following:
 
@@ -55,12 +55,17 @@ For Amazon Linux 2 or the Amazon Linux AMI, the user name is `ec2-user`.
 For a CentOS AMI, the user name is `centos`.
 For a Debian AMI, the user name is `admin`.
 For a Fedora AMI, the user name is `ec2-user` or `fedora`.
-For a RHEL AMI, the user name is `ec2-user` or `root`.
-For a SUSE AMI, the user name is `ec2-user` or `root`.
 For an Ubuntu AMI, the user name is `ubuntu.`
 
-
 from [https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#TroubleshootingInstancesConnectingMindTerm](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#TroubleshootingInstancesConnectingMindTerm)
+
+For copying data from your computer to the EC2 instance or vice versa, you can use the `scp` command. 
+
+`scp -i /path/my-key-pair.pem /local_path/file.filename ec2-user@my-instance-public-dns-name.compute-1.amazonaws.com:ec2_path/destination`
+
+for example, copying the text file `sequencing_data_XY.txt` from the `desktop` of my local computer to the to the `home` of an ec2 instance running Ubuntu using the keypair `flints-keypair.pem` for me would look like:
+
+`scp -i /Users/flintmitchell/Desktop/AWS/keypairs/flints-keypair.pem /Users/flintmitchell/Desktop/sequencing_data_XY.txt ubuntu@ec2-54-67-42-117.us-west-1.compute.amazonaws.com:~/`
 
 ***
 
@@ -69,4 +74,4 @@ More information:
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html
 https://docs.aws.amazon.com/cli/latest/userguide/cli-services-s3-commands.html
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connection-prereqs.html
-
+https://dearsikandarkhan.medium.com/files-copying-between-aws-ec2-and-local-d07ed205eefa
