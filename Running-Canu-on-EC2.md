@@ -8,7 +8,7 @@ If starting a brand new instance without Canu and its dependencies uploaded alre
 
 1. Start Ubuntu Instance
 2. Log in through terminal: `ssh -i /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com`
-  - ex. `ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com`
+  - example: `ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com`
 3. Upgrade apt-get: `sudo apt-get update`
 4. Install Canu dependencies
   - GCC-7 or newer: `sudo apt-get install -y gcc-7`
