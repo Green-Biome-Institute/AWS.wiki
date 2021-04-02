@@ -5,10 +5,6 @@ Contents:
 - [Introduction to Amazon Web Services (AWS)](https://github.com/Green-Biome-Institute/AWS/wiki/Introduction-to-Amazon-Web-Services-(AWS)) 
 - [Identity and Account Management (IAM) users and logging into the Green Biome Institute AWS account](https://github.com/Green-Biome-Institute/AWS/wiki/Identity-and-Account-Management-(IAM)-users-and-logging-into-the-Green-Biome-Institute-AWS-account)
 - [Navigating the AWS Website](https://github.com/Green-Biome-Institute/AWS/wiki/Logging-In-and-Navigating-the-AWS-website)
-- [Data Storage with AWS S3](https://github.com/Green-Biome-Institute/AWS/wiki/Data-Storage-with-AWS-S3)
-  - Creating S3 buckets
-  - Uploading data
-  - CLI commands
 - Key tags
   - Organization
   - Cost allocation
@@ -21,6 +17,10 @@ Contents:
   - Running Software in an AWS Instance
   - Connecting to the S3 bucket with the relevant data
   - Where to find/download the results
+- [Data Storage with AWS S3](https://github.com/Green-Biome-Institute/AWS/wiki/Data-Storage-with-AWS-S3)
+  - Creating S3 buckets
+  - Uploading data
+  - CLI commands
 - Genome Assembly!
   - [Canu](https://github.com/Green-Biome-Institute/AWS/wiki/Running-Canu-on-EC2)
 - [Final Checks](https://github.com/Green-Biome-Institute/AWS/wiki/Finishing-up-after-an-assembly)
