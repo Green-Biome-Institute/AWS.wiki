@@ -24,7 +24,10 @@ Sign into the AWS website using your IAM role and search EC2 in the search bar a
 
 _To create an EC2 Instance from an existing AMI_
 
-This will be the way you most likely create EC2 instances. As mentioned above, Amazon Machine Images, or AMIs, are templates for creating EC2 images. To create an EC2 instance from an existing AMI, go to the EC2 dashboard and select `Launch instance`, like you would from the directions to create a custom EC2 instance. Then, on the left sidebar, select “My AMIs.” From here, select the size of the instance you will need for the computation, and click `Review and Launch`. 
+This is how you will be creating instances with preloaded assembly software. As mentioned above, Amazon Machine Images, or AMIs, are templates for creating EC2 images. To create an EC2 instance from an existing AMI, go to the EC2 dashboard and select `Launch instance`, like you would from the directions to create a custom EC2 instance. Then, on the left sidebar, select “My AMIs.” From here, select the size of the instance you will need for the computation, and click `Review and Launch`. 
+
+Some of our current custom GBI AMIs:
+To use Canu: select launch template ID lt-06ba08a8d5c943832 and launch template name GBI_CanuAssembler_Ubuntu_Arm_r6g.xlarge
 
 _Connecting to an instance_
 
