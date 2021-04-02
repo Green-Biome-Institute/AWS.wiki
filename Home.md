@@ -21,6 +21,8 @@ Contents:
   - Running Software in an AWS Instance
   - Connecting to the S3 bucket with the relevant data
   - Where to find/download the results
+- Genome Assembly!
+  - [Canu](https://github.com/Green-Biome-Institute/AWS/wiki/Running-Canu-on-EC2)
 - Final Checks
   - Deleting the S3 bucket
   - Stopping the instance
