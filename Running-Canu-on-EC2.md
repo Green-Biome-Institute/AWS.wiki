@@ -7,19 +7,23 @@ _If you are using an instance that is already assembled to run Canu, start at st
 If starting a brand new instance without Canu and its dependencies uploaded already, go the [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances) to build and launch the new instance, then follow all of these steps: 
 
 1. Start Ubuntu Instance
-2. Log in through terminal: `ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com`
+2. Log in through terminal: `ssh -i /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com`
+  - ex. `ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com`
 3. Upgrade apt-get: `sudo apt-get update`
 4. Install Canu dependencies
-- GCC-7 or newer: `sudo apt-get install -y gcc-7`
-- Check that you have perl 5.12 or newer downloaded: `perl -v`
-- Install java SE 8: `sudo apt install openjdk-8-jre-headless`
-- Install gnuplot 5.2: `sudo apt install gnuplot`
+  - GCC-7 or newer: `sudo apt-get install -y gcc-7`
+  - Check that you have perl 5.12 or newer downloaded: `perl -v`
+  - Install java SE 8: `sudo apt install openjdk-8-jre-headless`
+  - Install gnuplot 5.2: `sudo apt install gnuplot`
 5. Download Canu itself: `sudo apt install canu`
 6. Download awscli to gain access to S3 storage buckets: `sudo apt install awscli`
-7. Make a folder to organize your data and the results that will come from the assembly: `mkdir my_genome_assembly`
-8. Copy the data to this new folder
-- From the S3 storage bucket to this data folder: `aws s3 cp s3://lambda-phage-data-from-randy/lambda_26620_read_11_ch_126d.fast5 .`
-- From your local computer using scp: `scp -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem local_path_to_data_files/sequencing_files.fastq ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com:~/my_genome_assembly`
+7. Make a folder to organize your data and the results that will come from the assembly: `mkdir data_folder_name`
+  - example: `mkdir my_genome_assembly`
+8. Copy the data to this new folder 
+  - From the S3 storage bucket to this data folder: `aws s3 cp s3://path/to/S3/data /path/to/ec2/data_folder_name`
+    - example: `aws s3 cp s3://lambda-phage-data-from-randy/lambda_26620_read_11_ch_126d.fast5 ~/my_genome_assembly`
+  - From your local computer using scp: `scp -i /path/to/keypairs/keypair.pem local/path/to/data/filename.fastq ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/data_folder_name`
+    - example: `scp -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem local_path_to_data_files/sequencing_files.fastq ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com:~/my_genome_assembly`
 9. Assemble your genome with Canu! Here's an example for oxford nanopore data of Lambda Phage: `canu -p lambda -d lambda-phage-ont genomesize=.485m -nanopore-raw lambda_26620_read_11_ch_126d.fast5`
 
 I will be updating this page with more information on how Canu actually works and the parameters that we can change to optimize our assemblies. For now, if you would like more information, check out the Canu documentation and github. They have a lot of great, pretty clear information: 
