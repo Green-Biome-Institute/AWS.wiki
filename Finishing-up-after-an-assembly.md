@@ -16,3 +16,8 @@ Since EBS volumes are mounted locally to these EC2 instances (they are like your
 To check how much storage you are using on an instance, use `df -H`. The `Size` of `/dev/root` should be approximately the size of the EBS volumes attached, and the `Avail` column will show you how much of that memory is not currently being used. 
 
 Lastly to delete an S3 bucket or an object within it, check out the instructions [here](https://github.com/Green-Biome-Institute/AWS/wiki/Data-Storage-with-AWS-S3).
+
+
+***
+
+https://www.binarytides.com/linux-commands-hardware-info/
