@@ -8,23 +8,23 @@ _Creating new EC2 instances_
 
 Sign into the AWS website using your IAM role and search EC2 in the search bar at the top of the page. An option for EC2 with the description “Virtual Servers in the Cloud” will pop up, click on that and it will take you to the EC2 dashboard. This is where you can find all the information about instances that are running on the GBI AWS account. In the future there will be instances already created for you to run specific softwares, so these instructions will only be for if you have to create a new instance with specific configurations. 
 
-1. On the left sidebar, under the dropdown menu “Instances” click on “Instances. 
-2. At the top right, click on the orange button labelled “Launch instances.”
-3. Select “Amazon Linux 2 AMI (HVM), SSD Volume Type,” which should be the first option.
-4. Choose the instance type that reflects the needs of your computation and then select “Next: Configure Instance Details.”
+1. On the left sidebar, under the dropdown menu `Instances` click on `Instances`. 
+2. At the top right, click on the orange button labelled `Launch instances`.
+3. Select `Ubuntu Server 20.04 LTS (HVM), SSD Volume Type`, using `64-bit (Arm)` which should be the first option.
+4. Choose the instance type that reflects the needs of your computation and then select `Next: Configure Instance Details`.
 5. EBS volumes are your hard drive. You will need enough storage to store the operating system and any software that is required (usually under several GB), the sequencing data you have to be assembled, and any room required by the assembler software itself. This will be optimized as we gain more experience, but for now we will be assuming that a repetitive plant genome ~1GB long will require 2 TB of storage for the assembler to run. 1 TB of EBS storage costs $80/month (and therefore ~$2.75 per TB/day or $5.50 per 2TB/day). Once you stop using the instance, if you do not terminate it and unmount the storage, even if you are not doing anything with it, it will continue to accrue costs. [Remember after the assembly to terminate this instance, unmounting this storage so it no longer gets paid for](https://github.com/Green-Biome-Institute/AWS/wiki/Finishing-up-after-an-assembly)! Select “Next: Add Tags.”
 6. Here you add several keytags to associate the instance to yourself, your project, and to track its costs. The three keys you should add are:
--  User : [your name]
--  Project : [description of what you will be doing on the instance, for example “assembly of Adensiflora”]
+-  `User : [your name]`
+-  `Project : [description of what you will be doing on the instance, for example “assembly of Adensiflora”]`
 -  The cost allocation tags given to you
-7. For the security group, currently we will allow access from anywhere, so simply click “Review and Launch.” In the future we will set up a security protocol that only allows traffic from university-related resources/people. Click “Review and launch.”
-8. Now click “Launch” to launch the instance.
-9. This will open up a window to select key pairs. There is a public and a private keypair. The public keypair is stored by AWS  and the private keypair is stored by the user. Key pairs are used as credentials to log into your account. Before starting the instance, you will need to download this keypair and store it in a folder that you know the path to. 
+7. For the security group, currently we will allow access from anywhere, so simply click `Review and Launch`. In the future we will set up a security protocol that only allows traffic from university-related resources/people.
+8. Now click `Launch` to launch the instance.
+9. This will open up a window to select key pairs. There is a public and a private keypair. The public keypair is stored by AWS  and the private keypair is stored by the user. Key pairs are used as credentials to log into your account. Before starting the instance, you will need to download this keypair and store it in a folder that you know the path to. Give it a unique name and download it before continuing.
 10. Your instance will now start up and you can go back to the EC2 Instances dashboard to check its status. It may take a few minutes to load. 
 
 _To create an EC2 Instance from an existing AMI_
 
-This will be the way you most likely create EC2 instances. As mentioned above, Amazon Machine Images, or AMIs, are templates for creating EC2 images. To create an EC2 instance from an existing AMI, go to the EC2 dashboard and select “Launch instance,” like you would from the directions to create a custom EC2 instance. Then, on the left sidebar, select “My AMIs.” From here, select the size of the instance you will need for the computation, and click “Review and Launch.” 
+This will be the way you most likely create EC2 instances. As mentioned above, Amazon Machine Images, or AMIs, are templates for creating EC2 images. To create an EC2 instance from an existing AMI, go to the EC2 dashboard and select `Launch instance`, like you would from the directions to create a custom EC2 instance. Then, on the left sidebar, select “My AMIs.” From here, select the size of the instance you will need for the computation, and click `Review and Launch`. 
 
 _Connecting to an instance_
 
