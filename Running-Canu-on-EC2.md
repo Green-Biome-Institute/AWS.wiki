@@ -1,0 +1,67 @@
+This page will help you if you would like to run Canu to assemble a genome in AWS.
+
+**Canu on Ubuntu**
+
+If starting a brand new instance without Canu and its dependencies uploaded already, go through all of the following steps. _If you are on an instance that is already assembled to run Canu, start at step 7_:
+
+1. Start Ubuntu Instance
+2. Log in through terminal: `ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com`
+3. Upgrade apt-get: `sudo apt-get update`
+4. Install Canu dependencies
+- GCC-7 or newer: `sudo apt-get install -y gcc-7`
+- Check that you have perl 5.12 or newer downloaded: `perl -v`
+- Install java SE 8: `sudo apt install openjdk-8-jre-headless`
+- Install gnuplot 5.2: `sudo apt install gnuplot`
+5. Download Canu itself: `sudo apt install canu`
+6. Download awscli to gain access to S3 storage buckets: `sudo apt install awscli`
+7. Make a folder to organize your data and the results that will come from the assembly: `mkdir my_genome_assembly`
+8. Copy the data to this new folder
+- From the S3 storage bucket to this data folder: `aws s3 cp s3://lambda-phage-data-from-randy/lambda_26620_read_11_ch_126d.fast5 .`
+- From your local computer using scp: `scp -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem local_path_to_data_files/sequencing_files.fastq ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com:~/my_genome_assembly`
+9. Assemble your genome with Canu! Here's an example for oxford nanopore data of Lambda Phage: `canu -p lambda -d lambda-phage-ont genomesize=.485m -nanopore-raw lambda_26620_read_11_ch_126d.fast5`
+
+I will be updating this page with more information on how Canu actually works and the parameters that we can change to optimize our assemblies. For now, if you would like more information, check out the Canu documentation and github. They have a lot of great, pretty clear information: 
+[https://canu.readthedocs.io/en/latest/tutorial.html#outputs](https://canu.readthedocs.io/en/latest/tutorial.html#outputs) 
+[https://github.com/marbl/canu](https://github.com/marbl/canu)
+
+
+***
+
+
+Resources for the above steps that may help you:
+
+[https://github.com/marbl/canu/releases](https://github.com/marbl/canu/releases)
+
+Canu quick start
+[https://canu.readthedocs.io/en/latest/quick-start.html](https://canu.readthedocs.io/en/latest/quick-start.html)
+
+Apt-get (pre-installed on Ubuntu)
+[https://help.ubuntu.com/community/AptGet/Howto](https://help.ubuntu.com/community/AptGet/Howto)
+
+Install gcc
+[https://askubuntu.com/questions/859256/how-to-install-gcc-7-or-clang-4-0](https://askubuntu.com/questions/859256/how-to-install-gcc-7-or-clang-4-0)
+`apt-get install -y gcc-7`
+
+Check if perl is installed
+[https://www.perl.org/get.html#unix_like](https://www.perl.org/get.html#unix_like)
+`perl -v`
+
+Install java SE 8
+[https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-18-04](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-18-04)
+`java -version`
+`sudo apt install openjdk-8-jre-headless`
+
+Install gnuplot
+[https://www.howtoinstall.me/ubuntu/18-04/gnuplot/](https://www.howtoinstall.me/ubuntu/18-04/gnuplot/)
+`sudo apt install gnuplot`
+Since gnuplot takes quite a bit of storage (almost a GB), there is the possibility of not downloading it in order to save some room in the mounted EBS volumes. It's relatively inconsequential (1GB/month = $0.08), but a possibility if we are running lots of instances. The results, once taken off the cloud after assembly can be graphed on a local computer.
+
+Download canu
+`sudo apt install canu`
+
+Download awscli so I can use S3 buckets
+`sudo apt install awscli`
+
+Number of cores = number of threads
+[https://forums.aws.amazon.com/thread.jspa?threadID=25011](https://forums.aws.amazon.com/thread.jspa?threadID=25011)
+
