@@ -24,6 +24,6 @@ Contents:
 - Genome Assembly!
   - [Canu](https://github.com/Green-Biome-Institute/AWS/wiki/Running-Canu-on-EC2)
 - [Final Checks](https://github.com/Green-Biome-Institute/AWS/wiki/Finishing-up-after-an-assembly)
-  - Deleting the S3 bucket
-  - Stopping the instance
+  - Stopping instances and unmounting storage
+  - Deleting S3 buckets
   - Making sure nothing is running/being paid for
