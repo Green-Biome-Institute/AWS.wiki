@@ -5,7 +5,8 @@ This page will help you if you would like to run Flye to assemble a genome in AW
 _Note: Flye runs using Anaconda. One a Linux-based OS, we need to use an ‘x86’ system, since Anaconda is not supported on ARM processors (at least not for our purposes). _
 
 _If you are using an instance that is already assembled to run Flye, start at step 7._
-(04/06/21) The current custom EC2 Flye AMI for GBI has the ID `__________` and name `GBI_FlyeAssembler_Ubuntu_x86_r5.xlarge`. To create an instance from this, follow the instructions on the [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances).
+(04/06/21) The current custom EC2 Flye AMI for GBI has the ID `	
+ami-0aac70556c389dab1` and name `GBI_FlyeAssembler_Ubuntu_x86_r5.xlarge`. To create an instance from this, follow the instructions on the [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances).
 
 If starting a brand new instance without Flye and its dependencies uploaded already, go the [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances) to build and launch the new instance, then follow all of these steps:
 1. Start Ubuntu Instance with a 64-bit (x86) processor.
@@ -24,7 +25,8 @@ If starting a brand new instance without Flye and its dependencies uploaded alre
   - `bash Miniconda3-latest-Linux-x86_64.sh`
   - Enter ‘yes’ for the default settings.
   - Remove the miniconda installer file: `rm Miniconda3-latest-Linux-x86_64.sh`
-  - `conda init bash`
+  - Enter a shell by typing: `bash`
+  - Initialize conda (this sets the correct PATH for your conda environment): `conda init bash`
   - `source ~/.bashrc`
   - Update conda: `conda update --name base conda --yes`
 5. Install Flye
