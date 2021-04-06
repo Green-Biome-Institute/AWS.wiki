@@ -13,6 +13,7 @@ If starting a brand new instance without Flye and its dependencies uploaded alre
   - example: `ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com`
 3. Before, downloading Flye build dependencies on the instance:
   - Update apt: `sudo apt update`
+  - Upgrade apt: `sudo apt upgrade`
   - Install gcc: `sudo apt install gcc`
   - Install G++: `sudo apt install g++`
   - Install GNU Make: `sudo apt install make`
