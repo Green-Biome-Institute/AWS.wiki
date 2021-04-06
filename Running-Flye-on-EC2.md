@@ -22,7 +22,7 @@ If starting a brand new instance without Flye and its dependencies uploaded alre
 4. Download miniconda (Anaconda Python but without unnecessary packages since this instance will only need certain packages). 
   - `wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh`
   - `bash Miniconda3-latest-Linux-x86_64.sh`
-  - Enter ‘yes’ for the default settings except for when prompted “Do you wish the installer to initialize  Miniconda3 by running conda init?” Enter “yes.”
+  - Enter ‘yes’ for the default settings.
   - Remove the miniconda installer file: `rm Miniconda3-latest-Linux-x86_64.sh`
   - `conda init bash`
   - `source ~/.bashrc`
