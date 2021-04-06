@@ -6,7 +6,7 @@ _If you are using an instance that is already assembled to run Canu, start at st
 
 If starting a brand new instance without Canu and its dependencies uploaded already, go the [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances) to build and launch the new instance, then follow all of these steps: 
 
-1. Start Ubuntu Instance
+1. Start Ubuntu Instance with a 64-bit (ARM) processor
 2. Log in through terminal: `ssh -i /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com`
   - example: `ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com`
 3. Upgrade apt-get: `sudo apt-get update`
