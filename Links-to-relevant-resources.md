@@ -21,8 +21,6 @@ Short-read (Illumina, 454, IonTorrent, etc.):
 Long-read (PacBio, Oxford Nanopore):
 - [Falcon](https://pb-falcon.readthedocs.io/en/latest/about.html)
 - [Miniasm](https://github.com/lh3/miniasm) which is usually paired with [Minimap](https://github.com/lh3/minimap2) and Racon (below)
-- 
-- 
 
 Consensus Sequence:
 - [Racon](https://github.com/isovic/racon)
