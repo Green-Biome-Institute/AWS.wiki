@@ -6,9 +6,9 @@ This has a good collection of many free and open source softwares related to gen
 Some links from the above website that give information on assemblers I've found interesting or have implemented:
 
 Both short and long read:
-- [GAML](https://bioinformaticshome.com/tools/wga/descriptions/GAML.html)
-- [Canu](https://bioinformaticshome.com/tools/wga/descriptions/CANU.html), which is a newer version of the Celera assembler
+- [Canu](https://canu.readthedocs.io/en/latest/tutorial.html#outputs), which is a newer version of the Celera assembler
 - [Flye](https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#examples)
+- [GAML](https://github.com/usamec/gaml)
 
 Short-read (Illumina, 454, IonTorrent, etc.):
 - [wtdbg2](https://github.com/ruanjue/wtdbg2)
