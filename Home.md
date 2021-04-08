@@ -30,4 +30,4 @@ Contents:
   - Making sure nothing is running/being paid for
 
 
-[Relevant softwares, papers, and resources](https://github.com/Green-Biome-Institute/AWS/wiki/Links-to-relevant-resources)
+[Relevant softwares, papers, and resources](https://github.com/Green-Biome-Institute/AWS/wiki/Links-to-relevant-softwares,-papers,-and-resources)
