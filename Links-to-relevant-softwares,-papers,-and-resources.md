@@ -48,6 +48,8 @@ Salzberg, S. L., Phillippy, A. M., Zimin, A., Puiu, D., Magoc, T., Koren, S., Tr
 Koren, S., Walenz, B. P., Berlin, K., Miller, J. R., Bergman, N. H., & Phillippy, A. M. (2017). Canu: Scalable and accurate long-read assembly via adaptive κ-mer weighting and repeat separation. Genome Research, 27(5), 722–736. https://doi.org/10.1101/gr.215087.116
 Soltis, P. S., & Soltis, D. E. (2021). Plant genomes: Markers of evolutionary history and drivers of evolutionary change. Plants, People, Planet, 3(1), 74–82. [https://doi.org/10.1002/ppp3.10159](https://doi.org/10.1002/ppp3.10159)
 
+Chen, Y., Nie, F., Xie, S. Q., Zheng, Y. F., Dai, Q., Bray, T., Wang, Y. X., Xing, J. F., Huang, Z. J., Wang, D. P., He, L. J., Luo, F., Wang, J. X., Liu, Y. Z., & Xiao, C. Le. (2021). Efficient assembly of nanopore reads via highly accurate and intact error correction. Nature Communications, 12(1), 1–10. [https://doi.org/10.1038/s41467-020-20236-7](https://doi.org/10.1038/s41467-020-20236-7)
+
 Zhang, X., Chen, X., Liang, P., & Tang, H. (2018). Cataloging Plant Genome Structural Variations. Current Issues in Molecular Biology, 27, 181–194. [https://doi.org/10.21775/cimb.027.181](https://doi.org/10.21775/cimb.027.181)
 
 Wicker, T., Schulman, A. H., Tanskanen, J., Spannagl, M., Twardziok, S., Mascher, M., Springer, N. M., Li, Q., Waugh, R., Li, C., Zhang, G., Stein, N., Mayer, K. F. X., & Gundlach, H. (2017). The repetitive landscape of the 5100 Mbp barley genome. Mobile DNA, 8(1), 1–16. [https://doi.org/10.1186/s13100-017-0102-3](https://doi.org/10.1186/s13100-017-0102-3)
