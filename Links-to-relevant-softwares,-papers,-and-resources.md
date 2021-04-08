@@ -8,7 +8,6 @@ Some links from the above website that give information on assemblers I've found
 Both short and long read:
 - [Canu](https://canu.readthedocs.io/en/latest/tutorial.html#outputs), which is a newer version of the Celera assembler
 - [Flye](https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#examples)
-- [GAML](https://github.com/usamec/gaml)
 
 Short-read (Illumina, 454, IonTorrent, etc.):
 - [wtdbg2](https://github.com/ruanjue/wtdbg2)
