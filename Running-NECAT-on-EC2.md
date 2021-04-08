@@ -6,7 +6,7 @@ Most of the following instructions are from the following link:
 [https://github.com/xiaochuanle/necat](https://github.com/xiaochuanle/necat)
 NECAT Documentation
 
-The current custom EC2 NECAT AMI for GBI has the ID `________` and name `___________` To create an instance from this, follow the instructions on the EC2 page.
+If you are using an instance that is already assembled to run NECAT, start at step 5. The current custom EC2 NECAT AMI for GBI has the ID `________` and name `___________` To create an instance from this, follow the instructions on the EC2 page.
 
 1. Start Ubuntu Instance with a 64-bit (ARM) processor
 2. Log in through terminal: ssh -i /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com
