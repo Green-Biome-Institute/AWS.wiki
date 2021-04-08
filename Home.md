@@ -28,3 +28,6 @@ Contents:
   - Stopping instances and unmounting storage
   - Deleting S3 buckets
   - Making sure nothing is running/being paid for
+
+
+[Relevant resources](https://github.com/Green-Biome-Institute/AWS/wiki/Links-to-relevant-resources)
