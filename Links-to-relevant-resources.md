@@ -57,14 +57,10 @@ Hamilton, J. P., & Robin Buell, C. (2012). Advances in plant genome sequencing. 
 
 Li, F. W., & Harkess, A. (2018). A guide to sequence your favorite plant genomes. Applications in Plant Sciences, 6(3), 1–7. [https://doi.org/10.1002/aps3.1030](https://doi.org/10.1002/aps3.1030)
 
-Good list of plant genome databases:
-
-Ong, Q., Nguyen, P., Phuong Thao, N., & Le, L. (2016). Bioinformatics Approach in Plant Genomic Research. Current Genomics, 17(4), 368–378. [https://doi.org/10.2174/1389202917666160331202956](https://doi.org/10.2174/1389202917666160331202956)
+Good list of plant genome databases: Ong, Q., Nguyen, P., Phuong Thao, N., & Le, L. (2016). Bioinformatics Approach in Plant Genomic Research. Current Genomics, 17(4), 368–378. [https://doi.org/10.2174/1389202917666160331202956](https://doi.org/10.2174/1389202917666160331202956)
 
 Thudi, M., Li, Y., Jackson, S. A., May, G. D., & Varshney, R. K. (2012). Current state-of-art of sequencing technologies for plant genomics research. Briefings in Functional Genomics, 11(1), 3–11. [https://doi.org/10.1093/bfgp/elr045](https://doi.org/10.1093/bfgp/elr045)
 
-Longest sequenced/assembled genome:
-
-Meyer, A., Schloissnig, S., Franchini, P., Du, K., Woltering, J., Irisarri, I., Wong, W. Y., Nowoshilow, S., Kneitz, S., Kawaguchi, A., Fabrizius, A., Xiong, P., Dechaud, C., Spaink, H., Volff, J.-N., Simakov, O., Burmester, T., Tanaka, E. M., & Schartl, M. (2021). Giant lungfish genome elucidates the conquest of land by vertebrates. Nature, 590(July 2020). [https://doi.org/10.1038/s41586-021-03198-8](https://doi.org/10.1038/s41586-021-03198-8)
+Longest sequenced/assembled genome: Meyer, A., Schloissnig, S., Franchini, P., Du, K., Woltering, J., Irisarri, I., Wong, W. Y., Nowoshilow, S., Kneitz, S., Kawaguchi, A., Fabrizius, A., Xiong, P., Dechaud, C., Spaink, H., Volff, J.-N., Simakov, O., Burmester, T., Tanaka, E. M., & Schartl, M. (2021). Giant lungfish genome elucidates the conquest of land by vertebrates. Nature, 590(July 2020). [https://doi.org/10.1038/s41586-021-03198-8](https://doi.org/10.1038/s41586-021-03198-8)
 
 Orozco-Arias, S., Isaza, G., & Guyot, R. (2019). Retrotransposons in plant genomes: Structure, identification, and classification through bioinformatics and machine learning. International Journal of Molecular Sciences, 20(15). [https://doi.org/10.3390/ijms20153837](https://doi.org/10.3390/ijms20153837)
