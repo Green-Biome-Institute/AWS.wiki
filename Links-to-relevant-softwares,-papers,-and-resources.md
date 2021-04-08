@@ -19,7 +19,7 @@ Short-read (Illumina, 454, IonTorrent, etc.):
 - [EULER](http://web.archive.org/web/20110706023620/http://nbcr.sdsc.edu:80/euler/euler2_dl/)
 
 Long-read (PacBio, Oxford Nanopore):
-- [Falcon](https://pb-falcon.readthedocs.io/en/latest/about.html)
+- [Falcon](https://pb-falcon.readthedocs.io/en/latest/about.html) (only for PacBio data)
 - [Miniasm](https://github.com/lh3/miniasm) which is usually paired with Minimap and Racon (below)
 - [MECAT](https://github.com/xiaochuanle/MECAT) & [NECAT](https://github.com/xiaochuanle/necat) (looks like same group built both - one for PacBio, one for nanopore)
 
