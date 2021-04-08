@@ -21,7 +21,7 @@ Short-read (Illumina, 454, IonTorrent, etc.):
 Long-read (PacBio, Oxford Nanopore):
 - [Falcon](https://pb-falcon.readthedocs.io/en/latest/about.html)
 - [Miniasm](https://github.com/lh3/miniasm) which is usually paired with Minimap and Racon (below)
-- [MECAT](https://github.com/xiaochuanle/MECAT)
+- [MECAT](https://github.com/xiaochuanle/MECAT) & [NECAT](https://github.com/xiaochuanle/necat) (looks like same group built both, one for PacBio, one for nanopore)
 
 Sequence Alignment:
 - [Minimap](https://github.com/lh3/minimap2) (requires a reference genome)
