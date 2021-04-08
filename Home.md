@@ -24,6 +24,7 @@ Contents:
 - Genome Assembly!
   - [Canu](https://github.com/Green-Biome-Institute/AWS/wiki/Running-Canu-on-EC2)
   - [Flye](https://github.com/Green-Biome-Institute/AWS/wiki/Running-Flye-on-EC2)
+  - [NECAT](https://github.com/Green-Biome-Institute/AWS/wiki/Running-NECAT-on-EC2)
 - [Final Checks](https://github.com/Green-Biome-Institute/AWS/wiki/Finishing-up-after-an-assembly)
   - Stopping instances and unmounting storage
   - Deleting S3 buckets
