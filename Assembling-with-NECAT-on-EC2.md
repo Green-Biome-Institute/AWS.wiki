@@ -50,6 +50,12 @@ example: ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@
 
 - Press `escape` then type `-wq` and press `enter` to save the file and exit.
 
+Using `vim` once again, go into the read_list.txt file:
+
+`vim read_list.txt`
+
+Type `i` to insert and add the full path of the data files including the file itself (fasta or fastq) to this document. If you have multiple files just put each file on a new line (press return before copying the path/filename). Once again, press `escape`, type `-wq`, and then `enter` the save and exit this file.
+
 8. Assembly time! Correct raw reads:
 
 - `necat.pl correct ecoli_config.txt`
