@@ -47,7 +47,7 @@ Where `my-key-pair.pem` is your unique key pair filename. For example, one of my
 8. Install an SSH client on your local computer as needed. Your Linux systems most likely already have this installed.
 9. Now, wait for your instance to start running. This my take a couple minutes and can be checked by confirming if `Instance State` says `Running` and `Status Check` says `2/2 checks passed.` Once this is complete, in a terminal window, use the ssh command to connect to the instance:
 
-	`ssh -i /path/my-key-pair.pem ec2-user@my-instance-public-dns-name`
+	`ssh -i /path/my-key-pair.pem ec2-username@my-instance-public-dns-name`
 
 For example a test instance for me might look like:
 	`ssh -i /Users/flintmitchell/Desktop/AWS/keypairs/flints-keypair.pem ec2-user@ec2-54-67-42-117.us-west-1.compute.amazonaws.com`
@@ -55,9 +55,13 @@ For example a test instance for me might look like:
 Make sure that the `ssh -i` is all in lowercase. Also if you are creating an instance that is not Linux or Linux 2, you must replace `ec2-user` with one of the following:
 
 For Amazon Linux 2 or the Amazon Linux AMI, the user name is `ec2-user`.
+
 For a CentOS AMI, the user name is `centos`.
+
 For a Debian AMI, the user name is `admin`.
+
 For a Fedora AMI, the user name is `ec2-user` or `fedora`.
+
 For an Ubuntu AMI, the user name is `ubuntu.`
 
 from [https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#TroubleshootingInstancesConnectingMindTerm](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#TroubleshootingInstancesConnectingMindTerm)
