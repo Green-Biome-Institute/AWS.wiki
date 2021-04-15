@@ -26,6 +26,8 @@ Contents:
   - [Flye](https://github.com/Green-Biome-Institute/AWS/wiki/Running-Flye-on-EC2)
   - [NECAT](https://github.com/Green-Biome-Institute/AWS/wiki/Running-NECAT-on-EC2)
   - [Raven](https://github.com/Green-Biome-Institute/AWS/wiki/Running-Raven-on-EC2)
+  - Wtdbg2
+  - MaSuRCA
 - Assembly QC tools
   - BUSCO
   - QUAST
