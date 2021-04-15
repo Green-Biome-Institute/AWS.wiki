@@ -19,7 +19,7 @@ Short-read (Illumina, 454, IonTorrent, etc.):
 Long-read (PacBio, Oxford Nanopore):
 - [Falcon](https://pb-falcon.readthedocs.io/en/latest/about.html) (only for PacBio data)
 - [Miniasm](https://github.com/lh3/miniasm) which is usually paired with Minimap and Racon (below)
-- [Raven](https://github.com/lbcb-sci/raven)
+- [Raven](https://github.com/lbcb-sci/raven) (invokes Racon as a polishing step)
 - [MECAT](https://github.com/xiaochuanle/MECAT) & [NECAT](https://github.com/xiaochuanle/necat) (looks like same group built both - one for PacBio, one for nanopore)
 
 
@@ -27,7 +27,8 @@ Sequence Alignment:
 - [Minimap](https://github.com/lh3/minimap2) (requires a reference genome)
 
 Consensus Sequence:
-- [Racon](https://github.com/isovic/racon)
+- [Racon](https://github.com/isovic/racon), this is an assembly polisher.
+- Medaka
 
 Assembly QC:
 - [BUSCO Git](https://gitlab.com/ezlab/busco) and [BUSCO docs](https://busco.ezlab.org/)
