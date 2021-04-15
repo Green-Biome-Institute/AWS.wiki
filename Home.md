@@ -28,6 +28,10 @@ Contents:
   - [Raven](https://github.com/Green-Biome-Institute/AWS/wiki/Running-Raven-on-EC2)
   - Wtdbg2
   - MaSuRCA
+  - Shasta
+- Assembly Polishing
+  - Racon
+  - Medaka
 - Assembly QC tools
   - BUSCO
   - QUAST
