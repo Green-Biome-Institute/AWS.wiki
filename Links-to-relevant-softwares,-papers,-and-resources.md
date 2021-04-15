@@ -12,8 +12,6 @@ Both short and long read:
 Short-read (Illumina, 454, IonTorrent, etc.):
 - [wtdbg2](https://github.com/ruanjue/wtdbg2)
 - [MaSuRCA](https://github.com/alekseyzimin/masurca)
-- [SHARCGS](http://sharcgs.molgen.mpg.de/)
-- [SSAKE](https://www.bcgsc.ca/resources/software/ssake/)
 - [ABySS](https://bioinformaticshome.com/tools/wga/descriptions/ABySS.html)
 - [EULER](http://web.archive.org/web/20110706023620/http://nbcr.sdsc.edu:80/euler/euler2_dl/)
 
