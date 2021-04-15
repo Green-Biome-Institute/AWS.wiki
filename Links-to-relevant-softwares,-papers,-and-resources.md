@@ -35,6 +35,9 @@ Assembly QC:
 
 
 
+Websites with helpful information:
+Context for the N50 metric: [http://www.acgt.me/blog/2013/7/8/why-is-n50-used-as-an-assembly-metric.html](http://www.acgt.me/blog/2013/7/8/why-is-n50-used-as-an-assembly-metric.html)
+
 Papers:
 
 Jung, H., Jeon, M. S., Hodgett, M., Waterhouse, P., & Eyun, S. Il. (2020). Comparative Evaluation of Genome Assemblers from Long-Read Sequencing for Plants and Crops. Journal of Agricultural and Food Chemistry, 68(29), 7670–7677. [https://doi.org/10.1021/acs.jafc.0c01647](https://doi.org/10.1021/acs.jafc.0c01647)
