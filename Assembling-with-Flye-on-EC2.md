@@ -2,7 +2,7 @@ This page will help you if you would like to run Flye to assemble a genome in AW
 
 **Flye on Ubuntu**
 
-_Note: Flye runs using Anaconda. One a Linux-based OS, we need to use an ‘x86’ system, since Anaconda is not supported on ARM processors (at least not for our purposes). _
+_Note: Flye runs using Anaconda. One a Linux-based OS, we need to use an ‘x86’ system, since Anaconda is not supported on ARM processors (at least not for our purposes)._
 
 _If you are using an instance that is already assembled to run Flye, start at step 7._
 (04/06/21) The current custom EC2 Flye AMI for GBI has the ID `	
