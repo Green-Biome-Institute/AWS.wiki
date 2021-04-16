@@ -10,7 +10,7 @@ If starting a brand new instance without Raven and its dependencies uploaded alr
 
 1. Start Ubuntu Instance with a 64-bit (x86) processor.
 2. Log in through terminal: `ssh -i /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com`
-  - example: `ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com`
+  - Ex.: `ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com`
 3. Before downloading Raven, update apt and some of Raven's dependencies on the instance:
   - Update apt: `sudo apt update`
   - Upgrade apt: `sudo apt upgrade`
@@ -33,7 +33,7 @@ If starting a brand new instance without Raven and its dependencies uploaded alr
   - `conda install -c bioconda raven-assembler`
 6. If you are using S3, download awscli to gain access to S3 storage buckets: `sudo apt install awscli`
 7. Make a folder to organize your data and the results that will come from the assembly: `mkdir data_folder_name`
-  - example: `mkdir my_genome_assembly`
+  - Ex. `mkdir my_genome_assembly`
 8. Copy data from local or S3 to your data folder: 
   - S3: `aws s3 cp s3://[bucket-name]/[desired-file] [path/to/instance/location]`
   - SCP: `scp -i /path/my-key-pair.pem /local_path/file.filename ec2-user@my-instance-public-dns-name.compute-1.amazonaws.com:ec2_path/destination`
@@ -43,7 +43,7 @@ If you simply type `raven` into the command line interface, it will output all t
   - Raven outputs the results in stdout, which just means it outputs in the default method, which in the case of the command line interface is the user’s screen in the cli. To put the assembly into a fasta file you can use the following command at the end of the call to use raven: `> [your-filename.fasta]`, where you can name `your-filename` whatever you want.
 To do an assembly use the following command:
   - `raven -t [number of threads available] [path\to\data\data_filename.fastq] > [desired_assembly_filename]`
-    - ex. `raven -t 4 ~/lambda-data/fastq_runid_5dd3f31631aaf8b094e6dfd522b916c92d81e5ac_0.fastq > lambda0assembly.fasta`
+    - Ex. `raven -t 4 ~/lambda-data/fastq_runid_5dd3f31631aaf8b094e6dfd522b916c92d81e5ac_0.fastq > lambda0assembly.fasta`
   - Your results will be stored at the path your command line interface is currently at (if you are within a folder for your data, it will store the results in that data folder).
 
 `raven` command options:
@@ -86,9 +86,9 @@ usage: raven [options ...] <sequences>
 ```
 
 10. Downloading your results.
-  - Results from Flye are saved in the folder that you direct it to with the flag `--out-dir [folder-name]`. We can once again use the scp command from step 8 (with a slight change) to copy the results to our local storage. We will also use the flag `-r`, which will copy through all the files in a given folder recursively (2 flags can be sent together, so `-r` and `-i` will be `-ri` [note, not `-ir`, order matters]) scp, -ir, keypair, results-on-ec2-instance, local file:
+  - As mentioned above, results from Raven are saved at the PATH your CLI is currently at. We can once again use the scp command from step 8 (with a slight change) to copy the results to our local storage. We will also use the flag `-r`, which will copy through all the files in a given folder recursively (2 flags can be sent together, so `-r` and `-i` will be `-ri` [note, not `-ir`, order matters]) scp, -ir, keypair, results-on-ec2-instance, local file:
   - `scp -ri /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/data_folder_name/results_folder_name local/path/to/results_folder`
-  - Example: `scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubuntu@ec2-44-242-148-188.us-west-2.compute.amazonaws.com:~/lambda-phage-data/lambda-phage-ont /Users/flintmitchell/Desktop/GBI/Results`
+    - Ex. `scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubuntu@ec2-44-242-148-188.us-west-2.compute.amazonaws.com:~/lambda-phage-data/lambda-phage-ont /Users/flintmitchell/Desktop/GBI/Results`
 
 Just like with the other assemblers, I will be updating this page with more information on how Raven actually works and the parameters that we can change to optimize our assemblies. For now, if you would like more information, check out the Rave github: https://github.com/lbcb-sci/raven
 
