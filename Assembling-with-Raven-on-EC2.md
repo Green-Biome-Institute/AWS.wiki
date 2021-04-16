@@ -4,7 +4,8 @@ This page will help you if you would like to run Raven to assemble a genome in A
 
 _Note: We are using conda to install Raven on this EC2 instance. On a Linux-based OS, we need to use an ‘x86’ system, since Anaconda is not supported on ARM processors (at least not for our purposes)._
 
-_If you are using an instance that is already assembled to run Raven, start at step 7._ (04/16/21) The current custom EC2 Raven AMI for GBI has the ID `______________________` and name `______________________`. To create an instance from this, follow the instructions on the [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances).
+_If you are using an instance that is already assembled to run Raven, start at step 7._ (04/16/21) The current custom EC2 Raven AMI for GBI has the ID `ami-051ac9f5c9eb884b4
+` and name `GBI_RavenAssembler_Ubuntu_x86_r5.xlarge `. To create an instance from this, follow the instructions on the [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances).
 
 If starting a brand new instance without Raven and its dependencies uploaded already, go the EC2 page to build and launch the new instance, then follow all of these steps:
 
