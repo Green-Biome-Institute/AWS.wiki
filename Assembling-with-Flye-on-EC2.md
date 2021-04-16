@@ -12,7 +12,7 @@ If starting a brand new instance without Flye and its dependencies uploaded alre
 1. Start Ubuntu Instance with a 64-bit (x86) processor.
 2. Log in through terminal: `ssh -i /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com`
   - example: `ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com`
-3. Before, downloading Flye build dependencies on the instance:
+3. Updating apt and downloading Flye dependencies on the instance:
   - Update apt: `sudo apt update`
   - Upgrade apt: `sudo apt upgrade`
   - Install gcc: `sudo apt install gcc`
@@ -26,8 +26,9 @@ If starting a brand new instance without Flye and its dependencies uploaded alre
   - Enter ‘yes’ for the default settings.
   - Remove the miniconda installer file: `rm Miniconda3-latest-Linux-x86_64.sh`
   - Enter a shell by typing: `bash`
-  - Initialize conda (this sets the correct PATH for your conda environment): `conda init bash`
-  - `source ~/.bashrc`
+  - If you did not enter yes for the miniconda assembly to initialize conda (this sets the correct PATH for your conda environment), use the following: 
+    - `conda init bash`
+    - `source ~/.bashrc`
   - Update conda: `conda update --name base conda --yes`
 5. Install Flye
   - `git clone https://github.com/fenderglass/Flye`
