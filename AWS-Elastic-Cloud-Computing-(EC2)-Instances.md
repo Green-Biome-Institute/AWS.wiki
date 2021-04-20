@@ -74,6 +74,15 @@ for example, copying the text file `sequencing_data_XY.txt` from the `desktop` o
 
 `scp -i /Users/flintmitchell/Desktop/AWS/keypairs/flints-keypair.pem /Users/flintmitchell/Desktop/sequencing_data_XY.txt ubuntu@ec2-54-67-42-117.us-west-1.compute.amazonaws.com:~/`
 
+EBS storage help
+
+If you didn't add enough EBS storage to an instance, you can modify it by following these instructions:
+[https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/requesting-ebs-volume-modifications.html](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/requesting-ebs-volume-modifications.html)
+and then follow these instructions to extend the newly modified storage to the instance:
+[https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/recognize-expanded-volume-linux.html](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/recognize-expanded-volume-linux.html)
+
+
+
 ***
 
 
