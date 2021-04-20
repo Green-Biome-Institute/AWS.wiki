@@ -27,7 +27,7 @@ Contents:
   - SPAdes
   - [NECAT](https://github.com/Green-Biome-Institute/AWS/wiki/Running-NECAT-on-EC2)
   - [Raven](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Raven-on-EC2)
-  - Wtdbg2
+  - [wtdbg2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-wtdbg2-on-EC2)
   - MaSuRCA
   - Shasta
 - Assembly Polishing
