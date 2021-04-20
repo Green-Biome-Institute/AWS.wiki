@@ -31,7 +31,7 @@ Just like with the other assemblers, I will be updating this page with more info
 
 ***
 
-Resources for the above steps that may help you:
+Resources for Shasta:
 
 [https://chanzuckerberg.github.io/shasta/QuickStart.html#QuickStartLinux](https://chanzuckerberg.github.io/shasta/QuickStart.html#QuickStartLinux)
 
