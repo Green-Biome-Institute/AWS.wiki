@@ -4,7 +4,7 @@ Wtdbg2 on Ubuntu 20.04
 
 Note: Using a Linux-based OS, we need to use an ‘x86’ architecture. And remember, if you ever have any questions that aren't answered on here, the softwares homepage/github will usually have documentation regarding its use. Wtdbg2 specifically has some great information on its github. There is a link in the resources at the bottom of this page. 
 
-_If you are using an instance that is already assembled to run wtdbg2, start at step 6._ (04/16/21) The current custom EC2 wtdbg2 AMI for GBI has the ID `ami-06d73133d1e76ae21` and name `GBI_ wtdbg2Assembler_Ubuntu_x86_r5.xlarge`. To create an instance from this, follow the instructions on the [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances).
+_If you are using an instance that is already assembled to run wtdbg2, start at step 6._ (04/20/21) The current custom EC2 wtdbg2 AMI for GBI has the ID `ami-06d73133d1e76ae21` and name `GBI_ wtdbg2Assembler_Ubuntu_x86_r5.xlarge`. To create an instance from this, follow the instructions on the [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances).
 
 If starting a brand new instance without wtdbg2 and its dependencies uploaded already, go the EC2 page to build and launch the new instance, then follow all of these steps:
 
