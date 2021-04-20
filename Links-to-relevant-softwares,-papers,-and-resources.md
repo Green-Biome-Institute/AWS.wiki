@@ -60,6 +60,9 @@ Wicker, T., Schulman, A. H., Tanskanen, J., Spannagl, M., Twardziok, S., Mascher
 
 De La Torre, A. R., Birol, I., Bousquet, J., Ingvarsson, P. K., Jansson, S., Jones, S. J. M., Keeling, C. I., MacKay, J., Nilsson, O., Ritland, K., Street, N., Yanchuk, A., Zerbe, P., & Bohlmann, J. (2014). Insights into conifer giga-genomes. Plant Physiology, 166(4), 1724–1732. [https://doi.org/10.1104/pp.114.248708](https://doi.org/10.1104/pp.114.248708)
 
+Shasta
+[Efficient de novo assembly of eleven human genomes using PromethION sequencing and a novel nanopore toolkit](https://www.biorxiv.org/content/10.1101/715722v1.full.pdf)
+
 Hamilton, J. P., & Robin Buell, C. (2012). Advances in plant genome sequencing. Plant Journal, 70(1), 177–190. [https://doi.org/10.1111/j.1365-313X.2012.04894.x](https://doi.org/10.1111/j.1365-313X.2012.04894.x)
 
 Li, F. W., & Harkess, A. (2018). A guide to sequence your favorite plant genomes. Applications in Plant Sciences, 6(3), 1–7. [https://doi.org/10.1002/aps3.1030](https://doi.org/10.1002/aps3.1030)
