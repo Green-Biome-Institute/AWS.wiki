@@ -21,7 +21,7 @@ Contents:
   - Creating S3 buckets
   - Uploading data
   - CLI commands
-- Genome Assembly!
+- Genome Assembly! Per Assemblathon 2(1), _"An assembler may produce an excellent assembly when judged by one approach, but a much poorer assembly when judged by another... Even when an assembler performs well across a range of metrics in one species, it is no guarantee that this assembler will work as well with a different genome... Comparisons between the performance of the same assembler in different species are confounded by the different nature of the input sequence data that was provided for each species."_ Therefore it is important that we gain experience with multiple different assemblers and find areas they work and benefit eachother. Here are pages for implementing a variety of different _de novo_ genome assemblers in AWS:
   - [Canu](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Canu-on-EC2)
   - [Flye](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Flye-on-EC2)
   - SPAdes
@@ -43,3 +43,8 @@ Contents:
 
 
 [Relevant softwares, papers, and resources](https://github.com/Green-Biome-Institute/AWS/wiki/Links-to-relevant-softwares,-papers,-and-resources)
+
+
+***
+
+(1) Bradnam, K. R., Fass, J. N., Alexandrov, A., Baranay, P., Bechner, M., Birol, I., Boisvert, S., Chapman, J. A., Chapuis, G., Chikhi, R., Chitsaz, H., Chou, W. C., Corbeil, J., Fabbro, C. Del, Docking, R. R., Durbin, R., Earl, D., Emrich, S., Fedotov, P., … Korf, I. F. (2013). Assemblathon 2: Evaluating de novo methods of genome assembly in three vertebrate species. GigaScience, 2(1), 1–31. [https://doi.org/10.1186/2047-217X-2-10](https://doi.org/10.1186/2047-217X-2-10)
