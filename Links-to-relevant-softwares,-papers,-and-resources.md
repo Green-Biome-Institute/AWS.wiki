@@ -2,6 +2,7 @@
 
 This has a good collection of many free and open source softwares related to genome assembly:
 [https://bioinformaticshome.com/tools/wga/wga.html](https://bioinformaticshome.com/tools/wga/wga.html)
+Also, always useful for a basic search... wikipedia: [https://en.wikipedia.org/wiki/De_novo_sequence_assemblers](https://en.wikipedia.org/wiki/De_novo_sequence_assemblers)
 
 Some links from the above website that give information on assemblers I've found interesting or have implemented:
 
