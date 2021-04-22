@@ -9,11 +9,11 @@ Some links from the above website that give information on assemblers I've found
 Both short and long read:
 - [Flye](https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#examples)
 - [SPAdes](https://github.com/ablab/spades), but this has only been found useful for shorter genomes..
+- [MaSuRCA](https://github.com/alekseyzimin/masurca)
 
 Short-read (Illumina, 454, IonTorrent, etc.):
 - [Canu](https://canu.readthedocs.io/en/latest/tutorial.html#outputs), which is a newer version of the Celera assembler
 - [wtdbg2](https://github.com/ruanjue/wtdbg2)
-- [MaSuRCA](https://github.com/alekseyzimin/masurca)
 - [ABySS](https://bioinformaticshome.com/tools/wga/descriptions/ABySS.html)
 - [EULER](http://web.archive.org/web/20110706023620/http://nbcr.sdsc.edu:80/euler/euler2_dl/)
 
