@@ -7,11 +7,11 @@ Also, always useful for a basic search... wikipedia: [https://en.wikipedia.org/w
 Some links from the above website that give information on assemblers I've found interesting or have implemented:
 
 Both short and long read:
-- [Canu](https://canu.readthedocs.io/en/latest/tutorial.html#outputs), which is a newer version of the Celera assembler
 - [Flye](https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#examples)
-- [SPAdes](https://github.com/ablab/spades)
+- [SPAdes](https://github.com/ablab/spades), but this has only been found useful for shorter genomes..
 
 Short-read (Illumina, 454, IonTorrent, etc.):
+- [Canu](https://canu.readthedocs.io/en/latest/tutorial.html#outputs), which is a newer version of the Celera assembler
 - [wtdbg2](https://github.com/ruanjue/wtdbg2)
 - [MaSuRCA](https://github.com/alekseyzimin/masurca)
 - [ABySS](https://bioinformaticshome.com/tools/wga/descriptions/ABySS.html)
