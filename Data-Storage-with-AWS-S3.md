@@ -25,7 +25,13 @@ Lastly, to delete a bucket, go to the main S3 dashboard where all the buckets ar
 
 That’s it!
 
-Now, interacting with S3 using the command line. In order to interface from the command line, you will have to be logged into an AWS EC2 instance with read/write access to S3 via ssh or AWS Instance connect (as described here). Once you have ssh’d into the EC2 instance, you can use the following command to list all of the s3 buckets that you have access to on the account:
+Now, interacting with S3 using the command line. In order to interface from the command line, you will have to be logged into an AWS EC2 instance with read/write access to S3 via ssh or AWS Instance connect (as described here). 
+
+First, the instance needs to have the AWS CLI package:
+
+`sudo apt install awscli`
+
+Then you can use the following command to list all of the s3 buckets that you have access to on the account:
 
 `aws s3 ls`
 
