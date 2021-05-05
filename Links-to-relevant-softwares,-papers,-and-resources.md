@@ -10,7 +10,9 @@ For dealing with the SRA command fastq-dump:
 Related to Arabidopsis Thaliana:
 
 [http://arabidopsisresearch.org/index.php/en/](http://arabidopsisresearch.org/index.php/en/)
+
 [https://www.arabidopsisinformatics.org](https://www.arabidopsisinformatics.org)
+
 1001genomes projects A. Thaliana: [http://1001genomes.org/data-center.html](http://1001genomes.org/data-center.html)
 
 [Arabidopsis bioinformatics resources: The current state,challenges, and priorities for the future](https://onlinelibrary.wiley.com/doi/epdf/10.1002/pld3.109)
