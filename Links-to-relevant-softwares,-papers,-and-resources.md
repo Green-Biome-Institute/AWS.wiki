@@ -22,12 +22,12 @@ Both short and long read:
 - [MaSuRCA](https://github.com/alekseyzimin/masurca)
 
 Short-read (Illumina, 454, IonTorrent, etc.):
-- [Canu](https://canu.readthedocs.io/en/latest/tutorial.html#outputs), which is a newer version of the Celera assembler
 - [wtdbg2](https://github.com/ruanjue/wtdbg2)
 - [ABySS](https://bioinformaticshome.com/tools/wga/descriptions/ABySS.html)
 - [EULER](http://web.archive.org/web/20110706023620/http://nbcr.sdsc.edu:80/euler/euler2_dl/)
 
 Long-read (PacBio, Oxford Nanopore):
+- [Canu](https://canu.readthedocs.io/en/latest/tutorial.html#outputs), which is a newer version of the Celera assembler
 - [Falcon](https://pb-falcon.readthedocs.io/en/latest/about.html) (only for PacBio data)
 - [Miniasm](https://github.com/lh3/miniasm) which is usually paired with Minimap and Racon (below)
 - [Raven](https://github.com/lbcb-sci/raven) (invokes Racon as a polishing step)
