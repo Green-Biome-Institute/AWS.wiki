@@ -17,6 +17,10 @@ Related to Arabidopsis Thaliana:
 
 [Arabidopsis bioinformatics resources: The current state,challenges, and priorities for the future](https://onlinelibrary.wiley.com/doi/epdf/10.1002/pld3.109)
 
+Screen vs Tmux
+
+[https://linuxhint.com/tmux_vs_screen/](https://linuxhint.com/tmux_vs_screen/)
+
 Some websites that give information on assemblers I've found interesting or have implemented:
 
 Both short and long read:
