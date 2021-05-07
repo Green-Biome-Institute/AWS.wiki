@@ -24,17 +24,20 @@ Contents:
 - Having processes continue to run after leaving the command line interface / terminal.
 - Using the SRA toolkit for downloading SRA files.
 - Genome Assembly! Per Assemblathon 2(1), _"An assembler may produce an excellent assembly when judged by one approach, but a much poorer assembly when judged by another... Even when an assembler performs well across a range of metrics in one species, it is no guarantee that this assembler will work as well with a different genome... Comparisons between the performance of the same assembler in different species are confounded by the different nature of the input sequence data that was provided for each species."_ Therefore it is important that we gain experience with multiple different assemblers and find areas they work and benefit each other - this being especially true in plant genomics where there is substantially less information to go off of than other fields of genomics. Here are pages for implementing a variety of different _de novo_ genome assemblers in AWS:
-  - [Canu](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Canu-on-EC2)
+- Short read:
   - SOAPdenovo
   - ABySS
-  - [Flye](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Flye-on-EC2)
   - SPAdes
+  - SGA
+- Long read:
+  - [Canu](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Canu-on-EC2)
+  - [Shasta](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Shasta-on-EC2)
   - [NECAT](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-NECAT-on-EC2)
   - [Raven](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Raven-on-EC2)
   - [wtdbg2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-wtdbg2-on-EC2)
+- Mixed short/long read
+  - [Flye](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Flye-on-EC2)
   - MaSuRCA
-  - [Shasta](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Shasta-on-EC2)
-  - SGA
 - Assembly Polishing
   - Racon
   - Medaka
