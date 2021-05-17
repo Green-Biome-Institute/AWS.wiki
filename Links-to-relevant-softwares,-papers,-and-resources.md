@@ -17,6 +17,10 @@ Related to Arabidopsis Thaliana:
 
 [Arabidopsis bioinformatics resources: The current state,challenges, and priorities for the future](https://onlinelibrary.wiley.com/doi/epdf/10.1002/pld3.109)
 
+European Nucleotide Archive data for A. Thaliana: [https://www.ebi.ac.uk/ena/browser/text-search?query=arabidopsis%20thaliana](https://www.ebi.ac.uk/ena/browser/text-search?query=arabidopsis%20thaliana)
+
+A. Thaliana current genome annotations: [https://gbrowse.arabidopsis.org/cgi-bin/gb2/gbrowse/arabidopsis/](https://gbrowse.arabidopsis.org/cgi-bin/gb2/gbrowse/arabidopsis/)
+
 Screen vs Tmux
 
 [https://linuxhint.com/tmux_vs_screen/](https://linuxhint.com/tmux_vs_screen/)
