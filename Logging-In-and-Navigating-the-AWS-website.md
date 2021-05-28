@@ -10,5 +10,5 @@ The EC2 Dashboard manages all of your instances. If you click on “_Instances (
 
 Typing "_S3_" in the search bar (or clicking from the AWS Management Console) will take you to the S3 Dashboard, which lets you see all the buckets in the GBI AWS account. More information about S3 buckets.
 
-If you see any red X’s, it is most likely the result of a lack of IAM permissions and will look like the following image. 
+If you see any red X’s, it is most likely the result of a lack of IAM permissions. 
 
