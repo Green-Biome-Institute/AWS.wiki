@@ -79,7 +79,16 @@ EBS storage help
 
 If you didn't add enough EBS storage to an instance, you can modify it by following these instructions:
 [https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/requesting-ebs-volume-modifications.html](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/requesting-ebs-volume-modifications.html)
-and then follow these instructions to extend the newly modified storage to the instance:
+
+and then to extend the newly modified storage to the instance:
+use `lsblk` or `df -H` to find the name of the partition that needs to be extended to include the newly allocated storage. You will be able to tell because the main "root" volume, usually "nvme0n1" for me, will have the size of the newly allocated storage, but it will have a partition with the old size of EBS storage. This, for me, has usually been "nvme0n1p1". Since we want the partition to reflect the new storage we use the command:
+`sudo growpart /dev/volume-name 1`
+ex. `sudo growpart /dev/nvme0n1 1`
+Now, to my understanding the 'file system' is the structured collection of files that exist within any given partition (meaning the software and data we have on the instance), which needs to now be stored on the entirety of the partition we just created. To do this, use the command:
+`sudo resize2fs /dev/partition-name`
+ex. `sudo resize2fs /dev/nvme0n1p1`
+now, using `df -H`, you can see that the file system is now extended to the entirety of the newly allocated storage.
+
 [https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/recognize-expanded-volume-linux.html](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/recognize-expanded-volume-linux.html)
 
 
