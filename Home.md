@@ -1,9 +1,10 @@
 Welcome to the AWS wiki!
 
 Here you will find information on the following:
-1) Using Amazon Web Services for the purpose of genome assembly
-2) Plant de novo genome assembly using short read, long read, and hybrid short/long read genome assemblers
-3) Genome assembly QC softwares and metrics
+1) Using Amazon Web Services for the purpose of genome assembly,
+2) Plant de novo genome assembly using short read, long read, and hybrid short/long read genome assemblers,
+3) Genome assembly QC softwares and metrics,
+4) Comparisons of a variety of genome assemblers,
 4) Literature related to plant genetics, de novo genome assembly, assembly in the cloud, and assembly QC!
 
 Contents:
