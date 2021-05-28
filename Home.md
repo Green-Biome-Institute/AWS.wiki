@@ -17,6 +17,7 @@ Contents:
   - Running Software in an AWS Instance
   - Connecting to the S3 bucket with the relevant data
   - Where to find/download the results
+  - Allocating more EBS storage to an existing EC2 instance
 - [Data Storage with AWS S3](https://github.com/Green-Biome-Institute/AWS/wiki/Data-Storage-with-AWS-S3)
   - Creating S3 buckets
   - Uploading data
