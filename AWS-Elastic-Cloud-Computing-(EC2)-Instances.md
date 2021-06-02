@@ -40,12 +40,10 @@ Let’s SSH connect to your EC2 instance to do computing!
 - PATH = `/Users/flintmitchell/Desktop/AWS/instance-test/`
 - name of keypair = `flints-keypair.pem`
 - therefore full path with keypair = `/Users/flintmitchell/Desktop/AWS/instance-test/flints-keypair.pem`
-7. Set the permissions of your private key. This only needs to be done once for each keypair when it is saved on your computer. If you use an SSH client on a macOS or Linux computer to connect to your Linux instance, use the following command to set the permissions of your private key file so that only you can read it:
+6. Set the permissions of your private key. This only needs to be done once for each keypair when it is saved on your computer. If you use an SSH client on a macOS or Linux computer to connect to your Linux instance, use the following command to set the permissions of your private key file so that only you can read it:
 `chmod 400 my-key-pair.pem`
 Where `my-key-pair.pem` is your unique key pair filename. For example, one of my keypairs is named 'flints-keypair.pem.' So for me it would be `chmod 400 flints-keypair.pem`.
 ‘chmod’ is a command that sets the permissions for read, write, and execute for users trying to access it. If you do not set these permissions, then you won't be able to connect to your instance using this key pair.
-
-8. Your Linux systems most likely already have an SSH client installed, but if not you will need to do that yourself.
 9. Now, wait for your instance to start running. This my take a couple minutes and can be checked by confirming if `Instance State` says `Running` and `Status Check` says `2/2 checks passed.` Once this is complete, in a terminal window, use the ssh command to connect to the instance:
 
 	`ssh -i /path/my-key-pair.pem ec2-username@my-instance-public-dns-name`
