@@ -4,6 +4,10 @@ Alright! We’ve made it to the good stuff. Elastic Cloud Computing, or EC2, is 
 
 Here, I’ll briefly go over creating EC2 instances, assigning the correct permissions (or checking that a pre-made instance already has them), connecting to the instance, uploading software to the instance (if needed), running software on an instance, interfacing with data stored in S3, and downloading the results to your local computer/data storage location afterwards.
 
+
+***
+
+
 _Creating new EC2 instances_
 
 Sign into the AWS website using your IAM role and search EC2 in the search bar at the top of the page. An option for EC2 with the description “Virtual Servers in the Cloud” will pop up, click on that and it will take you to the EC2 dashboard. This is where you can find all the information about instances that are running on the GBI AWS account. Even though there are pre-made AMIs for you, there are still steps you have to take to build an instance from one of them, which is why I am giving the full description of how to start a new one.
@@ -24,9 +28,17 @@ Sign into the AWS website using your IAM role and search EC2 in the search bar a
 9. This will open up a window to select key pairs. There is a public and a private keypair. The public keypair is stored by AWS  and the private keypair is stored by the user. Key pairs are used as credentials to log into your account. There are two ways to go about doing this, and we haven't yet decided on the best path. Either there will be a series of keypairs created for the purpose of genome assembly that all students will have access to (so that people don't get locked out) or each student will create a new keypair for that instance when creating it. For right now, we will go with the second option, so before starting the instance, give the keypair a unique name, download it, and store it in a folder **you will remember**.
 10. Your instance will now start up and you can go back to the EC2 Instances dashboard to check its status. It may take a few minutes to load. 
 
+
+***
+
+
 _To create an EC2 Instance from an existing AMI_
 
 One step 3 above for creating a new instance, simply select “My AMIs” on the left sidebar. Then choose the correct pre-made AMI with the assembly or QC software you need. From here, follow the instructions as above. Now when you launch the instance, it will have all the software already uploaded. To find the specific AMI ID for any of our pre-made AMIs go to the software's respective page on this wiki.
+
+
+***
+
 
 _Connecting to an instance_
 
@@ -65,6 +77,10 @@ For an Ubuntu AMI, the user name is `ubuntu.`
 
 from [https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#TroubleshootingInstancesConnectingMindTerm](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#TroubleshootingInstancesConnectingMindTerm)
 
+
+***
+
+
 _For copying data from your computer to the EC2 instance or vice versa, you can use the `scp` command._
 
 `scp -i /path/my-key-pair.pem /local_path/file.filename ubuntu@my-instance-public-dns-name.compute-1.amazonaws.com:ec2_path/destination`
@@ -72,6 +88,10 @@ _For copying data from your computer to the EC2 instance or vice versa, you can 
 for example, copying the text file `sequencing_data_XY.txt` from the `desktop` of my local computer to the to the `home` of an ec2 instance running Ubuntu using the keypair `flints-keypair.pem` for me would look like:
 
 `scp -i /Users/flintmitchell/Desktop/AWS/keypairs/flints-keypair.pem /Users/flintmitchell/Desktop/sequencing_data_XY.txt ubuntu@ec2-54-67-42-117.us-west-1.compute.amazonaws.com:~/`
+
+
+***
+
 
 _EBS storage help_
 
