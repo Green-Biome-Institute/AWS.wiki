@@ -4,7 +4,10 @@ As its title suggests, Amazon Simple Storage Service (S3) is a straightforward, 
 
 There are two main methods for creating buckets, uploading data into them, and deleting them. First is from the AWS online interface and the second is from the command line.
 
-Creating a bucket from the AWS online interface:
+***
+
+_Creating a bucket from the AWS online interface_
+
 1. Type S3 in the search bar and navigate to the S3 dashboard, which should list all the S3 buckets in the account that you have permission to see. 
 2. Click the orange button that says “_Create bucket._” You should see the Create bucket interface now. 
 3. Come up with a simple name for your bucket describing who is using it and what you will be storing in it (name-genome-assembly). AWS S3 buckets must all have unique names, meaning that the name for every bucket on AWS (including ones from other peoples accounts) have to be different. They also cannot have spaces or uppercase letters. 
@@ -25,7 +28,13 @@ Lastly, to delete a bucket, go to the main S3 dashboard where all the buckets ar
 
 That’s it!
 
-Now, interacting with S3 using the command line. In order to interface from the command line, you will have to be logged into an AWS EC2 instance with read/write access to S3 via ssh or AWS Instance connect (as described here). 
+
+***
+
+
+_Interacting with S3 using the command line_
+
+In order to interface from the command line, you will have to be logged into an AWS EC2 instance with read/write access to S3 via ssh or AWS Instance connect (as described here). 
 
 First, the instance needs to have the AWS CLI package:
 
@@ -60,7 +69,6 @@ To delete a file from your bucket:
 Finally, to delete a bucket itself, it must be empty of all objects, then you can use:
 
 `aws s3 rb s3://[bucket-name]`
-
 
 
 
