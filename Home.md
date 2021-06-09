@@ -48,6 +48,7 @@ Genome Assembly! Per Assemblathon 2(1), _"An assembler may produce an excellent 
 - Mixed short/long read
   - [Flye](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Flye-on-EC2)
   - MaSuRCA
+  - WENGAN
 - Assembly Polishing
   - Racon
   - Medaka
