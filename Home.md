@@ -37,6 +37,7 @@ Genome Assembly! Per Assemblathon 2(1), _"An assembler may produce an excellent 
 - Short read:
   - [SOAPdenovo](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-SOAPdenovo2-on-EC2)
   - ABySS
+  - ALLPATHS-LG
   - SPAdes
   - SGA
 - Long read:
