@@ -2,9 +2,13 @@ This page will help you if you would like to run Canu to assemble a genome in AW
 
 **Canu on Ubuntu**
 
+
+***
+
+
 _If you are using an instance that is already assembled to run Canu, start at step 7_. (04/02/21) The current custom EC2 Canu AMI for GBI has the  ID `ami-0cb69f700338c6750` and name `GBI_CanuAssembler_Ubuntu_Arm_r6g.xlarge`. To create an instance from this, follow the instructions on the [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances).
 
-If starting a brand new instance, follow all of these steps (further help can be found on [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances)): 
+If starting from a brand new instance with no previously installed software, follow all of these steps (further help can be found on [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances)): 
 
 1. Start Ubuntu Instance with a 64-bit (ARM) processor
 2. Log in through terminal: `ssh -i /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com`
