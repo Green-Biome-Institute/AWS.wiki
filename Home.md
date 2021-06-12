@@ -15,6 +15,9 @@ Contents:
 - Key tags
   - Organization
   - Cost allocation
+- Managing users
+  - Organizing users
+  - Budgeting Resources
 - [AWS Elastic Cloud Computing (EC2) Instances](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances)
   - (maybe) Creating a new instance, reviewing the existing instances
   - Connecting to an instance
