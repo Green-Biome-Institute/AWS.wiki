@@ -43,6 +43,7 @@ First, the instance needs to have the AWS CLI package:
 If this is giving you trouble try (for Mac):
 
 `curl "https://awscli.amazonaws.com/AWSCLIV2.pkg" -o "AWSCLIV2.pkg`
+
 `sudo installer -pkg AWSCLIV2.pkg -target /`
 
 Then you can use the following command to list all of the s3 buckets that you have access to on the account:
