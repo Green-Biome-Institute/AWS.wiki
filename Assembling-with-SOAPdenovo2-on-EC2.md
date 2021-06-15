@@ -18,14 +18,20 @@ If starting from a brand new instance with no previously installed software, the
   - Download the build-essentials for building/installing new softwares: `sudo apt-get install build-essential`
 4. Download SOAPdenovo2: `sudo apt-get install soapdenovo2`
   - This will install 2 independent forms of the SOAPdenovo assembler, `soapdenovo2-127mer` and `soapdenovo2-63mer`. The numbers at the end, 127 and 63, respectively, correspond to the k-mer value used in assembly. For a better description of k-mers, go to the Assembly Basics page. Changing the k-mer value can dramatically change the amount of memory required by an assembly software to do the computation, so to the best of my knowledge the 127-mer software is written so that it needs/allocates more memory than the 63-mer software. Therefore implementing an assembly of the same Illumina data with all the same parameters including the k-mer value on both of the softwares should give the same result, but the 127-mer software will require more memory on the instance. If you are using a k-mer lower than 63 then you can use the `soapdenovo2-63mer` version.
-5. Using SOAPdenovo2!
-  - The basic command for SOAPdenovo2 looks like: 
+5. Make a folder to organize your data and the results that will come from the assembly: `mkdir data_folder_name`
+  - example: `mkdir my_genome_assembly`
+6. Copy the data to this new folder 
+  - From your local computer using scp: `scp -i /path/to/keypairs/keypair.pem local/path/to/data/filename.fastq ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/data_folder_name`
+    - example: `scp -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem local_path_to_data_files/sequencing_files.fastq ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com:~/my_genome_assembly`
 
-`soapdenovo2-127mer all -s /path/to/config-file -K 63 -R -o /path/to/assembly/directory/assembly-output-filename 1>assembly.log 2>assembly.err`. 
+7. Using SOAPdenovo2!
+  - A basic command for SOAPdenovo2 looks like: 
 
-I'll break up this command so we can lookat each part of it. 
+`soapdenovo2-127mer all -s /path/to/config-file -K [k-mer-value] -p [num-threads] -o /path/to/assembly/directory/assembly-output-filename 1>assembly.log 2>assembly.err`. 
 
-  - First we'll look at  going to look at `/path/to/config-file`. SOAPdenovo2 requires a configuration file to run. The config file tells the assembler where to find the raw sequencing files (FASTA, FASTQ, or BAM) and has relevant information to them. Most of the information entered into the config file has default values, but you will want to write your own so that if reflects your experiment. The basic information to look at (and change if necessary) in this config file is:
+I'll break up this command so we can look at each part of it. 
+
+  - First we'll look at  going to look at `-s /path/to/config-file`. SOAPdenovo2 requires a configuration file to run, and `-s` tells the program that the next file you give it will be the location/name of it. The config file tells the assembler where to find the raw sequencing files (FASTA, FASTQ, or BAM) and has relevant information to them. Most of the information entered into the config file has default values, but you will want to write your own so that if reflects your experiment. The basic information to look at (and change if necessary) in this config file is:
 ```
 ### Global Information
 # Maximum lead length. The length of the longest read in your dataset.
@@ -81,20 +87,18 @@ I added some notes to the above variable descriptions from [https://home.cc.uman
     - map: map the reads back onto the contigs. I believe this is done to provide information on the gaps for the following step, though I might be wrong. 
     - scaff: Using the contigs and their estimated position, this tries to pair contigs with eachother, fill gaps between them, and position them relative to eachother, if possible.
 
-Now for an example using the 127-mer version of SOAPdenovo2 with a config file at `/home/ubuntu/a-thaliana/` named `a-thaliana` using 16 threads, a k-mer value of 63, outputting to the directory `/home/ubuntu/a-thaliana/`, with the output file prefix `a-thalia-output` and assembly logs named `assembly.log` and `assembly.err`: `soapdenovo2-127mer all -s /home/ubuntu/a-thaliana/a-thaliana -p 16 -K 63 -R -o /home/ubuntu/a-thaliana/a-thalia-output 1>assembly.log 2>assembly.err`
+  - `-K [k-mer-value]` The `-K` flag tells the software that the following number will be what k-mer value to use during the assembly. 
+  - `-p [num-threads]` The `-p` flag gives the software permission to allocate this many cores on the virtual computer for the assembly. You cannot give less than 1, nor can you give more cores than the AWS EC2 instance that you are using has.
+  - `-o /path/to/assembly/directory/assembly-output-filename 1>assembly.log 2>assembly.err` The `-o` flag directs the software where to put the output files _and_ what to name them. `/path/to/assembly/directory/` is the path to where you want them to be stored, and `assembly-output-filename` will be the prefix of all the output files. `1>assembly.log 2>assembly.err` creates 2 files with information related to how the assembler ran. From what I've gathered, `assembly.log` has all the information that is printed to the terminal while the assembler is running (which includes summaries of the results like N50, contig and scaffold lengths, etc!), and `2>assembly.err` has information about if the assembler errors out.
 
+So! With all that information we can look at an example. The following command uses the 127-mer version of SOAPdenovo2 with a config file at `/home/ubuntu/a-thaliana/` named `a-thaliana`, allocating 16 threads on the EC2 instance, a k-mer value of 63, and outputs to the directory `/home/ubuntu/a-thaliana/`, with the output file prefix `a-thalia-output` with assembly logs named `assembly.log` and `assembly.err`: 
+```
+soapdenovo2-127mer all -s /home/ubuntu/a-thaliana/a-thaliana -p 16 -K 63 -R -o /home/ubuntu/a-thaliana/a-thalia-output 1>assembly.log 2>assembly.err
+```
 
-
-
-
-
-
-
-
-
-10. Downloading your results. The results and all information produced by SOAPdenovo2 (logs, documentation, etc.) is put into a folder that you name in the above command (`lambda-phage-ont` in that example) wherever the data is stored. So if the data is stored in `~/sequencing-data-folder` then it will create a new folder within that `~/sequencing-data-folder/data-results-folder`. We can once again use the scp command from step 8 (with a slight change) to copy the results to our local storage. We will also use the flag `-r`, which will copy through all the files in a given folder recursively (2 flags can be sent together, so `-r` and `-i` will be `-ri` [note, _not_ `-ir`, order matters]) scp -ir keypair results-on-ec2-instance local file:
+8. Downloading your results. The results and all information produced by SOAPdenovo2 (logs, documentation, etc.) is put into a location that you designated in the above command (`/home/ubuntu/a-thaliana/` in that example) wherever the data is stored. So if the data is stored in `~/sequencing-data-folder` then it will create a new folder within that `~/sequencing-data-folder/data-results-folder`. We can once again use the scp command from step 6 (with a slight change) to copy the results to our local storage. We will also use the flag `-r`, which will copy through all the files in a given folder recursively (2 flags can be sent together, so `-r` and `-i` will be `-ri` [note, _not_ `-ir`, order matters]) scp -ir keypair results-on-ec2-instance local file:
   - `scp -ri /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/data_folder_name/results_folder_name local/path/to/results_folder`
-    - Example: `scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubuntu@ec2-44-242-148-188.us-west-2.compute.amazonaws.com:~/lambda-phage-data/lambda-phage-ont /Users/flintmitchell/Desktop/GBI/Results`
+    - Example: `scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubuntu@ec2-44-242-148-188.us-west-2.compute.amazonaws.com:~/home/ubuntu/a-thaliana/a-thaliana/ /Users/flintmitchell/Desktop/GBI/Results`
 
 
 
