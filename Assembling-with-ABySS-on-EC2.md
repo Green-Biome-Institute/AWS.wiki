@@ -96,7 +96,7 @@ scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubunt
 
 ***
 
-Sources
+Resources
 
 [ABySS documentation](https://github.com/bcgsc/abyss)
 
