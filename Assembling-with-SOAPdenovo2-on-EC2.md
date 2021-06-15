@@ -19,7 +19,69 @@ If starting from a brand new instance with no previously installed software, the
 4. Download SOAPdenovo2: `sudo apt-get install soapdenovo2`
   - This will install 2 independent forms of the SOAPdenovo assembler, `soapdenovo2-127mer` and `soapdenovo2-63mer`. The numbers at the end, 127 and 63, respectively, correspond to the k-mer value used in assembly. For a better description of k-mers, go to the Assembly Basics page. Changing the k-mer value can dramatically change the amount of memory required by an assembly software to do the computation, so to the best of my knowledge the 127-mer software is written so that it needs/allocates more memory than the 63-mer software. Therefore implementing an assembly of the same Illumina data with all the same parameters including the k-mer value on both of the softwares should give the same result, but the 127-mer software will require more memory on the instance. If you are using a k-mer lower than 63 then you can use the `soapdenovo2-63mer` version.
 5. Using SOAPdenovo2!
-  - The basic command for SOAPdenovo2 looks like: ``
+  - The basic command for SOAPdenovo2 looks like: 
+
+`soapdenovo2-127mer all -s /path/to/config-file -K 63 -R -o /path/to/assembly/directory/assembly-output-filename 1>assembly.log 2>assembly.err`. 
+
+I'll break up this command so we can lookat each part of it. 
+
+  - First we'll look at  going to look at `/path/to/config-file`. SOAPdenovo2 requires a configuration file to run. The config file tells the assembler where to find the raw sequencing files (FASTA, FASTQ, or BAM) and has relevant information to them. Most of the information entered into the config file has default values, but you will want to write your own so that if reflects your experiment. The basic information to look at (and change if necessary) in this config file is:
+```
+### Global Information
+# Maximum lead length. The length of the longest read in your dataset.
+max_rd_len=150
+
+### Library Information
+# Multiple libraries can be submitted. Each library section starts with [LIB] and the following information 
+# before the next [LIB] call (if there is one) relates to that library section. (i.e. if only have 1 library, 
+# you only need to write [LIB] once)
+[LIB]
+
+# Average insert size of the library. You should know this from your experiment.
+avg_ins=150
+
+# This option takes value 0 or 1. It tells the assembler if the read sequences need to be complementarily reversed.
+# Illumima produces two types of paired-end libraries: a) forward-reverse, generated from fragmented DNA ends with
+# typical insert size less than 500 bp; b) reverse-forward, generated from circularizing libraries with typical insert
+# size greater than 2 Kb. The parameter "reverse_seq" should be set to indicate this: 0, forward-reverse; 1, reverse-forward.
+reverse_seq=0
+
+# This indicator decides in which part of the assembly the reads are used.
+# 1 = contig assembly only
+# 2 = scaffold assembly only
+# 3 = both contig and scaffold assembly
+# 4 = only gap closure
+asm_flags=3
+
+# Length of the longest read in this library
+rd_len_cutoff=150
+
+# The order in which these reads are used in scaffolding. If you had a second library, you could have them
+# used at the same time for scaffolding (make both have rank=1), or use one first then the other 
+# (one would be rank=1 and the other rank=2).
+rank=1
+
+# This parameter is the cutoff value of pair number for a reliable connection between two contigs or pre-scaffolds. 
+# Min for paired-end is 3. Min for mate-pair is 5.
+pair_num_cutoff=3
+
+# Minimum aligned length to contigs for a reliable read location (at least 32 for short insert size)
+map_len=32
+
+# Paired-end fastq files, read 1 file should always be followed by read 2 file.
+q1=/home/ubuntu/a-thaliana-kmer-analysis/data/SRR1946554_1.fastq
+q2=/home/ubuntu/a-thaliana-kmer-analysis/data/SRR1946554_2.fastq
+```
+I added some notes to the above variable descriptions from [https://home.cc.umanitoba.ca/~psgendb/doc/SOAP/SOAPdenovo-Trans-UsersGuide.html](https://home.cc.umanitoba.ca/~psgendb/doc/SOAP/SOAPdenovo-Trans-UsersGuide.html). You can go there, the [SOAPdenovo2 github](https://github.com/aquaskyline/SOAPdenovo2), or my [example config file](https://github.com/Green-Biome-Institute/AWS/blob/master/a-thaliana-soap-config) for more information on these variables.
+
+  - With the config file created, the next element of the command we can look at is `soapdenovo2-127mer all`. `soapdenovo2-127mer` is the command that finds the software to implement. Then, because SOAPdenovo2 runs through a series of protocols, by typing `all`, it will cycle through them, instead of being used one-by-one (though this is an option if you only need to use one module). These modules all have their own set of flags. In order to find out more information about them you can enter `soapdenovo2-127mer [module-name] --help` For example `soapdenovo2-127mer all --help` or `soapdenovo2-127mer pregraph --help`. The modules include:
+    - pregraph: Constructs the k-mer graph. k-mers are strings of nucleotides, which are used when finding possible overlaps between sequencing reads.
+    - sparse_pregraph: same as the pregraph function above, except that it only uses a subset of the k-mers found in the sequencing data, therefore decreasing the amount of memory needed to do the assembly. For the time being, skip this option.
+    - contig: Build contigs
+    - map: map the reads back onto the contigs. I believe this is done to provide information on the gaps for the following step, though I might be wrong. 
+    - scaff: Using the contigs and their estimated position, this tries to pair contigs with eachother, fill gaps between them, and position them relative to eachother, if possible.
+
+Now for an example using the 127-mer version of SOAPdenovo2 with a config file at `/home/ubuntu/a-thaliana/` named `a-thaliana` using 16 threads, a k-mer value of 63, outputting to the directory `/home/ubuntu/a-thaliana/`, with the output file prefix `a-thalia-output` and assembly logs named `assembly.log` and `assembly.err`: `soapdenovo2-127mer all -s /home/ubuntu/a-thaliana/a-thaliana -p 16 -K 63 -R -o /home/ubuntu/a-thaliana/a-thalia-output 1>assembly.log 2>assembly.err`
 
 
 
@@ -45,5 +107,6 @@ Resources:
 great documentation on using SOAPdenovo2 for genome assembly:
 [http://manpages.ubuntu.com/manpages/xenial/man1/soapdenovo-63mer.1.html](http://manpages.ubuntu.com/manpages/xenial/man1/soapdenovo-63mer.1.html)
 
-
+Good presentation from UCSC on using SOAPdenovo2
+[https://banana-slug.soe.ucsc.edu/_media/lecture_notes:soap_team2_report.pdf](https://banana-slug.soe.ucsc.edu/_media/lecture_notes:soap_team2_report.pdf)
 
