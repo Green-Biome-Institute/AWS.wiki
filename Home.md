@@ -50,8 +50,8 @@ Genome Assembly! Per Assemblathon 2(1), _"An assembler may produce an excellent 
   - [NECAT](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-NECAT-on-EC2)
   - [Raven](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Raven-on-EC2)
   - [wtdbg2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-wtdbg2-on-EC2)
-- Mixed short/long read
   - [Flye](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Flye-on-EC2)
+- Mixed short/long read
   - MaSuRCA
   - WENGAN
 - Assembly Polishing
