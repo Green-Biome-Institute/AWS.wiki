@@ -15,7 +15,7 @@ If you see any red X’s, it is most likely the result of a lack of IAM permissi
 
 ***
 
-**AWS Regions**
+_AWS Regions_
 
 ***
 
