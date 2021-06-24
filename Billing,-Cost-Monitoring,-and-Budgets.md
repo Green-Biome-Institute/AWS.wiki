@@ -24,7 +24,7 @@ At the end of each month AWS bills the account, which is paid either by a credit
 ***
 
 
-AWS allows us to set up budgets that are associated with any service on the GBI account. We will need to talk about the best way to implement this for our purposes. That way we can pair our needs with what AWS offers.
+AWS allows us to set up budgets that are associated with any service on the GBI account. We are currently talking about the best way to implement this for our purposes. That way we can pair our needs with what AWS offers.
 
 First, we can set up basic budgets with alerts. These budgets would be the first measure of monitoring usage. They can alert up to 10 people via email or text message that a budget is on its way to being exceeded. For example if you have a budget of $1000 for the month of July, you can set an alert that will tell you when your account has used some percentage of your total. If you set an alert at 80%, it will notify all the relevant people when $800 has been used. It can also be set to set an alert based on predicted usage. If the forecasted cost for the month is over your budget you will be alerted.
 
