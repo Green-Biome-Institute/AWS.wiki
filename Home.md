@@ -11,13 +11,12 @@ Contents:
 
 - [Introduction to Amazon Web Services (AWS)](https://github.com/Green-Biome-Institute/AWS/wiki/Introduction-to-Amazon-Web-Services-(AWS)) 
 - [Identity and Account Management (IAM) users and logging into the Green Biome Institute AWS account](https://github.com/Green-Biome-Institute/AWS/wiki/Identity-and-Account-Management-(IAM)-users-and-logging-into-the-Green-Biome-Institute-AWS-account)
+  - Organizing users
+  - Budgeting Resources
 - [Navigating the AWS Website](https://github.com/Green-Biome-Institute/AWS/wiki/Logging-In-and-Navigating-the-AWS-website)
 - [Tagging resources](https://github.com/Green-Biome-Institute/AWS/wiki/Resource-Tags)
   - Organization
   - Cost allocation
-- Managing users
-  - Organizing users
-  - Budgeting Resources
 - [AWS Elastic Cloud Computing (EC2) Instances](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances)
   - (maybe) Creating a new instance, reviewing the existing instances
   - Connecting to an instance
