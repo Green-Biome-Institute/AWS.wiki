@@ -16,6 +16,7 @@ The Cost Explorer is AWS's method for allowing the root user to track usage of A
 At the end of each month AWS bills the account, which is paid either by a credit card on file or deducted from the money given to us through grants.
 
 
+***
 
 **Budgets**
 
