@@ -15,8 +15,8 @@ Contents:
   - Budgeting Resources
 - [Navigating the AWS Website](https://github.com/Green-Biome-Institute/AWS/wiki/Logging-In-and-Navigating-the-AWS-website)
 - [Tagging resources](https://github.com/Green-Biome-Institute/AWS/wiki/Resource-Tags)
-  - Organization
-  - Cost allocation
+  - Metadata of AWS resources
+  - Cost allocation / monitoring
 - [AWS Elastic Cloud Computing (EC2) Instances](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances)
   - (maybe) Creating a new instance, reviewing the existing instances
   - Connecting to an instance
