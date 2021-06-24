@@ -12,18 +12,19 @@ Contents:
 - [Introduction to Amazon Web Services (AWS)](https://github.com/Green-Biome-Institute/AWS/wiki/Introduction-to-Amazon-Web-Services-(AWS)) 
 - [Identity and Account Management (IAM) users and logging into the Green Biome Institute AWS account](https://github.com/Green-Biome-Institute/AWS/wiki/Identity-and-Account-Management-(IAM)-users-and-logging-into-the-Green-Biome-Institute-AWS-account)
   - Organizing users
-  - Budgeting Resources
+  - Budgeting resources
 - [Navigating the AWS Website](https://github.com/Green-Biome-Institute/AWS/wiki/Logging-In-and-Navigating-the-AWS-website)
 - [Tagging resources](https://github.com/Green-Biome-Institute/AWS/wiki/Resource-Tags)
   - Metadata of AWS resources
   - Cost allocation / monitoring
+- [Billing, cost monitoring, and budgets](https://github.com/Green-Biome-Institute/AWS/wiki/Billing,-Cost-Monitoring,-and-Budgets)
 - [AWS Elastic Cloud Computing (EC2) Instances](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances)
   - (maybe) Creating a new instance, reviewing the existing instances
   - Connecting to an instance
     - EC2 Connect
     - SSH / CLI (Command Line Interface)
-  - Uploading Software to an AWS Instance
-  - Running Software in an AWS Instance
+  - Uploading software to an AWS Instance
+  - Running software in an AWS Instance
   - Connecting to the S3 bucket with the relevant data
   - Where to find/download the results
   - Allocating more EBS storage to an existing EC2 instance
