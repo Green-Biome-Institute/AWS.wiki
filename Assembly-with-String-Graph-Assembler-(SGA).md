@@ -16,7 +16,7 @@ assemble - Construct contigs from a string graph
 ```
 [source](https://github.com/jts/sga/wiki/sga-subprograms)
 
-As you can see, each subprogram has a dedicated purpose. Though it may prove not possible to use these modules with data processed by other assemblers that use a different algorithm (SGA would not be able to construct contigs from a De Bruijn graph, like that of SOAPdenovo2), each of these modules can be thought of as an individual tool for you. For example if you type 
+As you can see, each subprogram has a dedicated purpose. Though it may prove not possible to use all of these modules with data processed by other assemblers that use a different algorithm (SGA would not be able to construct contigs from a De Bruijn graph, like that of SOAPdenovo2), each of these modules can be thought of as an individual tool for you. For example if you type 
 
 ```
 sga preprocess --help
