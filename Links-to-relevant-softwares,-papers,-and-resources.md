@@ -1,4 +1,4 @@
-**Here is a list of resources that I've found useful or relevant for genome assembly tools and plant genetics:**
+## Here is a list of resources that I've found useful or relevant for genome assembly tools and plant genetics:
 
 This has a good collection of many free and open source softwares related to genome assembly:
 [https://bioinformaticshome.com/tools/wga/wga.html](https://bioinformaticshome.com/tools/wga/wga.html)
@@ -61,46 +61,10 @@ Assembly QC:
 Websites with helpful information:
 Context for the N50 metric: [http://www.acgt.me/blog/2013/7/8/why-is-n50-used-as-an-assembly-metric.html](http://www.acgt.me/blog/2013/7/8/why-is-n50-used-as-an-assembly-metric.html)
 
-Papers:
-
-Jung, H., Jeon, M. S., Hodgett, M., Waterhouse, P., & Eyun, S. Il. (2020). Comparative Evaluation of Genome Assemblers from Long-Read Sequencing for Plants and Crops. Journal of Agricultural and Food Chemistry, 68(29), 7670–7677. [https://doi.org/10.1021/acs.jafc.0c01647](https://doi.org/10.1021/acs.jafc.0c01647)
-
-Murigneux, V., Rai, S. K., Furtado, A., Bruxner, T. J. C., Tian, W., Harliwong, I., Wei, H., Yang, B., Ye, Q., Anderson, E., Mao, Q., Drmanac, R., Wang, O., Peters, B. A., Xu, M., Wu, P., Topp, B., Coin, L. J. M., & Henry, R. J. (2021). Comparison of long-read methods for sequencing and assembly of a plant genome. GigaScience, 9(12), 1–11. [https://doi.org/10.1093/gigascience/giaa146](https://doi.org/10.1093/gigascience/giaa146)
-
-Michael, T. P., & VanBuren, R. (2020). Building near-complete plant genomes. Current Opinion in Plant Biology, 54, 26–33. [https://doi.org/10.1016/j.pbi.2019.12.009](https://doi.org/10.1016/j.pbi.2019.12.009)
-
-Bradnam, K. R., Fass, J. N., Alexandrov, A., Baranay, P., Bechner, M., Birol, I., Boisvert, S., Chapman, J. A., Chapuis, G., Chikhi, R., Chitsaz, H., Chou, W. C., Corbeil, J., Fabbro, C. Del, Docking, R. R., Durbin, R., Earl, D., Emrich, S., Fedotov, P., … Korf, I. F. (2013). Assemblathon 2: Evaluating de novo methods of genome assembly in three vertebrate species. GigaScience, 2(1), 1–31. [https://doi.org/10.1186/2047-217X-2-10](https://doi.org/10.1186/2047-217X-2-10)
-
-Salzberg, S. L., Phillippy, A. M., Zimin, A., Puiu, D., Magoc, T., Koren, S., Treangen, T. J., Schatz, M. C., Delcher, A. L., Roberts, M., Marçais, G., Pop, M., & Yorke, J. A. (2012). GAGE: A critical evaluation of genome assemblies and assembly algorithms (Genome Research (2012) 22 (557-567)). Genome Research, 22(6), 1196. [https://doi.org/10.1101/gr.131383.111.22](https://doi.org/10.1101/gr.131383.111.22)
-
-Koren, S., Walenz, B. P., Berlin, K., Miller, J. R., Bergman, N. H., & Phillippy, A. M. (2017). Canu: Scalable and accurate long-read assembly via adaptive κ-mer weighting and repeat separation. Genome Research, 27(5), 722–736. https://doi.org/10.1101/gr.215087.116
-Soltis, P. S., & Soltis, D. E. (2021). Plant genomes: Markers of evolutionary history and drivers of evolutionary change. Plants, People, Planet, 3(1), 74–82. [https://doi.org/10.1002/ppp3.10159](https://doi.org/10.1002/ppp3.10159)
-
-Chen, Y., Nie, F., Xie, S. Q., Zheng, Y. F., Dai, Q., Bray, T., Wang, Y. X., Xing, J. F., Huang, Z. J., Wang, D. P., He, L. J., Luo, F., Wang, J. X., Liu, Y. Z., & Xiao, C. Le. (2021). Efficient assembly of nanopore reads via highly accurate and intact error correction. Nature Communications, 12(1), 1–10. [https://doi.org/10.1038/s41467-020-20236-7](https://doi.org/10.1038/s41467-020-20236-7)
-
-Zhang, X., Chen, X., Liang, P., & Tang, H. (2018). Cataloging Plant Genome Structural Variations. Current Issues in Molecular Biology, 27, 181–194. [https://doi.org/10.21775/cimb.027.181](https://doi.org/10.21775/cimb.027.181)
-
-Wicker, T., Schulman, A. H., Tanskanen, J., Spannagl, M., Twardziok, S., Mascher, M., Springer, N. M., Li, Q., Waugh, R., Li, C., Zhang, G., Stein, N., Mayer, K. F. X., & Gundlach, H. (2017). The repetitive landscape of the 5100 Mbp barley genome. Mobile DNA, 8(1), 1–16. [https://doi.org/10.1186/s13100-017-0102-3](https://doi.org/10.1186/s13100-017-0102-3)
-
-De La Torre, A. R., Birol, I., Bousquet, J., Ingvarsson, P. K., Jansson, S., Jones, S. J. M., Keeling, C. I., MacKay, J., Nilsson, O., Ritland, K., Street, N., Yanchuk, A., Zerbe, P., & Bohlmann, J. (2014). Insights into conifer giga-genomes. Plant Physiology, 166(4), 1724–1732. [https://doi.org/10.1104/pp.114.248708](https://doi.org/10.1104/pp.114.248708)
-
-Shasta
-[Efficient de novo assembly of eleven human genomes using PromethION sequencing and a novel nanopore toolkit](https://www.biorxiv.org/content/10.1101/715722v1.full.pdf)
-
-Hamilton, J. P., & Robin Buell, C. (2012). Advances in plant genome sequencing. Plant Journal, 70(1), 177–190. [https://doi.org/10.1111/j.1365-313X.2012.04894.x](https://doi.org/10.1111/j.1365-313X.2012.04894.x)
-
-Li, F. W., & Harkess, A. (2018). A guide to sequence your favorite plant genomes. Applications in Plant Sciences, 6(3), 1–7. [https://doi.org/10.1002/aps3.1030](https://doi.org/10.1002/aps3.1030)
-
-Good list of plant genome databases: Ong, Q., Nguyen, P., Phuong Thao, N., & Le, L. (2016). Bioinformatics Approach in Plant Genomic Research. Current Genomics, 17(4), 368–378. [https://doi.org/10.2174/1389202917666160331202956](https://doi.org/10.2174/1389202917666160331202956)
-
-Thudi, M., Li, Y., Jackson, S. A., May, G. D., & Varshney, R. K. (2012). Current state-of-art of sequencing technologies for plant genomics research. Briefings in Functional Genomics, 11(1), 3–11. [https://doi.org/10.1093/bfgp/elr045](https://doi.org/10.1093/bfgp/elr045)
-
-Longest sequenced/assembled genome: Meyer, A., Schloissnig, S., Franchini, P., Du, K., Woltering, J., Irisarri, I., Wong, W. Y., Nowoshilow, S., Kneitz, S., Kawaguchi, A., Fabrizius, A., Xiong, P., Dechaud, C., Spaink, H., Volff, J.-N., Simakov, O., Burmester, T., Tanaka, E. M., & Schartl, M. (2021). Giant lungfish genome elucidates the conquest of land by vertebrates. Nature, 590(July 2020). [https://doi.org/10.1038/s41586-021-03198-8](https://doi.org/10.1038/s41586-021-03198-8)
-
-Orozco-Arias, S., Isaza, G., & Guyot, R. (2019). Retrotransposons in plant genomes: Structure, identification, and classification through bioinformatics and machine learning. International Journal of Molecular Sciences, 20(15). [https://doi.org/10.3390/ijms20153837](https://doi.org/10.3390/ijms20153837)
 
 
-**Assembler Comparisons** (some of these are the papers that describe the assembler itself, some are just studies comparing them with different data sets or types of data [like bacterial vs plant]):
+### Assembler Comparison Papers
+_Some of these are the papers that describe a novel assembler itself, some are just studies comparing them with different data sets or types of data (like bacterial vs plant)_:
 
 Wu, X., Heffelfinger, C., Zhao, H., & Dellaporta, S. L. (2019). **Benchmarking variant identification tools for plant diversity discovery**. BMC Genomics, 20(1), 1–15. [https://doi.org/10.1186/s12864-019-6057-7](https://doi.org/10.1186/s12864-019-6057-7)
 
@@ -112,6 +76,7 @@ Chen, Y., Nie, F., Xie, S. Q., Zheng, Y. F., Dai, Q., Bray, T., Wang, Y. X., Xin
 
 Jung, H., Winefield, C., Bombarely, A., Prentis, P., & Waterhouse, P. (2019). **Tools and Strategies for Long-Read Sequencing and De Novo Assembly of Plant Genomes**. Trends in Plant Science, 24(8), 700–724. [https://doi.org/10.1016/j.tplants.2019.05.003](https://doi.org/10.1016/j.tplants.2019.05.003)
 
+_Shasta_
 Shafin, K., Pesout, T., Lorig-Roach, R., Haukness, M., Olsen, H. E., Bosworth, C., Armstrong, J., Tigyi, K., Maurer, N., Koren, S., Sedlazeck, F. J., Marschall, T., Mayes, S., Costa, V., Zook, J. M., Liu, K. J., Kilburn, D., Sorensen, M., Munson, K. M., … Paten, B. (2019). **Efficient de novo assembly of eleven human genomes using PromethION sequencing and a novel nanopore toolkit**. BioRxiv. [https://doi.org/10.1101/715722](https://doi.org/10.1101/715722)
 
 Vaser, R., Sović, I., Nagarajan, N., & Šikić, M. (2017). **Fast and accurate de novo genome assembly from long uncorrected reads**. Genome Research, 27(5), 737–746. [https://doi.org/10.1101/gr.214270.116](https://doi.org/10.1101/gr.214270.116)
@@ -140,4 +105,23 @@ Jung, H., Jeon, M. S., Hodgett, M., Waterhouse, P., & Eyun, S. Il. (2020). **Com
 
 Koren, S., Walenz, B. P., Berlin, K., Miller, J. R., Bergman, N. H., & Phillippy, A. M. (2017). **Canu: Scalable and accurate long-read assembly via adaptive κ-mer weighting and repeat separatio**n. Genome Research, 27(5), 722–736. [https://doi.org/10.1101/gr.215087.116](https://doi.org/10.1101/gr.215087.116)
 
+### Papers related to long assemblies or plant assemblies:
+
+Koren, S., Walenz, & Soltis, D. E. (2021). **Plant genomes: Markers of evolutionary history and drivers of evolutionary change**. Plants, People, Planet, 3(1), 74–82. [https://doi.org/10.1002/ppp3.10159](https://doi.org/10.1002/ppp3.10159)
+
+Zhang, X., Chen, X., Liang, P., & Tang, H. (2018). **Cataloging Plant Genome Structural Variations**. Current Issues in Molecular Biology, 27, 181–194. [https://doi.org/10.21775/cimb.027.181](https://doi.org/10.21775/cimb.027.181)
+
+Wicker, T., Schulman, A. H., Tanskanen, J., Spannagl, M., Twardziok, S., Mascher, M., Springer, N. M., Li, Q., Waugh, R., Li, C., Zhang, G., Stein, N., Mayer, K. F. X., & Gundlach, H. (2017). **The repetitive landscape of the 5100 Mbp barley genome**. Mobile DNA, 8(1), 1–16. [https://doi.org/10.1186/s13100-017-0102-3](https://doi.org/10.1186/s13100-017-0102-3)
+
+De La Torre, A. R., Birol, I., Bousquet, J., Ingvarsson, P. K., Jansson, S., Jones, S. J. M., Keeling, C. I., MacKay, J., Nilsson, O., Ritland, K., Street, N., Yanchuk, A., Zerbe, P., & Bohlmann, J. (2014). **Insights into conifer giga-genomes**. Plant Physiology, 166(4), 1724–1732. [https://doi.org/10.1104/pp.114.248708](https://doi.org/10.1104/pp.114.248708)
+
+Hamilton, J. P., & Robin Buell, C. (2012). **Advances in plant genome sequencing**. Plant Journal, 70(1), 177–190. [https://doi.org/10.1111/j.1365-313X.2012.04894.x](https://doi.org/10.1111/j.1365-313X.2012.04894.x)
+
+Li, F. W., & Harkess, A. (2018). **A guide to sequence your favorite plant genomes**. Applications in Plant Sciences, 6(3), 1–7. [https://doi.org/10.1002/aps3.1030](https://doi.org/10.1002/aps3.1030)
+
+Good list of plant genome databases: Ong, Q., Nguyen, P., Phuong Thao, N., & Le, L. (2016). **Bioinformatics Approach in Plant Genomic Research**. Current Genomics, 17(4), 368–378. [https://doi.org/10.2174/1389202917666160331202956](https://doi.org/10.2174/1389202917666160331202956)
+
+Longest sequenced/assembled genome: Meyer, A., Schloissnig, S., Franchini, P., Du, K., Woltering, J., Irisarri, I., Wong, W. Y., Nowoshilow, S., Kneitz, S., Kawaguchi, A., Fabrizius, A., Xiong, P., Dechaud, C., Spaink, H., Volff, J.-N., Simakov, O., Burmester, T., Tanaka, E. M., & Schartl, M. (2021). **Giant lungfish genome elucidates the conquest of land by vertebrates**. Nature, 590(July 2020). [https://doi.org/10.1038/s41586-021-03198-8](https://doi.org/10.1038/s41586-021-03198-8)
+
+Orozco-Arias, S., Isaza, G., & Guyot, R. (2019). **Retrotransposons in plant genomes: Structure, identification, and classification through bioinformatics and machine learning**. International Journal of Molecular Sciences, 20(15). [https://doi.org/10.3390/ijms20153837](https://doi.org/10.3390/ijms20153837)
 
