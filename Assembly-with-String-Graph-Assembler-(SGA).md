@@ -13,8 +13,8 @@ fm-merge - Efficiently merge reads that can be unambiguously assembled
 correct - Correct base calling errors in a set of reads
 filter - Remove duplicate and low quality sequences
 assemble - Construct contigs from a string graph
-(source)[https://github.com/jts/sga/wiki/sga-subprograms]
 ```
+[source](https://github.com/jts/sga/wiki/sga-subprograms)
 
 As you can see, each subprogram has a dedicated purpose. Though it may prove not possible to use these modules with data processed by other assemblers that use a different algorithm (SGA would not be able to construct contigs from a De Bruijn graph, like that of SOAPdenovo2), each of these modules can be thought of as an individual tool for you. For example if you type 
 
