@@ -119,7 +119,7 @@ Check it is installed
 ```
 5. Using BUSCO!
 
-One note before using BUSCO. For some reason I cannot figure out how to keep metaeuk in the environments PATH. When you exit the EC2 instance, it deletes itself from PATH. The simple fix is to use the commands:
+One note before using BUSCO. For some reason I cannot figure out how to keep metaeuk in the environment PATH. When you exit the EC2 instance, it deletes itself from PATH. The simple fix is to use the commands:
 ```
   - $ cd
   - $ export PATH=$(pwd)/metaeuk/bin/:$PATH
