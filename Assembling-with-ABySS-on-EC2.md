@@ -61,11 +61,11 @@ mkdir my_genome_assembly
 6. Copy the data to this new folder 
   - From your local computer using scp: 
 ```
-scp -i /path/to/keypairs/keypair.pem local/path/to/data/filename.fastq ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/data_folder_name
+scp -i /path/to/keypairs/keypair.pem local/path/to/data/filename.fastq ec2-user@ec2-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/data_folder_name
 ```
 - example: 
 ```
-scp -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem local_path_to_data_files/sequencing_files.fastq ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com:~/my_genome_assembly
+scp -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem local_path_to_data_files/sequencing_files.fastq ec2-user@ec2-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/my_genome_assembly
 ```
 7. Using ABySS!
 - ABySS is very well documented. For a full explanation of all the customizable flags you can use, check out the [documentation](https://github.com/bcgsc/abyss). With that said, I will show a basic command and explain a couple of the flags I've used.
