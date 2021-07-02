@@ -117,3 +117,10 @@ Check it is installed
   - $ cd quast
   - /quast$ sudo python3 ./setup.py install_full
 ```
+5. Using BUSCO!
+
+
+Basic command:
+/home/ubuntu/.local/bin/busco -i a-thaliana-output.scafSeq -l viridiplantae_odb10 -o a-thaliana-BUSCO -m genome
+
+/home/ubuntu/.local/bin/busco -i a-thaliana-output.scafSeq -l embryophyta_odb10 -o a-thaliana-BUSCO -m genome
