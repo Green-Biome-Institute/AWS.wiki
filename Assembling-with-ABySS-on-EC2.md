@@ -30,7 +30,7 @@ ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-21
 ```
     - $ git clone https://github.com/sparsehash/sparsehash.git
     - $ cd sparsehash/
-    - /sparsehash$ ./configure./configure
+    - /sparsehash$ ./configure
     - /sparsehash$ make
     - /sparsehash$ make check
     - /sparsehash$ sudo make install
