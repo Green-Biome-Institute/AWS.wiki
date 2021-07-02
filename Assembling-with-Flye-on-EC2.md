@@ -14,7 +14,7 @@ If starting a brand new instance without Flye and its dependencies uploaded alre
 ```
 $ ssh -i /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com
 ```
-  - example:
+example:
 ```
 ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com
 ```
@@ -48,28 +48,34 @@ Lastly
   - $ cd Flye
   - $ python setup.py install
 ```
-  - `git clone https://github.com/fenderglass/Flye`
-  - `cd Flye`
-  - `python setup.py install`
-5. Make a folder to organize your data and the results that will come from the assembly: `mkdir data_folder_name`
-  - example: 
+
+6. Make a folder to organize your data and the results that will come from the assembly: `mkdir data_folder_name`
+example: 
 ```
 mkdir my_genome_assembly
 ```
-6. Copy the data to this new folder 
+7. Copy the data to this new folder 
   - From your local computer using scp: 
 ```
 scp -i /path/to/keypairs/keypair.pem local/path/to/data/filename.fastq ec2-user@ec2-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/data_folder_name
 ```
-- example: 
+example: 
 ```
 scp -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem local_path_to_data_files/sequencing_files.fastq ec2-user@eec2-54-215-243-118.us-west-1.compute.amazonaws.com:~/my_genome_assembly
 ```
-9. Assemble your genome with Flye! Here's an example for oxford nanopore data of Lambda Phage: `flye --nano-raw /home/ubuntu/lambda-ont-data/fastq_runid_5dd3f31631aaf8b094e6dfd522b916c92d81e5a c_0.fastq --genome-size 48502 --out-dir ~/lambda-ont-flye-results/ --threads 4 `
-10. Downloading your results.
+8. Assemble your genome with Flye! Here's an example for oxford nanopore data of Lambda Phage: 
+```
+flye --nano-raw /home/ubuntu/lambda-ont-data/fastq_runid_5dd3f31631aaf8b094e6dfd522b916c92d81e5a c_0.fastq --genome-size 48502 --out-dir ~/lambda-ont-flye-results/ --threads 4 
+```
+9. Downloading your results.
   - Results from Flye are saved in the folder that you direct it to with the flag `--out-dir [folder-name]`. We can once again use the scp command from step 8 (with a slight change) to copy the results to our local storage. We will also use the flag `-r`, which will copy through all the files in a given folder recursively (2 flags can be sent together, so `-r` and `-i` will be `-ri` [note, not `-ir`, order matters]) scp, -ir, keypair, results-on-ec2-instance, local file:
-  - `scp -ri /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/data_folder_name/results_folder_name local/path/to/results_folder`
-  - Example: `scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubuntu@ec2-44-242-148-188.us-west-2.compute.amazonaws.com:~/lambda-phage-data/lambda-phage-ont /Users/flintmitchell/Desktop/GBI/Results`
+```
+scp -ri /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/data_folder_name/results_folder_name local/path/to/results_folder
+```
+example: 
+```
+scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubuntu@ec2-44-242-148-188.us-west-2.compute.amazonaws.com:~/lambda-phage-data/lambda-phage-ont /Users/flintmitchell/Desktop/GBI/Results
+```
 
 
 Just like with the other assemblers, I will be updating this page with more information on how Flye actually works and the parameters that we can change to optimize our assemblies. For now, if you would like more information, check out the Flye github: [https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#examples](https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#examples)
