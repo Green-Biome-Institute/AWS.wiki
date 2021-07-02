@@ -1,7 +1,8 @@
 This page will help you if you would like to run ABySS to assemble a genome using short-read Illumina data in AWS.
 
-**ABySS on Ubuntu**
+# ABySS on Ubuntu
 
+_De Bruijn Graph large genome assembly using short reads_
 
 ***
 
