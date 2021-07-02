@@ -1,0 +1,119 @@
+This page will help you if you would like to run BUSCO or QUAST to check the quality of your assemblies
+
+# BUSCO / QUAST on Ubuntu
+
+_BUSCO: Assessing the completeness of genome assemblies and gene sets using single-copy orthologs._
+
+_QUAST: QUAST stands for QUality ASsessment Tool. It evaluates genome/metagenome assemblies by computing various metrics. The current QUAST toolkit includes the general QUAST tool for genome assemblies, MetaQUAST, the extension for metagenomic datasets, QUAST-LG, the extension for large genomes (e.g., mammalians), and Icarus, the interactive visualizer for these tools._
+***
+
+
+1. Start Ubuntu Instance with a 64-bit (ARM) processor
+2. Log in through terminal: 
+```
+$ ssh -i /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com
+```
+  - example:
+```
+ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com
+```
+3. Set up the basics and dependencies:
+- Downloading Python and Pip
+```
+  - $ cd
+  - $ sudo apt update && sudo apt upgrade
+  - $ sudo apt install build-essential
+  - $ sudo apt install python3.8
+  - $ sudo apt install python3-pip
+```
+- Biopython and Pandas
+```
+  - $ cd
+  - $ pip3 install biopython pandas
+  - $ cd /home/ubuntu/.local/bin
+  - /.local/bin$ export PATH=$PATH:$(pwd)
+```
+- tBlastn 2.2+
+```
+Downloading the tar.gz file from here: [https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
+scp copy that .tar.gz file from your computer to the EC2 instance:
+  - $ scp -i ~/Desktop/GBI/AWS/AWS_keypairs/r5large-gbi-keypair.pem ncbi-blast-2.12.0+-x64-linux.tar.gz ubuntu@ec2-xx-xxx-xx-xx.us-west-2.compute.amazonaws.com:/home/ubuntu
+Now back on the EC2 instance:
+  - $ cd
+  - $ tar -zxvf ncbi-blast-2.12.0+-x64-linux.tar.gz
+  - $ rm ncbi-blast-2.12.0+-x64-linux.tar.gz
+```
+- Augustus
+```
+  - $ cd
+  - $ sudo apt install libboost-iostreams-dev zlib1g-dev libgsl-dev libboost-all-dev libsuitesparse-dev liblpsolve55-dev libsqlite3-dev libmysql++-dev libbamtools-dev samtools libhts-dev
+  - $ git clone https://github.com/Gaius-Augustus/Augustus.git
+  - $ cd Augustus/
+  - /Augustus$ make
+  - /Augustus$ sudo make install
+To check success of global install	:
+  - /Augustus$ augustus --help
+```
+- Prodigal
+```
+  - $ cd
+  - $ git clone https://github.com/hyattpd/Prodigal
+  - $ cd Prodigal/
+  - /Prodigal$ make
+  - /Prodigal$ sudo make install
+```
+- Metaeuk
+```
+  - $ cd
+  - $ wget https://mmseqs.com/metaeuk/metaeuk-linux-sse41.tar.gz
+  - $ tar -zxvf metaeuk-linux-sse41.tar.gz
+  - $ cd metaeuk/bin/
+  - /metaeuk/bin$ export PATH=$PATH:$(pwd)
+  - $ cd
+  - $ rm metaeuk-linux-sse41.tar.gz
+```
+- Hmmer
+```
+  - $ sudo apt install hmmer
+```
+- SEPP
+```
+  - $ cd
+  - $ git clone https://github.com/smirarab/sepp.git
+  - $ cd sepp
+  - /sepp$ python3 setup.py config
+  - /sepp$ sudo python3 setup.py install
+```
+- R
+```
+  - $ cd
+  - $ sudo apt update -qq
+  - $ sudo apt install --no-install-recommends software-properties-common dirmngr
+  - $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E298A3A825C0D65DFD57CBB651716619E084DAB9
+  - $ sudo add-apt-repository "deb https://cloud.r-project.org/bin/linux/ubuntu $(lsb_release -cs)-cran40/"
+  - $ sudo apt install --no-install-recommends r-base
+```
+- ggplot2
+```
+  - $ sudo apt-get install r-base-dev
+  - $ sudo add-apt-repository ppa:c2d4u.team/c2d4u4.0+
+press ENTER
+  - $ sudo apt-get install -y r-cran-ggplot2
+```
+4. Setting up BUSCO and QUAST:
+- BUSCO
+```
+  - $ cd
+  - $ git clone https://gitlab.com/ezlab/busco.git
+  - $ cd busco/
+  - /busco$ python3 setup.py install --user
+Check it is installed
+  - $ busco --help
+```
+- QUAST
+```
+  - $ cd
+  - $ git clone https://github.com/ablab/quast.git
+  - $ cd quast
+  - /quast$ sudo python3 ./setup.py install_full
+```
