@@ -9,37 +9,62 @@ _If you are using an instance that is already assembled to run Flye, start at st
 ami-0aac70556c389dab1` and name `GBI_FlyeAssembler_Ubuntu_x86_r5.xlarge`. To create an instance from this, follow the instructions on the [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances).
 
 If starting a brand new instance without Flye and its dependencies uploaded already, go the [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances) to build and launch the new instance, then follow all of these steps:
-1. Start Ubuntu Instance with a 64-bit (x86) processor.
-2. Log in through terminal: `ssh -i /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com`
-  - example: `ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com`
-3. Updating apt and downloading Flye dependencies on the instance:
-  - Update apt: `sudo apt update`
-  - Upgrade apt: `sudo apt upgrade`
-  - Install gcc: `sudo apt install gcc`
-  - Install G++: `sudo apt install g++`
-  - Install GNU Make: `sudo apt install make`
-  - Check to make sure git is installed (it should be): `git --version`
-  - Install zlib: `sudo apt install zlib1g zlib1g-dev`
+1. Start Ubuntu Instance with a 64-bit (ARM) processor
+2. Log in through terminal: 
+```
+$ ssh -i /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com
+```
+  - example:
+```
+ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com
+```
+3. Set up the basics and dependencies:
+```
+  - $ sudo apt update &&  sudo apt-get upgrade
+  - $ sudo apt install build-essential g++ make zlib1g zlib1g-dev
+```
 4. Download miniconda (Anaconda Python but without unnecessary packages since this instance will only need certain packages). 
-  - `wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh`
-  - `bash Miniconda3-latest-Linux-x86_64.sh`
-  - Enter ‘yes’ for the default settings.
-  - Remove the miniconda installer file: `rm Miniconda3-latest-Linux-x86_64.sh`
-  - Enter a shell by typing: `bash`
-  - If you did not enter yes for the miniconda assembly to initialize conda (this sets the correct PATH for your conda environment), use the following: 
-    - `conda init bash`
-    - `source ~/.bashrc`
-  - Update conda: `conda update --name base conda --yes`
+```
+  - $ cd
+  - $ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+  - $ bash Miniconda3-latest-Linux-x86_64.sh
+Press enter to scroll down the license agreement
+Enter ‘yes’ for the default settings
+Next
+  - $ rm Miniconda3-latest-Linux-x86_64.sh
+[ #
+If you accidentally did not enter yes for the miniconda assembly to initialize conda (this sets the correct PATH for your conda environment), use the following: 
+  - $ conda init bash
+  - $ source ~/.bashrc
+ # ]
+Lastly
+  - $ conda update --name base conda --yes
+```
+
 5. Install Flye
+```
+  - $ cd
+  - $ git clone https://github.com/fenderglass/Flye
+  - $ cd Flye
+  - $ python setup.py install
+```
   - `git clone https://github.com/fenderglass/Flye`
   - `cd Flye`
   - `python setup.py install`
-6. If you are using S3, download awscli to gain access to S3 storage buckets: `sudo apt install awscli`
-7. Make a folder to organize your data and the results that will come from the assembly: `mkdir data_folder_name`
-  - example: `mkdir my_genome_assembly`
-8. Copy data from local or S3 to your data folder: 
-  - S3: `aws s3 cp s3://[bucket-name]/[desired-file] [path/to/instance/location]`
-  - SCP: `scp -i /path/my-key-pair.pem /local_path/file.filename ec2-user@my-instance-public-dns-name.compute-1.amazonaws.com:ec2_path/destination`
+5. Make a folder to organize your data and the results that will come from the assembly: `mkdir data_folder_name`
+  - example: 
+```
+mkdir my_genome_assembly
+```
+6. Copy the data to this new folder 
+  - From your local computer using scp: 
+```
+scp -i /path/to/keypairs/keypair.pem local/path/to/data/filename.fastq ec2-user@ec2-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/data_folder_name
+```
+- example: 
+```
+scp -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem local_path_to_data_files/sequencing_files.fastq ec2-user@eec2-54-215-243-118.us-west-1.compute.amazonaws.com:~/my_genome_assembly
+```
 9. Assemble your genome with Flye! Here's an example for oxford nanopore data of Lambda Phage: `flye --nano-raw /home/ubuntu/lambda-ont-data/fastq_runid_5dd3f31631aaf8b094e6dfd522b916c92d81e5a c_0.fastq --genome-size 48502 --out-dir ~/lambda-ont-flye-results/ --threads 4 `
 10. Downloading your results.
   - Results from Flye are saved in the folder that you direct it to with the flag `--out-dir [folder-name]`. We can once again use the scp command from step 8 (with a slight change) to copy the results to our local storage. We will also use the flag `-r`, which will copy through all the files in a given folder recursively (2 flags can be sent together, so `-r` and `-i` will be `-ri` [note, not `-ir`, order matters]) scp, -ir, keypair, results-on-ec2-instance, local file:
