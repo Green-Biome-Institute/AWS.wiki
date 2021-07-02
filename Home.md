@@ -44,7 +44,7 @@ Genome Assembly! Per Assemblathon 2(1), _"An assembler may produce an excellent 
   - ALLPATHS-LG
   - SPAdes
   - [SGA](https://github.com/Green-Biome-Institute/AWS/wiki/Assembly-with-String-Graph-Assembler-(SGA))
-  - SparseAssembler
+  - [SparseAssembler](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-SparseAssembler-on-EC2)
 - Long read:
   - [Canu](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Canu-on-EC2)
   - [Shasta](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Shasta-on-EC2)
