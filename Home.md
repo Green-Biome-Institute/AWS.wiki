@@ -53,7 +53,7 @@ Genome Assembly! Per Assemblathon 2(1), _"An assembler may produce an excellent 
   - [wtdbg2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-wtdbg2-on-EC2)
   - [Flye](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Flye-on-EC2)
 - Mixed short/long read
-  - MaSuRCA
+  - [MaSuRCA](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-MaSuRCA-on-EC2)
   - WENGAN
 - Assembly Polishing
   - Racon
