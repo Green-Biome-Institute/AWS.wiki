@@ -1,0 +1,58 @@
+This page will help you if you would like to run MaSuRCA to do a hybrid assembly of a genome using both short-read Illumina data and long-read PacBio or ONT data in AWS.
+
+# MaSuRCA on Ubuntu
+
+_The MaSuRCA assembler combines the benefits of deBruijn graph and Overlap-Layout-Consensus assembly approaches_
+([MaSuRCA github](https://github.com/alekseyzimin/masurca))
+
+***
+
+If you are using an instance that is already assembled to run MaSuRCA, start at step ______. (__/__/__) The current custom EC2 MaSuRCA AMI for GBI has the ID ________ and name ________. To create an instance from this, follow the instructions on the EC2 page.
+
+If starting from a brand new instance with no previously installed software, then follow all of these steps (further help can be found on [EC2 page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances):
+
+1. Start Ubuntu Instance with a 64-bit (ARM) processor
+2. Log in through terminal: 
+```
+  - $ ssh -i /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com
+```
+  - example:
+```
+  - $ ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ubuntu@ec2-54-215-243-118.us-west-1.compute.amazonaws.com
+```
+3. Set up the basics and dependencies:
+  - Update/upgrade apt-get, download the build-essentials for building/installing new softwares, and clang: 
+```
+  - $ sudo apt update &&  sudo apt-get upgrade
+  - $ sudo apt install build-essential
+  - $ sudo apt install clang libboost-all-dev libopenmpi-dev
+  - $ sudo apt install libbz2-1.0 libbz2-dev libbz2-ocaml libbz2-ocaml-dev
+```
+4. Install MaSuRCA
+```
+On your personal or lab computer, download the most recent distribution from [https://github.com/alekseyzimin/masurca/releases](https://github.com/alekseyzimin/masurca/releases) and then copy it to the EC2 instance
+    - $ scp -i /path/to/keypairs/keypair.pem local/path/to/MaSuRCA-release.tar.gz ubuntu@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com
+Then back on the EC2 instance, unzip and install it using the following commands:
+    - $ tar -zxvf MaSuRCA-4.0.3.tar.gz 
+    - $ cd MaSuRCA-4.0.3/
+    - $ BOOST_ROOT=install ./install.sh
+```
+5. Make a folder to organize your data and the results that will come from the assembly: `mkdir data_folder_name`
+  - example: 
+```
+mkdir my_genome_assembly
+```
+6. Copy the data to this new folder 
+  - From your local computer using scp: 
+```
+    - $ scp -i /path/to/keypairs/keypair.pem local/path/to/data/filename.fastq ec2-user@ec2-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/data_folder_name
+```
+- example: 
+```
+scp -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem local_path_to_data_files/sequencing_files.fastq ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com:~/my_genome_assembly
+```
+7. Assembling with MaSuRCA 
+  - 
+```
+
+```
