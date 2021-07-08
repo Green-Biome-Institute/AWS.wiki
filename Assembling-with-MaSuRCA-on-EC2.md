@@ -58,11 +58,15 @@ example:
 ```
     - $ cd
     - $ cd athaliana-assembly
+# see whats in the directory athaliana-assembly
     - athaliana-assembly$ ls
 athaliana-assembly
+# run the masurca command
     - athaliana-assembly$ ../MaSuRCA-3.4.2/bin/masurca athaliana-config.txt
+# check to see if bash assembly.sh script was created
     - athaliana-assembly$ ls
  athaliana-assembly    assemble.sh
+# run the MaSuRCA assembler using the assemble.sh script
     - athaliana-assembly$ ./assemble.sh
 ```
 An example of the a masurca config file can be found here: [https://github.com/Green-Biome-Institute/AWS/blob/master/masurca_config_ex](https://github.com/Green-Biome-Institute/AWS/blob/master/masurca_config_ex)
