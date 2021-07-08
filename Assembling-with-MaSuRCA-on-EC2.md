@@ -80,7 +80,7 @@ example command without a config file:
     - $ MaSuRCA-4.0.4/bin/masurca -t 16 -i athal-data/short-read/SRR1946554_1.fastq.gz,athal-data/short-read/SRR1946554_2.fastq.gz -r athal-data/long-read/SRR11968809.fastq.gz 
 
 flags used:
-_t_ = threads
-_i_ = no config file input, the following files will be the paired-end illumina reads
-_r_ = the file after this indicates the path to a certain sequencing data
+t = threads
+i = no config file input, the following files will be the paired-end illumina reads
+r = the file after this indicates the path to a certain sequencing data
 ```
