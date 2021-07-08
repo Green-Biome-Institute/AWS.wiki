@@ -52,7 +52,21 @@ mkdir my_genome_assembly
     - $ scp -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem local_path_to_data_files/sequencing_files.fastq ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com:~/my_genome_assembly
 ```
 7. Assembling with MaSuRCA 
-  - 
+  - MaSuRCA is run by creating a config file and then using the command `masurca [config-file]`. After running this command, masurca will build a bash script called `assemble.sh`, which you can run by going into the directory you want to do the assembly in and using that script.
+
+example:
+```
+    - $ cd
+    - $ cd athaliana-assembly
+    - athaliana-assembly$ ls
+athaliana-assembly
+    - athaliana-assembly$ ../MaSuRCA-3.4.2/bin/masurca athaliana-config.txt
+    - athaliana-assembly$ ls
+ athaliana-assembly    assemble.sh
+    - athaliana-assembly$ ./assemble.sh
+```
+An example of the a masurca config file can be found here: [https://github.com/Green-Biome-Institute/AWS/blob/master/masurca_config_ex](https://github.com/Green-Biome-Institute/AWS/blob/master/masurca_config_ex)
+
 ```
 example command:
     - $ MaSuRCA-4.0.4/bin/masurca -t 16 -i athal-data/short-read/SRR1946554_1.fastq.gz,athal-data/short-read/SRR1946554_2.fastq.gz -r athal-data/long-read/SRR11968809.fastq.gz 
