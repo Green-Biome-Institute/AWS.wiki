@@ -58,8 +58,8 @@ example:
 ```
     - $ cd
     - $ cd athaliana-assembly
-# see whats in the directory athaliana-assembly
 
+# see whats in the directory athaliana-assembly
     - athaliana-assembly$ ls
 athaliana-assembly
 
