@@ -84,3 +84,25 @@ t = threads
 i = no config file input, the following files will be the paired-end illumina reads
 r = the file after this indicates the path to a certain sequencing data
 ```
+
+
+
+
+8. Downloading your results. The results and all information produced by MaSuRCA (logs, documentation, etc.) is put into a location that your command line interface is currently in. So if you are in a directory `/home/ubuntu/a-thaliana/`, then the output will be stored there as well.  We can once again use the scp command from step 6 (with a slight change) to copy the results to our local storage. We will also use the flag `-r`, which will copy through all the files in a given folder recursively (2 flags can be sent together, so `-r` and `-i` will be `-ri` [note, _not_ `-ir`, order matters]) scp -ir keypair results-on-ec2-instance local file:
+```
+scp -ri /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/data_folder_name/results_folder_name local/path/to/results_folder
+```
+- Example:
+```
+scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubuntu@ec2-44-242-148-188.us-west 2.compute.amazonaws.com:~/home/ubuntu/a-thaliana/a-thaliana/ /Users/flintmitchell/Desktop/GBI/Results
+```
+
+
+
+***
+
+Resources
+
+
+[https://github.com/alekseyzimin/masurca](https://github.com/alekseyzimin/masurca)
+
