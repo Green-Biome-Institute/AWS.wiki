@@ -27,6 +27,7 @@ If starting from a brand new instance with no previously installed software, the
   - $ sudo apt install build-essential
   - $ sudo apt install clang libboost-all-dev libopenmpi-dev
   - $ sudo apt install libbz2-1.0 libbz2-dev libbz2-ocaml libbz2-ocaml-dev
+  - $ sudo apt install python2.7
 ```
 4. Install MaSuRCA
 ```
