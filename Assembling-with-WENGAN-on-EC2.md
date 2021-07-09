@@ -24,7 +24,7 @@ long reads: SRR11968809.fastq.gz
 
     - $ perl ${WG} -x pacraw -a A -s ../data/short-read/SRR1946554_1.fastq.gz,../data/short-read/SRR1946554_2.fastq.gz -l ../data/long-read/SRR11968809.fastq.gz -p athal-assem1 -t 4 -g 135
     - $ 
-
+```
 
 
 
