@@ -1,5 +1,5 @@
 
-
+early documentation on WENGAN use, still updating this page
 
 following the wengan instructions:
 ```
