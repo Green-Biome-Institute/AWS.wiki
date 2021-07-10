@@ -134,3 +134,10 @@ Basic command:
 
   - $ /home/ubuntu/.local/bin/busco -i a-thaliana-output.scafSeq -l embryophyta_odb10 -o a-thaliana-BUSCO -m genome
 ```
+
+If you start a busco run with the above command and it fails for any reason, it will have already created a folder for that busco run with the prefix you entered. This will prevent you from running the busco command again with the same prefix! So first, before retrying busco, you should deleter the busco folder of the failed run (after you have figured out what went wrong and are sure nothing in that folder is valuable for you). To do this do:
+```
+  - $ rm -rf [busco-folder-name]
+example for a folder named "athal-wg-a-pac-embryo-busco"
+  - $ rm -rf athal-wg-a-pac-embryo-busco/
+```
