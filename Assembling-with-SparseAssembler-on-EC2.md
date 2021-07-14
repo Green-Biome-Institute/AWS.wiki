@@ -2,7 +2,7 @@ This page will help you if you would like to run SparseAssembler to assemble a g
 
 # SparseAssembler on Ubuntu
 
-_"A sparse k-mer graph based, memory-efficient genome assembler."_
+_"A sparse k-mer graph based, memory-efficient genome assembler."_ [https://github.com/yechengxi/SparseAssembler](https://github.com/yechengxi/SparseAssembler)
 
 ***
 
@@ -37,8 +37,26 @@ ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-21
 ```
 5. Using SparseAssembler
 
-Since this assembler is a little less documented, I will just copy and paste the documentation here and then afterwards highlight some of the important parts of the command:
+Since this assembler is a little less documented, I am copying and pasting the documentation tho the end after I highlight some of the important parts of the command.
 
+
+The flags that seem most important are 
+- `g` which is related to the "sparseness" of the k-mers, a higher value here would skip more k-mers. This is something that would have to be optimized. The balance here is between how many k-mers are created and what percentage of those will eventually be ones that are used in contigs/further in scaffolds. More k-mers created means more memory and computing resources required to do an assembly (less k-mers would therefore require less of each). Now, when skipping possible k-mers, how does it affect your final assembly? If you skip too many, does it negatively impact the final result? 
+ After doing some basic optimization of these parameters while performing _Arabidopsis Thaliana_ assemblies, unfortunately I don't have any conclusive evidence for how to adjust your own use of this parameter. With the illumina A. Thaliana data I used, I had ~20x coverage, and got an N50 of ~5Kb using ABySS with k=40, 50, and 60. Here, I tried using k=40 and 60 with g (the sparseness parameter) =10,17,24 (these values appear to span the ones used in examples found via the github page). I did not see a large different in the output assembly results with g = 10, 17, or 24, yet saw a decrease in the number of k-mers used during the contig building process. Compared to the amount of k-mers g = 10 used, g = 17 used 60% and g = 24 used 46%. This is just proof of principle that the assembler did in fact lower the amount of memory required (via the # of k-mers used and therefore number of possible contigs to align) while providing similar assembly qualities. 
+  Unfortunately I don't think this can be extrapolated to other assemblies , if you want to use this assembler to assemble a de novo genome, it would be wise to do your own sweep of the parameters to see which would be most efficient and still provide a quality result.
+- `k` gives the length of the k-mer value used when creating the De Bruijn graph.
+- `LD` this loads a saved k-mer graph and setting it to 0 means you are not loading a k-mer graph.
+- `GS` This is the estimated genome length, which is used for memory allocation. If memory isn't an issue, you might use 2x (or greater) of the estimated genome length to prevent running into issues.
+- `NodeCovTh` this is a parameter that appears to deal with setting a threshold for the length of k-mers that are considered fake. The default is 1 but I haven't played with adjusting it.
+- `EdgeCovTh` like the above parameter, this looks like it sets a threshold for identifying incorrect edges in the De Bruijn graph. Default is 0
+- `f` This is the flag that tells the assembler the following file will be sequencing data. You can use this several times like in the following example command from the github to input your illumina short-read sequencing data.
+
+example command:
+```
+./SparseAssembler g 10 k 51 LD 0 GS 200000000 NodeCovTh 1 EdgeCovTh 0 f frag_1.fastq f frag_2.fastq f frag_3.fastq &
+```
+
+Documentation
 ```
 ubuntu@ip-172-31-56-228:~/SparseAssembler/compiled$ ./SparseAssembler --help
 Command: 
@@ -79,6 +97,18 @@ i1_mp & i2_mp: inward mate paired reads (large insert sizes >10k, for shorter li
 o1_mp & o2_mp : outward paired-end reads (large insert sizes >10k, for shorter libraries omit "_mp").
 ```
 
-The flags that seem most important here are `g` which is related to the "sparseness" of the k-mers, a higher value here would skip more k-mers. This is something that would have to be optimized. I did some basic analysis of this and found my best results with Arabidopsis Thaliana data using 
 
-./SparseAssembler g 10 k 51 LD 0 GS 200000000 NodeCovTh 1 EdgeCovTh 0 f frag_1.fastq f frag_2.fastq f frag_3.fastq &
+6. Downloading your results. The results and all information produced by sparseassembler (logs, documentation, etc.) is put into a location that your command line interface is currently in. So if you are in a directory `/home/ubuntu/a-thaliana/`, then the output will be stored there as well.  We can once again use the scp command from step 6 (with a slight change) to copy the results to our local storage. We can also use the flag `-r`, which will copy through all the files in a given folder recursively (2 flags can be sent together, so `-r` and `-i` will be `-ri` [note, _not_ `-ir`, order matters]) scp -ir keypair results-on-ec2-instance local file:
+```
+scp -ri /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/data_folder_name/results_folder_name local/path/to/results_folder
+```
+- Example:
+```
+scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubuntu@ec2-44-242-148-188.us-west 2.compute.amazonaws.com:~/home/ubuntu/a-thaliana/a-thaliana/ /Users/flintmitchell/Desktop/GBI/Results
+```
+
+***
+
+Resources
+
+[https://github.com/yechengxi/SparseAssembler](https://github.com/yechengxi/SparseAssembler)
