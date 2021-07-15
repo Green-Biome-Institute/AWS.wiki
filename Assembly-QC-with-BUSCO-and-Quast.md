@@ -158,6 +158,6 @@ If you start a busco run with the above command and it fails for any reason, it 
 To do this do:
 ```
   - $ rm -rf [busco-folder-name]
-# example for a folder named "athal-wg-a-pac-embryo-busco"
-  - $ rm -rf athal-wg-a-pac-embryo-busco/
+# example for a folder named "athal-masurca-busco"
+  - $ rm -rf athal-masurca-busco
 ```
