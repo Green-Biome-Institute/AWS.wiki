@@ -128,7 +128,7 @@ When looking a the results of a BUSCO run, you will find the result broken down 
 On this topic, there is a note I found important that is printed when running BUSCO:
 _Busco evaluations are valid when an appropriate dataset is used, i.e., the dataset belongs to the lineage of the species to test. Because of overlapping markers/spurious matches among domains, busco matches in another domain do not necessarily mean that your genome/proteome contains sequences from this domain. However, a high busco score in multiple domains might help you identify possible contaminations._
 
-Here is an example of a result that I got using Arabidopsis Thaliana data:
+Here is an example of a result that I got using _Arabidopsis Thaliana_ data:
 
 ```
 # BUSCO version is: 5.1.2 
@@ -152,7 +152,7 @@ Dependencies and versions:
 	metaeuk: 9dee7a78db0f2a8d6aafe7dbf18ac06bb6e23bf0
 ```
 
-At a glance, there is a high number of duplicated BUSCOs. As discussed above, BUSCOs are _single-copy_ orthologs, and are assumed not to be duplicated. One group of reasons for this could deal with the assembly itself. Did my assembly align multiple copies of a gene that only exists once in the genome? Another reason for this result could be that genes chosen for the BUSCO lineage Viridiplantae (the kingdom synonymous with Plantae) were single-copy in the plants chosen to create that dataset, but were duplicated sometime afterwards, before the speciation of _Arabidopsis Thaliana_. Therefore I might want to use a BUSCO dataset that is built on plants that are closer-relatives of _Arabidopsis Thaliana_. 
+At a glance, there is a high number of duplicated BUSCOs. As discussed above, BUSCOs are _single-copy_ orthologs, and are assumed not to be duplicated. One group of reasons for this could deal with the assembly itself. Did my assembly align multiple copies of a gene that only exists once in the genome? Another reason for this result could be that genes chosen for the BUSCO lineage Viridiplantae (the kingdom synonymous with Plantae) were single-copy in the plants chosen to create that dataset, but were duplicated sometime afterwards, before the speciation of _A. Thaliana_. Therefore I might want to use a BUSCO dataset that is built on plants that are closer-relatives of _A. Thaliana_. 
 
 Let's then look at the datasets within Viridiplantae:
 ```
@@ -177,8 +177,7 @@ Since _A. Thaliana_ resides in the order Brassicales, we can try BUSCO again usi
 
 There are a lot of factors that come into play on what BUSCO results _mean_. For example, different conclusions could be made by comparing the BUSCO results of a genome assembly done with the _same data_ using two different assemblers than genome assemblies of two different plants. In the first case, a higher BUSCO score using the same data may represent a better assembly. Whereas in the second case a higher BUSCO score may just mean that organism was a closer relative of the BUSCO lineage that you used. 
 
-
-One note before using BUSCO. For some reason I cannot figure out how to keep metaeuk in the environment PATH. When you exit the EC2 instance, it deletes itself from PATH. The simple fix is to use the commands:
+Before jumping into the command, there is one note I have on the software dependency side. One of the programs used by BUSCO is called "Metaeuk." For some reason I cannot figure out how to keep metaeuk in the environment PATH. When you exit the EC2 instance, it deletes itself from PATH. The simple fix is to use the commands:
 ```
   - $ cd
   - $ export PATH=$(pwd)/metaeuk/bin/:$PATH
@@ -205,7 +204,7 @@ With this list, I would first look at the taxonomy of the organism you are using
 Using the `-c` flag you can assign a certain number of AWS cores.
 
 
-2 examples using an arabidopsis thaliana assembly "a-thaliana-output.scafSeq" with two different BUSCO lineages, outputting results into a folder named "a-thaliana-BUSCO"
+2 examples using an A. Thaliana assembly "a-thaliana-output.scafSeq" with two different BUSCO lineages, outputting results into a folder named "a-thaliana-BUSCO"
 ```
   - $ busco -i a-thaliana-output.scafSeq -l viridiplantae_odb10 -o a-thaliana-BUSCO -m genome
 
