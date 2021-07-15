@@ -36,7 +36,7 @@ ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-21
 - tBlastn 2.2+
 ```
 # Downloading the tar.gz file from here: [https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
-scp copy that .tar.gz file from your computer to the EC2 instance:
+# scp copy that .tar.gz file from your computer to the EC2 instance:
   - $ scp -i ~/Desktop/GBI/AWS/AWS_keypairs/r5large-gbi-keypair.pem ncbi-blast-2.12.0+-x64-linux.tar.gz ubuntu@ec2-xx-xxx-xx-xx.us-west-2.compute.amazonaws.com:/home/ubuntu
 # Now back on the EC2 instance:
   - $ cd
