@@ -119,7 +119,11 @@ ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-21
 ```
 5. Using BUSCO!
 
-First off, what is BUSCO?  Many tools used to assess the quality of a genome assembly "reflect methodologies, e.g. per-base error rates, insert size distributions; or genome biases, e.g. k-mer distributions; or fragment (contig) length distributions, e.g. N50, which summarizes assembly contiguity in a single number: half the genome is assembled on contigs of length N50 or longer." Using these metrics alone does not take into consideration the actual content of the genome assembly. In order to do this, BUSCO uses 
+First off, what is BUSCO?  Many tools used to assess the quality of a genome assembly "reflect methodologies, e.g. per-base error rates, insert size distributions; or genome biases, e.g. k-mer distributions; or fragment (contig) length distributions, e.g. N50, which summarizes assembly contiguity in a single number: half the genome is assembled on contigs of length N50 or longer." Using these metrics alone does not take into consideration the actual content of the genome assembly. In order to take a shot at the "content" of an assembly (the genes that make it up), Benchmarking Universal Single-Copy Orthologs (BUSCO) are used. As their name describes, these are genes that have remained single-copy (they have not been duplicated or lost) since the last speciation event (a lineage-splitting event that resulted in two or more different species). Since these single copy orthologs are assumed to be highly conserved within a given clade, they can be used as a content-quality assessment - i.e. what percentage of genes that we _expect_ to find in this organisms genome _do_ we find?.
+[https://doi.org/10.1093/bioinformatics/btv351](https://doi.org/10.1093/bioinformatics/btv351)
+
+There are a lot of factors that come into play on what BUSCO results _mean_. Different conclusions can be made by comparing the BUSCO results of a genome assembly done with the _same data_ using two different assemblers than genome assemblies of two different plants. In the first case, a higher BUSCO score using the same data may represent a better assembly. Whereas in the second case a higher BUSCO score may just mean that organism was a closer relative of the BUSCO lineage that you used. 
+
 
 One note before using BUSCO. For some reason I cannot figure out how to keep metaeuk in the environment PATH. When you exit the EC2 instance, it deletes itself from PATH. The simple fix is to use the commands:
 ```
