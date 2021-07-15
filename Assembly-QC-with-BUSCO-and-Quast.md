@@ -35,10 +35,10 @@ ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-21
 ```
 - tBlastn 2.2+
 ```
-Downloading the tar.gz file from here: [https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
+# Downloading the tar.gz file from here: [https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
 scp copy that .tar.gz file from your computer to the EC2 instance:
   - $ scp -i ~/Desktop/GBI/AWS/AWS_keypairs/r5large-gbi-keypair.pem ncbi-blast-2.12.0+-x64-linux.tar.gz ubuntu@ec2-xx-xxx-xx-xx.us-west-2.compute.amazonaws.com:/home/ubuntu
-Now back on the EC2 instance:
+# Now back on the EC2 instance:
   - $ cd
   - $ tar -zxvf ncbi-blast-2.12.0+-x64-linux.tar.gz
   - $ rm ncbi-blast-2.12.0+-x64-linux.tar.gz
@@ -51,7 +51,7 @@ Now back on the EC2 instance:
   - $ cd Augustus/
   - /Augustus$ make
   - /Augustus$ sudo make install
-To check success of global install	:
+# To check success of global install	:
   - /Augustus$ augustus --help
 ```
 - Prodigal
@@ -97,7 +97,7 @@ To check success of global install	:
 ```
   - $ sudo apt-get install r-base-dev
   - $ sudo add-apt-repository ppa:c2d4u.team/c2d4u4.0+
-press ENTER
+# press ENTER
   - $ sudo apt-get install -y r-cran-ggplot2
 ```
 4. Setting up BUSCO and QUAST:
@@ -107,7 +107,7 @@ press ENTER
   - $ git clone https://gitlab.com/ezlab/busco.git
   - $ cd busco/
   - /busco$ python3 setup.py install --user
-Check it is installed
+# Check it is installed
   - $ busco --help
 ```
 - QUAST
@@ -126,16 +126,22 @@ One note before using BUSCO. For some reason I cannot figure out how to keep met
 ```
 each time you start up the BUSCO EC2 instance.
 
-If BUSCO fails at any point because it can't find metaeuk, you just have to do that above command once and it will work fine.
+If BUSCO fails at any point because it can't find metaeuk, you just have to do those above commands once and it will work fine afterwards.
 
-Basic command:
+Here is an example of the BUSCO command:
 ```
-  - $ /home/ubuntu/.local/bin/busco -i a-thaliana-output.scafSeq -l viridiplantae_odb10 -o a-thaliana-BUSCO -m genome
+  - $ busco -i [input-sequence.file] -l [busco-lineage] -o [output-prefix] -m [busco-analysis-mode]
 
-  - $ /home/ubuntu/.local/bin/busco -i a-thaliana-output.scafSeq -l embryophyta_odb10 -o a-thaliana-BUSCO -m genome
+# 2 examples using an arabidopsis thaliana assembly "a-thaliana-output.scafSeq" with two different BUSCO lineages,
+# outputting results into a folder named "a-thaliana-BUSCO"
+  - $ busco -i a-thaliana-output.scafSeq -l viridiplantae_odb10 -o a-thaliana-BUSCO -m genome
+
+  - $ busco -i a-thaliana-output.scafSeq -l embryophyta_odb10 -o a-thaliana-BUSCO -m genome
 ```
 
-If you start a busco run with the above command and it fails for any reason, it will have already created a folder for that busco run with the prefix you entered. This will prevent you from running the busco command again with the same prefix! So first, before retrying busco, you should deleter the busco folder of the failed run (after you have figured out what went wrong and are sure nothing in that folder is valuable for you). To do this do:
+If you start a busco run with the above command and it fails for any reason, it will have already created a folder for that busco run with the prefix you entered. This will prevent you from running the busco command again with the same prefix! So first, before retrying busco, you should delete the busco folder from the failed run (after you have figured out what went wrong and are sure nothing in that folder is valuable for you). 
+
+To do this do:
 ```
   - $ rm -rf [busco-folder-name]
 example for a folder named "athal-wg-a-pac-embryo-busco"
