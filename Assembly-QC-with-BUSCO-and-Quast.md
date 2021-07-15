@@ -132,11 +132,13 @@ Here is an example of the BUSCO command:
 ```
   - $ busco -i [input-sequence.file] -l [busco-lineage] -o [output-prefix] -m [busco-analysis-mode] -c [num-cores]
 ```
-the input sequence file can be an assembly of a genome, transcriptome, or protein sequences use the following command to list all of the current possible busco lineage datasets:
+The input sequence file can be an assembly of a genome, transcriptome, or protein sequences in FASTA format. 
+
+Use the following command to list all of the current possible busco lineage datasets:
 ```
   - $ busco --list-datasets
 ```
-Using this command, you can then look at the taxonomy of the organism you are using and find which BUSCO dataset you think will overlap most. You can always choose a couple of them and then run BUSCO several times to see which gives you the best results. Or you can replace the lineage with the following command to test against all the eukaryote lineages and find which your assembly best fits:
+With this list, I would first look at the taxonomy of the organism you are using and find which BUSCO dataset you think will overlap most. You can also choose a couple of them and then run BUSCO several times to see which gives you the best results. Or you can replace the lineage with the following command to test against all the eukaryote lineages and find which your assembly best fits. Obviously running busco multiple times increases the amount of time your instance has to operate and therefore the cost of your analysis so it is good to think about the correct lineage dataset to use before jumping in.
 ```
   - $ --auto-lineage-euk
 ```
