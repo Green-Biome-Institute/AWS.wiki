@@ -119,6 +119,8 @@ ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-21
 ```
 5. Using BUSCO!
 
+First off, what is BUSCO?  Many tools used to assess the quality of a genome assembly "reflect methodologies, e.g. per-base error rates, insert size distributions; or genome biases, e.g. k-mer distributions; or fragment (contig) length distributions, e.g. N50, which summarizes assembly contiguity in a single number: half the genome is assembled on contigs of length N50 or longer." Using these metrics alone does not take into consideration the actual content of the genome assembly. In order to do this, BUSCO uses 
+
 One note before using BUSCO. For some reason I cannot figure out how to keep metaeuk in the environment PATH. When you exit the EC2 instance, it deletes itself from PATH. The simple fix is to use the commands:
 ```
   - $ cd
