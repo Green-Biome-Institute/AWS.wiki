@@ -123,6 +123,57 @@ First off, what is BUSCO?  Many tools used to assess the quality of a genome ass
 
 Using these metrics alone does not take into consideration the actual content of the genome assembly. In order to take a shot at the "content" of an assembly (the genes that make it up), Benchmarking Universal Single-Copy Orthologs (BUSCO) are used. As their name describes, these are genes that have remained single-copy (they have not been duplicated or lost) since the last speciation event (a lineage-splitting event that resulted in two or more different species). Since these single copy orthologs are assumed to be highly conserved within a given clade, they can be used as a content-quality assessment - i.e. what percentage of genes that we _expect_ to find in this organism's genome from one of it's close ancestors _do_ we find?.
 
+When looking a the results of a BUSCO run, you will find the result broken down into several categories dealing with the completeness of the given genes within a BUSCO lineage set. These categories are Complete (C), Fragmented (F), and Missing (M). Further, within the Complete (C) category, is Complete and single-copy (S) and Complete and duplicated (D). Having a high percentage of complete genes means that many of the genes in the BUSCO lineage dataset that you chose are present in the assembly you submitted the BUSCO analysis of. 
+
+On this topic, there is a note I found important that is printed when running BUSCO:
+_Busco evaluations are valid when an appropriate dataset is used, i.e., the dataset belongs to the lineage of the species to test. Because of overlapping markers/spurious matches among domains, busco matches in another domain do not necessarily mean that your genome/proteome contains sequences from this domain. However, a high busco score in multiple domains might help you identify possible contaminations._
+
+Here is an example of a result that I got using Arabidopsis Thaliana data:
+
+```
+# BUSCO version is: 5.1.2 
+# The lineage dataset is: viridiplantae_odb10 (Creation date: 2020-09-10, number of genomes: 57, number of BUSCOs: 425)
+# Summarized benchmarking in BUSCO notation for file /home/ubuntu/masurca-athal-pacraw/superReadSequences.named.fasta
+# BUSCO was run in mode: genome
+# Gene predictor used: metaeuk
+
+	***** Results: *****
+
+	C:88.5%[S:27.3%,D:61.2%],F:10.6%,M:0.9%,n:425	   
+	376	Complete BUSCOs (C)			   
+	116	Complete and single-copy BUSCOs (S)	   
+	260	Complete and duplicated BUSCOs (D)	   
+	45	Fragmented BUSCOs (F)			   
+	4	Missing BUSCOs (M)			   
+	425	Total BUSCO groups searched		   
+
+Dependencies and versions:
+	hmmsearch: 3.3
+	metaeuk: 9dee7a78db0f2a8d6aafe7dbf18ac06bb6e23bf0
+```
+
+At a glance, there is a high number of duplicated BUSCOs. As discussed above, BUSCOs are _single-copy_ orthologs, and are assumed not to be duplicated. One group of reasons for this could deal with the assembly itself. Did my assembly align multiple copies of a gene that only exists once in the genome? Another reason for this result could be that genes chosen for the BUSCO lineage Viridiplantae (the kingdom synonymous with Plantae) were single-copy in the plants chosen to create that dataset, but were duplicated sometime afterwards, before the speciation of _Arabidopsis Thaliana_. Therefore I might want to use a BUSCO dataset that is built on plants that are closer-relatives of _Arabidopsis Thaliana_. 
+
+Let's then look at the datasets within Viridiplantae:
+```
+ - viridiplantae_odb10
+         - chlorophyta_odb10
+         - embryophyta_odb10
+             - liliopsida_odb10
+                 - poales_odb10
+             - eudicots_odb10
+                 - brassicales_odb10
+                 - fabales_odb10
+                 - solanales_odb10
+```
+Since _A. Thaliana_ resides in the order Brassicales, we can try BUSCO again using that dataset, which gets the result:
+
+```
+
+
+```
+
+
 
 There are a lot of factors that come into play on what BUSCO results _mean_. For example, different conclusions could be made by comparing the BUSCO results of a genome assembly done with the _same data_ using two different assemblers than genome assemblies of two different plants. In the first case, a higher BUSCO score using the same data may represent a better assembly. Whereas in the second case a higher BUSCO score may just mean that organism was a closer relative of the BUSCO lineage that you used. 
 
