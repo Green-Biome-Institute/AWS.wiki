@@ -130,10 +130,21 @@ If BUSCO fails at any point because it can't find metaeuk, you just have to do t
 
 Here is an example of the BUSCO command:
 ```
-  - $ busco -i [input-sequence.file] -l [busco-lineage] -o [output-prefix] -m [busco-analysis-mode]
+  - $ busco -i [input-sequence.file] -l [busco-lineage] -o [output-prefix] -m [busco-analysis-mode] -c [num-cores]
+```
+the input sequence file can be an assembly of a genome, transcriptome, or protein sequences use the following command to list all of the current possible busco lineage datasets:
+```
+  - $ busco --list-datasets
+```
+you can replace the lineage with the following command to test against all the eukaryote lineages and find which your assembly best fits:
+```
+  - $ --auto-lineage-euk
+```
+Using the `-c` flag you can assign a certain number of AWS cores.
 
-# 2 examples using an arabidopsis thaliana assembly "a-thaliana-output.scafSeq" with two different BUSCO lineages,
-# outputting results into a folder named "a-thaliana-BUSCO"
+
+2 examples using an arabidopsis thaliana assembly "a-thaliana-output.scafSeq" with two different BUSCO lineages, outputting results into a folder named "a-thaliana-BUSCO"
+```
   - $ busco -i a-thaliana-output.scafSeq -l viridiplantae_odb10 -o a-thaliana-BUSCO -m genome
 
   - $ busco -i a-thaliana-output.scafSeq -l embryophyta_odb10 -o a-thaliana-BUSCO -m genome
@@ -144,6 +155,6 @@ If you start a busco run with the above command and it fails for any reason, it 
 To do this do:
 ```
   - $ rm -rf [busco-folder-name]
-example for a folder named "athal-wg-a-pac-embryo-busco"
+# example for a folder named "athal-wg-a-pac-embryo-busco"
   - $ rm -rf athal-wg-a-pac-embryo-busco/
 ```
