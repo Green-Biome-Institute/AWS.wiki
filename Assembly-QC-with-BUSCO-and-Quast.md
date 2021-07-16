@@ -166,13 +166,7 @@ Let's then look at the datasets within Viridiplantae:
                  - fabales_odb10
                  - solanales_odb10
 ```
-Since _A. Thaliana_ resides in the order Brassicales, we can try BUSCO again using that dataset, which gets the result:
-
-```
-
-
-```
-
+Since _A. Thaliana_ resides in the order Brassicales, we may also want to try it with the BUSCO lineages educiots and brassicales.
 
 
 There are a lot of factors that come into play on what BUSCO results _mean_. For example, different conclusions could be made by comparing the BUSCO results of a genome assembly done with the _same data_ using two different assemblers than genome assemblies of two different plants. In the first case, a higher BUSCO score using the same data may represent a better assembly. Whereas in the second case a higher BUSCO score may just mean that organism was a closer relative of the BUSCO lineage that you used. 
@@ -220,16 +214,53 @@ To do this do:
   - $ rm -rf athal-masurca-busco
 ```
 
-I mentioned above an example of BUSCO results but more concisely, these are the files output by the program:
+I mentioned above an example of BUSCO results but more concisely, there are three files outputted by the program:
 
 ```
+  - busco-example-output-folder$ ls
+logs
+run_busco_lineage
+short_summary.specific.busco_lineage.athaliana-busco.txt
+```
+Within `logs` you will find documentation regarding how the software ran. The only relevant file you might want to look at is `busco.log`, which will give you the output that BUSCO prints to the terminal command line while it's running.
+
+Within `run_busco_lineage`, where "busco_lineage" is the lineage you used for the BUSCO analysis of your genome assembly, you will find information regarding the BUSCO genes themselves. `full_table.tsv` is pretty cool, it lists all the genes, it's completeness [completed, missing, fragmented, etc.], where it found the gene within your assembly, and information regarding what that gene does. `missing_busco_list.tsv` gives a list of all the BUSCO gene IDs that were missing. Lastly, `short_summary.txt` gives the same information as the file in the example folder above `busco-example-output-folder` named `short_summary.specific.busco_lineage.athaliana-busco.txt`. The short summary looks like (this was shown above aswell): 
+
+```
+# BUSCO version is: 5.1.2 
+# The lineage dataset is: brassicales_odb10 (Creation date: 2020-08-05, number of genomes: 10, number of BUSCOs: 4596)
+# Summarized benchmarking in BUSCO notation for file /home/ubuntu/masurca-athal-pacraw/superReadSequences.named.fasta
+# BUSCO was run in mode: genome
+# Gene predictor used: metaeuk
+
+	***** Results: *****
+
+	C:84.3%[S:26.1%,D:58.2%],F:6.5%,M:9.2%,n:4596	   
+	3875	Complete BUSCOs (C)			   
+	1200	Complete and single-copy BUSCOs (S)	   
+	2675	Complete and duplicated BUSCOs (D)	   
+	297	Fragmented BUSCOs (F)			   
+	424	Missing BUSCOs (M)			   
+	4596	Total BUSCO groups searched		   
+
+Dependencies and versions:
+	hmmsearch: 3.3
+	metaeuk: 9dee7a78db0f2a8d6aafe7dbf18ac06bb6e23bf0
+
 ```
 
-The most relevant information can be found in the file `_`.
+6. Downloading your results! Navigate your way to the directory with the BUSCO results as shown above. We can once again use the scp command to copy the results to our local storage. The entire results file is a bit large because it has information regarding each individual BUSCO gene. If you want to copy a single file, go to your local computers terminal and use:
 
-The other files are `_` and are useful for `_`.
+```
+scp -i /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/path/to/results_folder_name local/path/to/results_folder
+```
+Example:
+```
+scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubuntu@ec2-44-242-148-188.us-west 2.compute.amazonaws.com:~/home/ubuntu/a-thaliana-busco/ /Users/flintmitchell/Desktop/GBI/Results
+```
 
-
+Great! Now you have uploaded a genome assembly to your AWS EC2 instance, run BUSCO to assess its "completeness", and downloaded the results. If you are done, you should now [terminate the instance](https://github.com/Green-Biome-Institute/AWS/wiki/Finishing-up-after-an-assembly). 
+ We will also use the flag -r, which will copy through all the files in a given folder recursively (2 flags can be sent together, so -r and -i will be -ri [note, not -ir, order matters]) scp -ir keypair results-on-ec2-instance local file:
 
 
 ***
