@@ -34,7 +34,7 @@ Contents:
   - Uploading data
   - CLI commands
 - [Having processes continue to run after leaving the command line interface / terminal.](https://github.com/Green-Biome-Institute/AWS/wiki/Multiplexing-terminals-so-that-programs-run-in-the-background)
-- Using the SRA toolkit for downloading SRA files.
+- [Using the SRA toolkit for downloading SRA files](https://github.com/Green-Biome-Institute/AWS/wiki/Using-the-SRA-toolkit-for-downloading-SRA-files)
 
 
 Genome Assembly! Per Assemblathon 2(1), _"An assembler may produce an excellent assembly when judged by one approach, but a much poorer assembly when judged by another... Even when an assembler performs well across a range of metrics in one species, it is no guarantee that this assembler will work as well with a different genome... Comparisons between the performance of the same assembler in different species are confounded by the different nature of the input sequence data that was provided for each species."_ Therefore it is important that we gain experience with multiple different assemblers and find areas they work and benefit each other - this being especially true in plant genomics where there is substantially less information to go off of than other fields of genomics. Here are pages for implementing a variety of different _de novo_ genome assemblers in AWS:
