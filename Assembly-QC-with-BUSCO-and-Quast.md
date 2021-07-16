@@ -224,7 +224,10 @@ short_summary.specific.busco_lineage.athaliana-busco.txt
 ```
 Within `logs` you will find documentation regarding how the software ran. The only relevant file you might want to look at is `busco.log`, which will give you the output that BUSCO prints to the terminal command line while it's running.
 
-Within `run_busco_lineage`, where "busco_lineage" is the lineage you used for the BUSCO analysis of your genome assembly, you will find information regarding the BUSCO genes themselves. `full_table.tsv` is pretty cool, it lists all the genes, it's completeness [completed, missing, fragmented, etc.], where it found the gene within your assembly, and information regarding what that gene does. `missing_busco_list.tsv` gives a list of all the BUSCO gene IDs that were missing. Lastly, `short_summary.txt` gives the same information as the file in the example folder above `busco-example-output-folder` named `short_summary.specific.busco_lineage.athaliana-busco.txt`. The short summary looks like (this was shown above aswell): 
+Within `run_busco_lineage`, where "busco_lineage" is the lineage you used for the BUSCO analysis of your genome assembly, you will find information regarding the BUSCO genes themselves:
+- `full_table.tsv` is pretty cool, it lists all the genes, it's completeness [completed, missing, fragmented, etc.], where it found the gene within your assembly, and information regarding what that gene does.
+- `missing_busco_list.tsv` gives a list of all the BUSCO gene IDs that were missing. 
+- Lastly, `short_summary.txt` gives the same information as the file in the example folder above `busco-example-output-folder` named `short_summary.specific.busco_lineage.athaliana-busco.txt`. The short summary looks like (this was shown above aswell): 
 
 ```
 # BUSCO version is: 5.1.2 
