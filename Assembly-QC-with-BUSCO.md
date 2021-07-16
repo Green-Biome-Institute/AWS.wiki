@@ -1,10 +1,9 @@
-This page will help you if you would like to run BUSCO or QUAST to check the quality of your assemblies
+This page will help you if you would like to run BUSCO to check the quality of your assemblies
 
-# BUSCO / QUAST on Ubuntu
+# BUSCO on Ubuntu
 
 _BUSCO: Assessing the completeness of genome assemblies and gene sets using single-copy orthologs._
 
-_QUAST: QUAST stands for QUality ASsessment Tool. It evaluates genome/metagenome assemblies by computing various metrics. The current QUAST toolkit includes the general QUAST tool for genome assemblies, MetaQUAST, the extension for metagenomic datasets, QUAST-LG, the extension for large genomes (e.g., mammalians), and Icarus, the interactive visualizer for these tools._
 ***
 
 
