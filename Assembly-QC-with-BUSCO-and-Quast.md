@@ -225,9 +225,9 @@ I mentioned above an example of BUSCO results but more concisely, these are the 
 ```
 ```
 
-The most relevant information can be found in the file ``.
+The most relevant information can be found in the file `_`.
 
-The other files are `` and are useful for ``.
+The other files are `_` and are useful for `_`.
 
 
 
