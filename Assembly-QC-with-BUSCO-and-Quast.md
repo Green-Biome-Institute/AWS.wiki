@@ -219,3 +219,23 @@ To do this do:
 # example for a folder named "athal-masurca-busco"
   - $ rm -rf athal-masurca-busco
 ```
+
+I mentioned above an example of BUSCO results but more concisely, these are the files output by the program:
+
+```
+```
+
+The most relevant information can be found in the file ``.
+
+The other files are `` and are useful for ``.
+
+
+
+
+***
+
+
+Resources:
+
+[https://busco.ezlab.org/busco_userguide.html](https://busco.ezlab.org/busco_userguide.html)
+[https://doi.org/10.1093/bioinformatics/btv351](https://doi.org/10.1093/bioinformatics/btv351)
