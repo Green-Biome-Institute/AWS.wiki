@@ -57,18 +57,8 @@ mkdir my_genome_assembly
 
 An example of the a masurca config file can be found here: [https://github.com/Green-Biome-Institute/AWS/blob/master/masurca_config_ex](https://github.com/Green-Biome-Institute/AWS/blob/master/masurca_config_ex)
 
-```
-example command without a config file:
-    - $ MaSuRCA-4.0.4/bin/masurca -t 16 -i athal-data/short-read/SRR1946554_1.fastq.gz,athal-data/short-read/SRR1946554_2.fastq.gz -r athal-data/long-read/SRR11968809.fastq.gz 
 
-flags used:
-t = threads
-i = no config file input, the following files will be the paired-end illumina reads
-r = the file after this indicates the path to a certain sequencing data
-```
-
-
-Running MaSuRCA example:
+Running MaSuRCA with a config file example:
 ```
     - $ cd
     - $ cd athaliana-assembly
@@ -86,6 +76,18 @@ athaliana-assembly
 
 # run the MaSuRCA assembler using the assemble.sh script
     - athaliana-assembly$ ./assemble.sh
+```
+
+
+```
+example command without a config file:
+    - $ MaSuRCA-4.0.4/bin/masurca -t 16 -i athal-data/short-read/SRR1946554_1.fastq.gz,athal-data/short-read/SRR1946554_2.fastq.gz -r athal-data/long-read/SRR11968809.fastq.gz 
+
+# Because you aren't using a configuration file, which includes further information about the run, 
+# you must use some flags to provide further information:
+t = threads
+i = no config file input, the following files will be the paired-end illumina reads
+r = the file after this indicates the path to a certain sequencing data
 ```
 
 
