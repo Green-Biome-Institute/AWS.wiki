@@ -55,7 +55,7 @@ mkdir my_genome_assembly
 7. Assembling with MaSuRCA 
   - MaSuRCA is run by creating a config file and then using the command `masurca [config-file]`. After running this command, masurca will build a bash script called `assemble.sh`, which you can run by going into the directory you want to do the assembly in and using that script. In the following examples I use an old version of MaSuRCA (v3.4.2) because I was having issues with the newest release. In theory the newer release does not require the config file for simple assemblies, but it is probably best practice to use it because it requires a better understanding to the user of what parameters there are to change.
 
-An example of the a masurca config file can be found here: [https://github.com/Green-Biome-Institute/AWS/blob/master/masurca_config_ex](https://github.com/Green-Biome-Institute/AWS/blob/master/masurca_config_ex)
+An example of a masurca config file can be found here: [https://github.com/Green-Biome-Institute/AWS/blob/master/masurca_config_ex](https://github.com/Green-Biome-Institute/AWS/blob/master/masurca_config_ex)
 
 
 Running MaSuRCA with a config file example:
