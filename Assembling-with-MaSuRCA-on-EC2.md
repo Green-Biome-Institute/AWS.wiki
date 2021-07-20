@@ -64,7 +64,7 @@ Running MaSuRCA with a config file example:
     - $ cd
     - $ cd athaliana-assembly
 
-# Look whats in the directory athaliana-assembly
+# List whats in the directory athaliana-assembly
     - athaliana-assembly$ ls
 athaliana-assembly
 
