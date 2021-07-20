@@ -60,10 +60,11 @@ An example of the a masurca config file can be found here: [https://github.com/G
 
 Running MaSuRCA with a config file example:
 ```
+# Navigate to your assembly directory
     - $ cd
     - $ cd athaliana-assembly
 
-# see whats in the directory athaliana-assembly
+# Look whats in the directory athaliana-assembly
     - athaliana-assembly$ ls
 athaliana-assembly
 
