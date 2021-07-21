@@ -10,11 +10,11 @@ Now you can start your job. When you see that it is running fine you can exit th
 This will take you back to your background shell and you can check the status of your run. Sometimes you might want to start several background screens and run several jobs simultaneously on one instance. You simply do this by exiting the current screen you are running to come back to your login shell, and typing "screen" again. When you would like to check your jobs, you can type "screen -r". This will bring you the "screens you are running, looks like this:
 
 `
-There are several suitable screens on:
+There are several suitable screens on:`
 
-29608.pts-0.ip-172-31-56-22	(07/21/21 19:03:28)	(Detached)
+`29608.pts-0.ip-172-31-56-22	(07/21/21 19:03:28)	(Detached)`
 
-29431.pts-0.ip-172-31-56-22	(07/21/21 18:17:37)	(Detached)`
+`29431.pts-0.ip-172-31-56-22	(07/21/21 18:17:37)	(Detached)`
 
 
 and you can choose which one you would like to go to by:
