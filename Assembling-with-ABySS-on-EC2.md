@@ -35,7 +35,7 @@ ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-21
     - /sparsehash$ make
     - /sparsehash$ make check
     - /sparsehash$ sudo make install
-    - /sparsehash$ make installcheck
+    - /sparsehash$ sudo make install check
     - /sparsehash$ cd
 # add Sparsehash to the PATH
     - $ cd ../../usr/local/include
