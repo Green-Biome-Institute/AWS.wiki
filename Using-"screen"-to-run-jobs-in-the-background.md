@@ -12,9 +12,10 @@ This will take you back to your background shell and you can check the status of
 `
 There are several suitable screens on:
 
-	29608.pts-0.ip-172-31-56-22	(07/21/21 19:03:28)	(Detached)
+29608.pts-0.ip-172-31-56-22	(07/21/21 19:03:28)	(Detached)
 
-	29431.pts-0.ip-172-31-56-22	(07/21/21 18:17:37)	(Detached)`
+29431.pts-0.ip-172-31-56-22	(07/21/21 18:17:37)	(Detached)`
+
 
 and you can choose which one you would like to go to by:
 
