@@ -35,6 +35,26 @@ Here's a list of the contents of this tutorial:
 
 
 
+***
+
+### 1. Finding our way around
+
+1. First, let's open up the command line. In Linux, like on MacOS, it is also known a _Terminal_. In your applications, search for and click on the terminal, or use the keyboard shortcut ctrl+alt+T. This will open up the terminal, which is the graphical interface that runs what is known as a _bash shell_. The bash shell is the actual program that you enter commands into, which processes them and returns an output.
+
+Now that you have the terminal open, you can see on the left side of the screen there is the name of the user of the computer (this might be an ip address or the username you are using to log in). This shows _where_ you are on the computer. What this means is that at any point in time the terminal is pointing to a specific location in your computer, and can only see what is in that place. This is the same as when you are going clicking through folders on your computer. When you double-click a folder, it opens up what is inside of that folder, giving you access to those further files and folders. Same thing here, wherever the terminal is currently looking at is what it can immediately access.
+
+
+To show what this means, type the following 
+When you type, you will see the letters write out to the right of 
+
+
+
+
+
+Vocabulary: 
+_Terminal_ - The program that runs a shell, which for our purpose is Bash.
+_Bash_ - The program that processes things you write and enter and returns and output.
+
 
 
 
