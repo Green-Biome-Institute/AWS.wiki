@@ -14,9 +14,9 @@ If starting from a brand new instance with no previously installed software, the
 2. Log in through terminal: `ssh -i /path/to/keypairs/keypair.pem ec2-user@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com`
   - example: `ssh -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem ec2-user@ec2-54-215-243-118.us-west-1.compute.amazonaws.com`
 3. Set up the basics:
-  - Upgrade apt-get: `sudo apt-get update`
-  - Download the build-essentials for building/installing new softwares: `sudo apt-get install build-essential`
-4. Download SOAPdenovo2: `sudo apt-get install soapdenovo2`
+  - Update/upgrade apt: `sudo apt update && sudo apt upgrade`
+  - Download the build-essentials for building/installing new softwares: `sudo apt install build-essential`
+4. Download SOAPdenovo2: `sudo apt install soapdenovo2`
   - This will install 2 independent forms of the SOAPdenovo assembler, `soapdenovo2-127mer` and `soapdenovo2-63mer`. The numbers at the end, 127 and 63, respectively, correspond to the k-mer value used in assembly. For a better description of k-mers, go to the Assembly Basics page. Changing the k-mer value can dramatically change the amount of memory required by an assembly software to do the computation, so to the best of my knowledge the 127-mer software is written so that it needs/allocates more memory than the 63-mer software. Therefore implementing an assembly of the same Illumina data with all the same parameters including the k-mer value on both of the softwares should give the same result, but the 127-mer software will require more memory on the instance. If you are using a k-mer lower than 63 then you can use the `soapdenovo2-63mer` version.
 5. Make a folder to organize your data and the results that will come from the assembly: `mkdir data_folder_name`
   - example: `mkdir my_genome_assembly`
