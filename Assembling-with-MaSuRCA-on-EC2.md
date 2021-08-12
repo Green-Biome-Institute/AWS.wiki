@@ -30,8 +30,9 @@ If starting from a brand new instance with no previously installed software, the
   - $ sudo apt install python2.7
 ```
 4. Install MaSuRCA
+[https://github.com/alekseyzimin/masurca/releases](https://github.com/alekseyzimin/masurca/releases)
 ```
-On your personal or lab computer, download the most recent distribution from [https://github.com/alekseyzimin/masurca/releases](https://github.com/alekseyzimin/masurca/releases) and then copy it to the EC2 instance
+On your personal or lab computer, download the most recent distribution from link above and then copy it to the EC2 instance
     - $ scp -i /path/to/keypairs/keypair.pem local/path/to/MaSuRCA-release.tar.gz ubuntu@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com
 Then back on the EC2 instance, unzip and install it using the following commands:
     - $ tar -zxvf MaSuRCA-4.0.3.tar.gz 
