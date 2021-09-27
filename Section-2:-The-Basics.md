@@ -152,14 +152,14 @@ The shortcut `cd` with nothing after it.
 Okay let’s take a breath and look back at what we’ve learned from section 2 of this module.
 
 - The command line prompt consists of 
-  - Username (“ubuntu”)
-  - Hostname (“ip-xxx-xx-xx-xxx”)
-  - information regarding the current computer environment (“(base)”)
-  - the location on the computer where the command line interface currently resides “~”
-  - the type of user ($)
-- And an open field to the right of it for writing and entering text.
-- The CLI has access to information about the computer like the user who is accessing it and the time and date as well as access to resources and information online.
-- We can clear the CLI to clean up our workspace when desired used “clear”.
-- We can find the current working directory at any time using “pwd”.
-- We can list the files and directories within the directory the CLI currently resides using “ls”
-- We can change directories by going into subdirectories using “cd [directory-name]” or by going back to the parent directory using “cd ..” or back to the home directory using “cd” or “cd ~”
+  - **Username** `ubuntu`
+  - **Hostname** `ip-xxx-xx-xx-xxx`
+  - information regarding the current computer **operating environment** `(base)`
+  - the location on the computer where the command line interface currently resides `~`
+  - the type of user `$`
+  - And an open field to the right of it for writing and entering text.
+- The CLI has access to information about the computer like the user who is accessing it (`whoami`) and the time and date (`date` and `cal`) as well as access to resources and information online.
+- We can clear the CLI to clean up our workspace when desired used `clear`.
+- We can find the current working directory at any time using `pwd`.
+- We can list the files and directories within the directory the CLI currently resides using `ls`
+- We can change directories by going into subdirectories using `cd [directory-name]` or by going back to the parent directory using `cd ..` or back to the home directory using `cd` or `cd ~`
