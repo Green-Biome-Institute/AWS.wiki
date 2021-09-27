@@ -1,4 +1,4 @@
-Most of this training module is procedural! There are instructions to follow regarding commands to type and explanations of what they do and why. Some “examples” are included for topics where it might be helpful to see something happen before you learn it.
+Most of this training module is procedural! There are instructions to follow regarding commands to type and explanations of what they do and why. Some examples are included for topics where it might be helpful to see something happen before you learn it.
 
 A fun article on using the command line as a researcher (5 min)
 _5 reasons why researchers should learn to love the command line_:
