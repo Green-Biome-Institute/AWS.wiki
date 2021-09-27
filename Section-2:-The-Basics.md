@@ -96,7 +96,7 @@ What you have just done is downloaded a file from the GBI Github page on the int
 
 Don’t worry, you are still logged in. All that has happened is that your CLI has cleared the screen of the previous information and your command prompt is now at the top of the window. This can be nice to do occasionally to clean up your workspace and focus on the next task at hand. However note that by doing this you also lose the text that was on your screen beforehand. 
 
-## Information about your current CLI session
+## Okay I know who I am... but where am I?
 Let’s dive a little further. The commands we used above are pretty self explanatory `whoami`, `date`, and `cal` all do things that they sound like they will do. This is true for lots of commands, however most of them are abbreviated to be very short. At the beginning of computer engineering, they were concerned with using the least amount of information possible, so commands were made to be short. Try the following command:
 
 `$ pwd`
