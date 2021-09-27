@@ -9,7 +9,7 @@ There are 9 sections in this Command Line Tutorial. They will be broken up into 
 
 ### Module 1:
 - [Section 1: Introduction](https://github.com/Green-Biome-Institute/AWS/wiki/Section-1:-Introduction)
-- Section 2: The Basics
+- [Section 2: The Basics](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2:-The-Basics)
 - Section 3: Important Details
 - Section 4: Making, Moving, Copying, Editing, and Removing Files!
 
