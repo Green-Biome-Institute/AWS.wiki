@@ -23,7 +23,7 @@ First, this is where we will access amazon web services, through the CLI on our 
 
 Second, because once we’ve logged onto AWS, we will not have the graphical desktop to view. Instead we will only be able to navigate around the AWS EC2 instance using the CLI itself. This is why it is important to get a feel for navigating using the command line, because it is how you will operate programs within the EC2 instances.
 
-## Let's Jump In
+## Let's jump in
 
 ### Example 1
 
