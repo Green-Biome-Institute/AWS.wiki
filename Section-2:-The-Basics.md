@@ -82,7 +82,7 @@ This will output a small calendar with the current month and current day highlig
 
 `$ echo hello`
 
-When you enter this, the CLI says “hello” back to you! This is an example of giving the computer information to use (the word “hello”) and telling the computer to do something with it using the command `echo` (repeat “hello” back to me). Next, use the following command:
+When you enter this, the CLI says _“hello”_ back to you! This is an example of giving the computer information to use (the word _“hello”_) and telling the computer to do something with it using the command `echo` (repeat _“hello”_ back to me). Next, use the following command:
 
 `$ wget https://raw.githubusercontent.com/Green-Biome-Institute/AWS/master/hello.txt`
 
@@ -90,7 +90,7 @@ And then
 
 `$ cat hello.txt `
 
-What you have just done is downloaded a file from the GBI Github page on the internet and read it! From these couple commands you can appreciate that through the CLI you have access to a variety of information regarding the computer and the internet, you can give the CLI information (like the text “hello”), and tell the computer to do things! Hopefully you can now see that you are able to do the same things that you can do by clicking with your mouse on the graphical interface of your computer as you can on the CLI. Now that we have cluttered up our CLI with all of this stuff, use the command:
+What you have just done is downloaded a file from the GBI Github page on the internet and read it! From these couple commands you can appreciate that through the CLI you have access to a variety of information regarding the computer and the internet, you can give the CLI information (like the text _“hello”_), and tell the computer to do things! Hopefully you can now see that you are able to do the same things that you can do by clicking with your mouse on the graphical interface of your computer as you can on the CLI. Now that we have cluttered up our CLI with all of this stuff, use the command:
 
 `$ clear`
 
