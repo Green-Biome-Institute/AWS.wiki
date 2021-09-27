@@ -5,7 +5,7 @@ _5 reasons why researchers should learn to love the command line_:
 [https://www.nature.com/articles/d41586-021-00263-0](https://www.nature.com/articles/d41586-021-00263-0)
 
 
-There are 9 sections in this Command Line Tutorial. They will be broken up into two live training modules:
+There are 9 sections in this Command Line Tutorial. They will be broken up into two training modules:
 
 ### Module 1:
 - [Section 1: Introduction](https://github.com/Green-Biome-Institute/AWS/wiki/Section-1:-Introduction)
