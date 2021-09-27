@@ -1,3 +1,5 @@
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+
 With the introduction done, it’s time for us to start learning how to do these things ourselves. 
 
 First, we will explore the syntax is of basic command prompts, different filetypes, navigation around your computer, vocabulary related to the command line (understand what certain words mean (what is a "directory”?)), and how to get more information/understand it if we have a question about a command prompt. (ls, cd, select all “*”, ...)
@@ -163,3 +165,6 @@ Okay let’s take a breath and look back at what we’ve learned from section 2 
 - We can find the current working directory at any time using `pwd`.
 - We can list the files and directories within the directory the CLI currently resides using `ls`
 - We can change directories by going into subdirectories using `cd [directory-name]` or by going back to the parent directory using `cd ..` or back to the home directory using `cd` or `cd ~`
+
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
