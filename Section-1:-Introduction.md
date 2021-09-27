@@ -85,4 +85,5 @@ From this section you should take away that:
 5) It’s not hard! Anyone can do this with a bit of practice.
 
 [Move to Section 1: The Basics](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2:-The-Basics)
+
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
