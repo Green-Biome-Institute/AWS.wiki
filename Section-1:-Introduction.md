@@ -1,3 +1,5 @@
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+
 ## What is the command line?
 The command line interface (also referred to as the CLI, command line, or command prompt) is a method for interfacing with your computer, much like you do with your mouse or touchpad. Instead of using clicks (like when you double click on a document or file to open it), you will type commands and enter them. When entered they are read and reacted to by a program called the shell. Just like opening up a finder or file manager, the shell can navigate around the directories of your computer (the file-organizers, a folder is an example of a "directory" which contains other files or more folders), move files around, copy and paste them, edit them, etc. So when you control the shell from the command line interface, you control the computer from it as well!
 
@@ -81,3 +83,6 @@ From this section you should take away that:
 3) You can navigate around your computer, open up, edit, and execute programs and files using the CLI with written commands instead of clicking on them with your mouse.
 4) You can make computations more customized and automated/efficient by using the CLI.
 5) It’s not hard! Anyone can do this with a bit of practice.
+
+[Move to Section 1: The Basics](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2%3A-The-Basics/_edit)
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
