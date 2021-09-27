@@ -8,15 +8,15 @@ _5 reasons why researchers should learn to love the command line_:
 There are 9 sections in this Command Line Tutorial. They will be broken up into two live training modules:
 
 Module 1:
-- Section 1 - Introduction
-- Section 2 - The Basics
-- Section 3 - Important Details
-- Section 4 - Making, Moving, Copying, Editing, and Removing Files!
+- [Section 1: Introduction](https://github.com/Green-Biome-Institute/AWS/wiki/Section-1:-Introduction)
+- Section 2: The Basics
+- Section 3: Important Details
+- Section 4: Making, Moving, Copying, Editing, and Removing Files!
 
 
 Module 2:
-- Section 5 - More Complex Commands
-- Section 6 - Interacting With Others and the Internet
-- Section 7 - Implementing 3rd Part Softwares (Like Genome Assemblers!)
-- Section 8 - Basics of Bash Scripting
-- Section 9 - Example Genome Assembly Pipeline Walkthrough
+- Section 5: More Complex Commands
+- Section 6: Interacting With Others and the Internet
+- Section 7: Implementing 3rd Part Softwares (Like Genome Assemblers!)
+- Section 8: Basics of Bash Scripting
+- Section 9: Example Genome Assembly Pipeline Walkthrough
