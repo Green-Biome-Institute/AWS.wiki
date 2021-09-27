@@ -74,6 +74,7 @@ You can see there is another file named “multi-variable-assembly.sh.” Instea
 
 You can see the output here is similar to that of the “count.sh” program, except instead of just counting to 10, it is showing a progress bar as it does a fake “assembly” using the ABySS genome assembler using a different “k-mer” value (a program and variable we will get to later). You can immediately see how if you need to run a program multiple times or customize the inputs to it, this can be set up at the very beginning and done once, without having to keep coming back to your computer and changing one small variable. For example, if you needed to run a program several times in a row and it takes 2 hours to run (instead of the 1 second in this example program), then you could set it up to run overnight, and when you come back to the lab in the morning, you will have all your results!
 
+## Summary of the Introduction
 From this section you should take away that:
 1) The command line interface is another way of interacting and using your computer, much like the graphical interface you move around on with your mouse.
 2) Using the command line interface is a practical and important skill for furthering a career in many scientific fields.
