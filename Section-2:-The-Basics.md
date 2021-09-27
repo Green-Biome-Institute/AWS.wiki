@@ -131,15 +131,15 @@ it is now showing
 
 `(base) ubuntu@ip-172-31-52-167:~/ex1-folder$`
 
-This is because by using “cd”, we changed our current directory to “ex1-folder”. To confirm this, let’s use the “pwd” again:
+This is because by using `cd`, we changed our current directory to _“ex1-folder”_. To confirm this, let’s use the “pwd” again:
 
 `$ pwd`
 
-The output is no longer “/home/ubuntu”. It is now “/home/ubuntu/ex1-folder”. Let’s look at the command we used to execute the count.sh file beforehand: “$ ./ex1-folder/count.sh” Within this command, we are executing the file “count.sh” within the directory “ex1-folder”. But we are already in the ex1-folder after changing our directory! That means we can immediately access the count.sh from within the directory we are currently in. In order to do that, we’ll take “ex1-folder/” out of the command and try again:
+The output is no longer `/home/ubuntu`. It is now `/home/ubuntu/ex1-folder`. Let’s look at the command we used to execute the count.sh file beforehand: “$ ./ex1-folder/count.sh” Within this command, we are executing the file `count.sh` within the directory `ex1-folder`. But we are already in the ex1-folder after changing our directory! That means we can immediately access the count.sh from within the directory we are currently in. In order to do that, we’ll take `ex1-folder/` out of the command and try again:
 
 `$ ./count.sh`
 
-Now it works again! Let’s navigate back to the home directory and try it again. To do this we will use the change directory command “cd” again. This time after “cd”, we will press the spacebar to enter a space and then type two periods “..”:
+Now it works again! Let’s navigate back to the home directory and try it again. To do this we will use the change directory command `cd` again. This time after `cd`, we will press the spacebar to enter a space and then type two periods `..`:
 
 `$ cd  ..`
 
