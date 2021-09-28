@@ -161,6 +161,6 @@ Okay. I know that was a lot of information, so let’s just do a brief recap:
 - If you need to do something that the CLI is not allowing you to do, like install a software, you can gain **administrator permissions** (also called privileges) by using the `sudo` command. (Also known as “**root user**" or “**superuser**” privileges).
 - **Environment variables** are containers that exist behind the scenes and hold information regarding the shell (like `PWD` holds the current working directory and `PATH` holds the paths to all of the directories that your computer looks through to find the commands you want it to run!)
 
-[Move to Section 4: Making, Moving, Copying, Editing, and Removing Files!](https://github.com/Green-Biome-Institute/AWS/wiki/Section-4:-Making,-Moving,-Copying,-Editing,-and-Removing-Files!)
+[Move on to Section 4: Making, Moving, Copying, Editing, and Removing Files!](https://github.com/Green-Biome-Institute/AWS/wiki/Section-4:-Making,-Moving,-Copying,-Editing,-and-Removing-Files!)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
