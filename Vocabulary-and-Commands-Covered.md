@@ -1,0 +1,33 @@
+Building this out as I go
+
+Vocabulary sheet:
+Bash
+Hostname
+Username
+Directory
+Subdirectory
+Shell scripting
+Command line environment
+Environment variable
+Wildcard characters “*” and “?”
+Executables
+Terminal
+Shell
+Console
+Bash
+Flags
+PATH
+Administrator / root privileges (sudo)
+
+Command vocabulary sheet:
+whoami
+date
+cal
+clear
+pwd
+cd
+mkdir
+rmdir 
+mv
+cp
+ls
