@@ -25,33 +25,33 @@ Vocabulary sheet:
 - Administrator / root privileges (sudo)
 
 Command vocabulary sheet:
-- whoami
-- date
-- cal
-- clear
-- touch
-- echo
-- man (and --help)
-- pwd
-- cd
-- mkdir
-- rmdir 
-- rm
-- mv
-- cp
-- ls
-- nano
-- vim
-- cat
-- exit
-- sudo
-- env
-- ssh
-- scp
-- wget
-- curl
-- apt
-- apt-get
+- `whoami`
+- `date`
+- `cal`
+- `clear`
+- `touch`
+- `echo`
+- `man` (and `--help`)
+- `pwd`
+- `cd`
+- `mkdir`
+- `rmdir `
+- `rm`
+- `mv`
+- `cp`
+- `ls`
+- `nano`
+- `vim`
+- `cat`
+- `exit`
+- `sudo`
+- `env`
+- `ssh`
+- `scp`
+- `wget`
+- `curl`
+- `apt`
+- `apt-get`
 
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
