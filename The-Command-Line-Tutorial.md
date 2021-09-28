@@ -20,3 +20,6 @@ There are 9 sections in this Command Line Tutorial. They will be broken up into 
 - Section 7: Implementing 3rd Part Softwares (Like Genome Assemblers!)
 - Section 8: Basics of Bash Scripting
 - Section 9: Example Genome Assembly Pipeline Walkthrough
+
+### Vocabulary and Commands covered
+Vocabulary list
