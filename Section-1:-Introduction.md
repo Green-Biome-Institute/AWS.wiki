@@ -84,6 +84,6 @@ From this section you should take away that:
 4) You can make computations more customized and automated/efficient by using the CLI.
 5) It’s not hard! Anyone can do this with a bit of practice.
 
-[Move to Section 2: The Basics](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2:-The-Basics)
+[Move on to Section 2: The Basics](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2:-The-Basics)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
