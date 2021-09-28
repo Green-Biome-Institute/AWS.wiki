@@ -21,6 +21,7 @@ Vocabulary sheet:
 - Bash
 - Flags
 - PATH
+- PWD
 - Administrator / root privileges (sudo)
 
 Command vocabulary sheet:
