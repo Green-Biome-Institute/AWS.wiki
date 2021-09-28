@@ -21,5 +21,5 @@ There are 9 sections in this Command Line Tutorial. They will be broken up into 
 - Section 8: Basics of Bash Scripting
 - Section 9: Example Genome Assembly Pipeline Walkthrough
 
-### Vocabulary and Commands covered
-[Vocabulary list](https://github.com/Green-Biome-Institute/AWS/wiki/Vocabulary-and-Commands-Covered)
+### Vocabulary and Commands Covered
+[List of Vocabulary and Commands](https://github.com/Green-Biome-Institute/AWS/wiki/Vocabulary-and-Commands-Covered)
