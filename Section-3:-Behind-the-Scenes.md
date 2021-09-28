@@ -1,3 +1,7 @@
+[Back to Section 2: The Basics](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2:-The-Basics)
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+
 Now that we understand what the shell is (the program that interacts with the computer), and how we can interact with the shell by entering commands into the command line interface, there is a bit of information we need to go over. We will do our best to not dive too deep into the weeds on these topics, but instead only show you what you need to know and give you the awareness of further topics if you wish to learn more. So let’s just get through this bit of information and we will end module 1 with something more fun!
 
 ## Different types of files
@@ -157,3 +161,4 @@ Okay. I know that was a lot of information, so let’s just do a brief recap:
 - If you need to do something that the CLI is not allowing you to do, like install a software, you can gain **administrator permissions** (also called privileges) by using the `sudo` command. (Also known as “**root user**" or “**superuser**” privileges).
 - **Environment variables** are containers that exist behind the scenes and hold information regarding the shell (like `PWD` holds the current working directory and `PATH` holds the paths to all of the directories that your computer looks through to find the commands you want it to run!)
 
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
