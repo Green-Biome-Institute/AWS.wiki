@@ -1,3 +1,5 @@
+[Go back to to Section 1: Introduction](https://github.com/Green-Biome-Institute/AWS/wiki/Section-3:-Behind-the-Scenes)
+
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
 
 With the introduction done, it’s time for us to start learning how to do these things ourselves. 
@@ -166,5 +168,6 @@ Okay let’s take a breath and look back at what we’ve learned from section 2 
 - We can list the files and directories within the directory the CLI currently resides using `ls`
 - We can change directories by going into subdirectories using `cd [directory-name]` or by going back to the parent directory using `cd ..` or back to the home directory using `cd` or `cd ~`
 
+[Go to Section 3: Behind the Scenes](https://github.com/Green-Biome-Institute/AWS/wiki/Section-3:-Behind-the-Scenes)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
