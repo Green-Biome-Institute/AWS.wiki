@@ -22,4 +22,4 @@ There are 9 sections in this Command Line Tutorial. They will be broken up into 
 - Section 9: Example Genome Assembly Pipeline Walkthrough
 
 ### Vocabulary and Commands covered
-Vocabulary list
+[Vocabulary list](https://github.com/Green-Biome-Institute/AWS/wiki/Vocabulary-and-Commands-Covered)
