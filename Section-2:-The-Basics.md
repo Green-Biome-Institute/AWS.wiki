@@ -1,4 +1,4 @@
-[Go back to to Section 1: Introduction](https://github.com/Green-Biome-Institute/AWS/wiki/Section-3:-Behind-the-Scenes)
+[Go back to to Section 1: Introduction](https://github.com/Green-Biome-Institute/AWS/wiki/Section-1:-Introduction)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
 
