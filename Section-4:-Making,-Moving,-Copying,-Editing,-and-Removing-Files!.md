@@ -1,3 +1,7 @@
+[Back to Section 3: Behind the Scenes](https://github.com/Green-Biome-Institute/AWS/wiki/Section-3:-Behind-the-Scenes)
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+
 Let’s move onto some more fun objectives. In this section we will be learning some practical command line skills. These will include making, moving, editing, copying, and removing files and directories. 
 
 Before we continue, it’s important to note that you all have been paired up in twos or threes. Each pair or group has been assigned the same EC2 instance, so all the work you’ve been doing so far has actually been on the same computer system as the other people in your group! That is a powerful aspect of working in the cloud, you are able to log in multiple users from multiple different locations and work in the same environment.
@@ -211,3 +215,5 @@ We’ve gone through a lot of material, so this is where this training module wi
 - `cp` copies files (you can copy files in your working directory or make a copy in a different directory!)
 - `rm` deletes files and directories
 
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
