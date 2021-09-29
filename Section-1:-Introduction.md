@@ -76,13 +76,17 @@ You can see there is another file named “multi-variable-assembly.sh.” Instea
 
 You can see the output here is similar to that of the “count.sh” program, except instead of just counting to 10, it is showing a progress bar as it does a fake “assembly” using the ABySS genome assembler using a different “k-mer” value (a program and variable we will get to later). You can immediately see how if you need to run a program multiple times or customize the inputs to it, this can be set up at the very beginning and done once, without having to keep coming back to your computer and changing one small variable. For example, if you needed to run a program several times in a row and it takes 2 hours to run (instead of the 1 second in this example program), then you could set it up to run overnight, and when you come back to the lab in the morning, you will have all your results!
 
+One final thing to note before we leave this section. You can press the “up” arrow on your keyboard to look at commands that you previously used! This is helpful for checking out what you did before, for making edits to a command you might not have entered correctly the first time or need to change for a different purpose.
+
+
 ## Summary of the Introduction
 From this section you should take away that:
 1) The command line interface is another way of interacting and using your computer, much like the graphical interface you move around on with your mouse.
 2) Using the command line interface is a practical and important skill for furthering a career in many scientific fields.
 3) You can navigate around your computer, open up, edit, and execute programs and files using the CLI with written commands instead of clicking on them with your mouse.
 4) You can make computations more customized and automated/efficient by using the CLI.
-5) It’s not hard! Anyone can do this with a bit of practice.
+5) The up arrow can be used to review past commands.
+6) It’s not hard! Anyone can do this with a bit of practice.
 
 [Move on to Section 2: The Basics](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2:-The-Basics)
 
