@@ -62,8 +62,10 @@ These letters and dashes represent 2 things:
 2) The permissions that users have to access that file or directory: Letters 2-4 represent the permissions for the file owner, letters 5-7 are for the group owner of the file, and letters 8-10 are for everybody else. 
 
 `r` stands for “_read_”
-“w” stands for “_write_”
-“x” stands for “_execute_”
+
+`w` stands for “_write_”
+
+`x` stands for “_execute_”
 
 You don’t need to memorize this information, it is important to be aware of it.
 
