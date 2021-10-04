@@ -1,5 +1,15 @@
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
 
+## Learning Points for Section 1 - Introduction
+From this section you should take away that:
+1) The command line interface is another way of interacting and using your computer, much like the graphical interface you move around on with your mouse.
+2) Using the command line interface is a practical and important skill for furthering a career in many scientific fields.
+3) You can navigate around your computer, open up, edit, and execute programs and files using the CLI with written commands instead of clicking on them with your mouse.
+4) You can make computations more customized and automated/efficient by using the CLI.
+5) The up arrow can be used to review past commands.
+6) It’s not hard! Anyone can do this with a bit of practice.
+
+
 ## What is the command line?
 The command line interface (also referred to as the CLI, command line, or command prompt) is a method for interfacing with your computer, much like you do with your mouse or touchpad. Instead of using clicks (like when you double click on a document or file to open it), you will type commands and enter them. When entered they are read and reacted to by a program called the shell. Just like opening up a finder or file manager, the shell can navigate around the directories of your computer (the file-organizers, a folder is an example of a "directory" which contains other files or more folders), move files around, copy and paste them, edit them, etc. So when you control the shell from the command line interface, you control the computer from it as well!
 
@@ -29,10 +39,9 @@ Second, because once we’ve logged onto AWS, we will not have the graphical des
 
 ### Example 1
 
-First, everyone needs to log into an EC2 instance. This means finding the command line interface on your computer and opening it up. You will then copy the command given to you with the correct ec2 instance name.:
+First, everyone needs to log into an EC2 instance. This means finding the command line interface on your computer and opening it up. You will then copy the command given to you with the correct EC2 instance name.
 
-
-[add this once I have the training instance set up]
+For the live teaching of this module, commands will be sent out at the beginning of the session. For attempting this on your own, you must contact your teacher / PI to set up an EC2 instance for you work on. They will give you a command that will log you into the EC2 instance
 
 Comparing the terminal navigation to navigating your desktop folders. Do not worry about remembering these commands immediately, this example is simply to see how the terminal is similar to the computer you already use. Using the command: 
 
@@ -42,7 +51,7 @@ You can see that the terminal enters the folder named “ex1-folder.” Then by 
 
 `$ ls `
 
-You will list the contents of ex1-folder. Doing these two actions is the same as double-clicking a folder on your desktop computer, opening that folder up, and seeing the contents. Within the folder is a file named count.sh. We will use the following command to read that file:
+You will list the contents of ex1-folder. The contents will be the files separated by spaces that show up under the command you just entered. This folder has two files named `count.sh` and `multi-variable-assembly.sh`. Doing these two actions is the same as double-clicking a folder on your desktop computer, opening that folder up, and seeing the contents. Within the folder is a file named count.sh. We will use the following command to read that file:
 
 `$ cat count.sh`
 
@@ -54,39 +63,40 @@ for (( i=0; i<10; i++)); do
     echo $((i + 1))
 done
 ```
-This text is the contents of the file. This is similar to opening up a file in a folder on your desktop and reading whats inside! At the most basic level, we can see that the text of this file named “count.sh” has something to do with the numbers 0 and 10. This file is actually more than just text, it is an executable file, otherwise known as a “program.” To execute it we will use the command:
+This text is the contents of the file. This is similar to opening up a file in a folder on your desktop and reading whats inside! At the most basic level, we can see that the text of this file named `count.sh` has something to do with the numbers 0 and 10. This file is actually more than just text, it is an **executable file**, otherwise known as a “**program**.” To **execute** it we will use the command:
 
-`$ ./ex1-folder/count.sh`
+`$ ./count.sh`
 
 You can see that the output prints out the numbers 1 through 10! This is all this file does, but it’s a good place to start! Executing this command is similar to double-clicking on a program you have on your computer. For example if you open up the program Microsoft Word, that application opens up and allows you to create and type on documents. In this context the “creating and type on documents” part of our simple program is just “counting from 1 to 10.”
+
+You saw before that there is another file in this directory named `multi-variable-assembly.sh`. Instead of reading its contents, let’s just run it:
+
+`$ ./ex1-folder/multi-variable-assembly.sh`
+
+You can see the output here is similar to that of the “count.sh” program, except instead of just counting to 10, it is showing a progress bar as it does a fake “assembly” using the ABySS genome assembler using a different “k-mer” value (a program and variable we will get to later). You can immediately see how if you need to run a program multiple times or customize the inputs to it, this can be set up at the very beginning and done once, without having to keep coming back to your computer and changing one small variable. For example, if you needed to run a program several times in a row and it takes 2 hours to run (instead of the 1 second in this example program), then you could set it up to run overnight, and when you come back to the lab in the morning, you will have all your results!
+
 Next we use:
 
 `$ cd ..`
 
 The terminal then exits the folder and goes back to the directory where we started this example. This example shows the similarity between using the graphical user interface of your computer and the terminal.
 
-Next, looking back on that file “count.sh,” let’s see one practical and interesting reason for using the terminal. We will go back into the folder “ex1-folder” and look at the contents:
-```
-$ cd ex1-folder
-$ ls 
-```
-You can see there is another file named “multi-variable-assembly.sh.” Instead of reading its contents, let’s just run it:
-
-`$ ./ex1-folder/multi-variable-assembly.sh`
-
-You can see the output here is similar to that of the “count.sh” program, except instead of just counting to 10, it is showing a progress bar as it does a fake “assembly” using the ABySS genome assembler using a different “k-mer” value (a program and variable we will get to later). You can immediately see how if you need to run a program multiple times or customize the inputs to it, this can be set up at the very beginning and done once, without having to keep coming back to your computer and changing one small variable. For example, if you needed to run a program several times in a row and it takes 2 hours to run (instead of the 1 second in this example program), then you could set it up to run overnight, and when you come back to the lab in the morning, you will have all your results!
-
 One final thing to note before we leave this section. You can press the “up” arrow on your keyboard to look at commands that you previously used! This is helpful for checking out what you did before, for making edits to a command you might not have entered correctly the first time or need to change for a different purpose.
 
+### Review Questions:
 
-## Summary of the Introduction
-From this section you should take away that:
-1) The command line interface is another way of interacting and using your computer, much like the graphical interface you move around on with your mouse.
-2) Using the command line interface is a practical and important skill for furthering a career in many scientific fields.
-3) You can navigate around your computer, open up, edit, and execute programs and files using the CLI with written commands instead of clicking on them with your mouse.
-4) You can make computations more customized and automated/efficient by using the CLI.
-5) The up arrow can be used to review past commands.
-6) It’s not hard! Anyone can do this with a bit of practice.
+How does the CLI compare to the graphical user interface of your computer? 
+- _You can do many of the same things on the command line as you can with your mouse. You can open and navigate around folders, create and edit files, and use programs._
+
+Why is the CLI a practical and important skill? 
+- _It is an important skill for many fields of science that require analyzing large datasets, for have a larger set of tools to analyze data with because many programs don't have GUIs, and for furthering your career as a scientist._
+
+How can the command line make your experiments more efficient? 
+- _You can set up multiple data analyses to run one after another to change variables in between runs, meaning that you don't have to manually do that yourself and free up your own time._
+
+How do you review past commands?
+- _You press the up arrow._
+
 
 [Move on to Section 2: The Basics](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2:-The-Basics)
 
