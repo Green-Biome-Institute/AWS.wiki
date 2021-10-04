@@ -166,6 +166,8 @@ These two dots represent the parent directory. By using `cd ..` we are changing 
 The shortcut `cd` with nothing after it.
 `cd ~` because `~` represents your home directory.
 
+### Review Questions:
+
 When you log onto an EC2 instance within your CLI window, do your commands get sent to your own computer or a virtual computer in the AWS cloud?
 - _They get sent to a computer in the cloud! Your personal computer will not receive any of the commands you send it!_
 
@@ -174,8 +176,6 @@ What is the command line prompt?
 
 Can you access the internet via the command line?
 - _Yes!_
-
-Review Questions:
 
 What is your current working directory?
 - _It is the location on your computer that your CLI session currently resides and decides what files and directories you have immediate access to._
