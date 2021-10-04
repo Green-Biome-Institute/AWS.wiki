@@ -1,5 +1,7 @@
 Most of this training module is procedural! There are instructions to follow regarding commands to type and explanations of what they do and why. Some examples are included for topics where it might be helpful to see something happen before you learn it.
 
+An important note: This training will be hosted on what is called an EC2 instance. We will get more into what that actually means in the AWS tutorial, but for now, all that you need to know is that an EC2 instance is like a virtual computer. When you log into it, you are interacting with a computer in the cloud that is separate from your own! 
+
 A fun article on using the command line as a researcher (5 min)
 _5 reasons why researchers should learn to love the command line_:
 [https://www.nature.com/articles/d41586-021-00263-0](https://www.nature.com/articles/d41586-021-00263-0)
