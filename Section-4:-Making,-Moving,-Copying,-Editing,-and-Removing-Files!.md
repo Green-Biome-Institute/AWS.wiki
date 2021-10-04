@@ -6,6 +6,16 @@ Let’s move onto some more fun objectives. In this section we will be learning 
 
 Before we continue, it’s important to note that you all have been paired up in twos or threes. Each pair or group has been assigned the same EC2 instance, so all the work you’ve been doing so far has actually been on the same computer system as the other people in your group! That is a powerful aspect of working in the cloud, you are able to log in multiple users from multiple different locations and work in the same environment.
 
+## Learning Points for Section 4: Making, Moving, Copying, Editing, and Removing Files!
+- `mkdir` is used to make directories (you can also use “rmdir” to remove empty directories!)
+- `touch` creates empty files with whatever name you give them
+- `mv` both moves files to other locations and can rename them
+- `nano` opens up the nano editor, where you can make changes to files
+- `cat` is used to read files
+- `cp` copies files (you can copy files in your working directory or make a copy in a different directory!)
+- `rm` deletes files and directories
+
+
 ## Organizing our workspaces with directories
 Since we’re all working on the same computer system as other people, let’s make our own designated workspace before we continue. To do this we will use the make directory command, `mkdir`, to make directories using our names. If you want to make a file or directory that has a space in it, use a dash `-` or underscore `_`, because file and directory names cannot have spaces! So my directory will be `flints-dir`:
 
@@ -205,15 +215,8 @@ Then list again:
 
 And it’s gone! You now only have your own file in your `share-dir` directory. 
 
-Summary of Section 4: Making, Moving, Copying, Editing, and Removing Files!
+
 We’ve gone through a lot of material, so this is where this training module will end! Let’s recap the material from in this section:
-- `mkdir` is used to make directories (you can also use “rmdir” to remove empty directories!)
-- `touch` creates empty files with whatever name you give them
-- `mv` both moves files to other locations and can rename them
-- `nano` opens up the nano editor, where you can make changes to files
-- `cat` is used to read files
-- `cp` copies files (you can copy files in your working directory or make a copy in a different directory!)
-- `rm` deletes files and directories
 
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
