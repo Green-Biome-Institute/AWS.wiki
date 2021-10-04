@@ -166,7 +166,7 @@ You’ll see that there is a ton of stuff in this directory! This is where lots 
 
 Okay. I know that was a lot of information, so let’s just do a brief recap:
 
-### Review Questions:
+## Review Questions:
 
 What are directories?
 - _They are like folder and they store other files or more directories._
