@@ -2,9 +2,23 @@
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
 
-With the introduction done, it’s time for us to start learning how to do these things ourselves. 
+With the introduction done, it’s time for us to start learning how to do these things ourselves. We will now explore the syntax is of basic command prompts, different filetypes, navigation around your computer, vocabulary related to the command line (understand what certain words mean (what is a "directory”?)), and how to get more information/understand it if we have a question about a command prompt. (ls, cd, select all “*”, ...)
 
-First, we will explore the syntax is of basic command prompts, different filetypes, navigation around your computer, vocabulary related to the command line (understand what certain words mean (what is a "directory”?)), and how to get more information/understand it if we have a question about a command prompt. (ls, cd, select all “*”, ...)
+## Learning Points for Section 2 - The Basics
+From this section you should take away that:
+
+- The command line prompt consists of 
+  - **Username** `ubuntu`
+  - **Hostname** `ip-xxx-xx-xx-xxx`
+  - information regarding the current computer **operating environment** `(base)`
+  - the location on the computer where the command line interface currently resides `~`
+  - the type of user `$`
+  - And an open field to the right of it for writing and entering text.
+- The CLI has access to information about the computer like the user who is accessing it (`whoami`) and the time and date (`date` and `cal`) as well as access to resources and information online.
+- We can clear the CLI to clean up our workspace when desired used `clear`.
+- We can find the current working directory at any time using `pwd`.
+- We can list the files and directories within the directory the CLI currently resides using `ls`
+- We can change directories by going into subdirectories using `cd [directory-name]` or by going back to the parent directory using `cd ..` or back to the home directory using `cd` or `cd ~`
 
 ## The syntax of the Command Line Interface
 Before continuing on, we are going to log out of the EC2 instance and re-log in, in order to see some information about the instance itself that we skipped in the first example. Use the command:
@@ -153,8 +167,7 @@ The shortcut `cd` with nothing after it.
 `cd ~` because `~` represents your home directory.
 
 ## Summary of The Basics
-Okay let’s take a breath and look back at what we’ve learned from section 2 of this module.
-
+From this section you should take away that:
 - The command line prompt consists of 
   - **Username** `ubuntu`
   - **Hostname** `ip-xxx-xx-xx-xxx`
