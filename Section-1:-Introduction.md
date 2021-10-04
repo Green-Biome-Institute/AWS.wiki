@@ -83,7 +83,7 @@ The terminal then exits the folder and goes back to the directory where we start
 
 One final thing to note before we leave this section. You can press the “up” arrow on your keyboard to look at commands that you previously used! This is helpful for checking out what you did before, for making edits to a command you might not have entered correctly the first time or need to change for a different purpose.
 
-### Review Questions:
+## Review Questions:
 
 How does the CLI compare to the graphical user interface of your computer? 
 - _You can do many of the same things on the command line as you can with your mouse. You can open and navigate around folders, create and edit files, and use programs._
