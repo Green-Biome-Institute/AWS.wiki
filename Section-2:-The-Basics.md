@@ -166,20 +166,29 @@ These two dots represent the parent directory. By using `cd ..` we are changing 
 The shortcut `cd` with nothing after it.
 `cd ~` because `~` represents your home directory.
 
-## Summary of The Basics
-From this section you should take away that:
-- The command line prompt consists of 
-  - **Username** `ubuntu`
-  - **Hostname** `ip-xxx-xx-xx-xxx`
-  - information regarding the current computer **operating environment** `(base)`
-  - the location on the computer where the command line interface currently resides `~`
-  - the type of user `$`
-  - And an open field to the right of it for writing and entering text.
-- The CLI has access to information about the computer like the user who is accessing it (`whoami`) and the time and date (`date` and `cal`) as well as access to resources and information online.
-- We can clear the CLI to clean up our workspace when desired used `clear`.
-- We can find the current working directory at any time using `pwd`.
-- We can list the files and directories within the directory the CLI currently resides using `ls`
-- We can change directories by going into subdirectories using `cd [directory-name]` or by going back to the parent directory using `cd ..` or back to the home directory using `cd` or `cd ~`
+When you log onto an EC2 instance within your CLI window, do your commands get sent to your own computer or a virtual computer in the AWS cloud?
+- _They get sent to a computer in the cloud! Your personal computer will not receive any of the commands you send it!_
+
+What is the command line prompt?
+- _It is the area for you to enter text and commands that will be sent to the computer. The prompt contains text that holds information regarding the user who is logged into the computer, the name of the computer (the host), the current working directory (where you **are** on the computer, and the type of user you are._
+
+Can you access the internet via the command line?
+- _Yes!_
+
+What is your current working directory?
+- _It is the location on your computer that your CLI session currently resides and decides what files and directories you have immediate access to._
+
+How do you find out what your current working directory?
+- _You use the command `pwd`._
+
+How do you list the contents of your directory?
+- _You use the command `ls`._
+
+How do you change directories to a subdirectory named "example-dir"?
+- _You use the command `cd` with the folder named after it: `cd example-dir`._
+
+How do you move back to your home directory?
+- _You use the command `cd` or `cd ~`_
 
 [Move on to Section 3: Behind the Scenes](https://github.com/Green-Biome-Institute/AWS/wiki/Section-3:-Behind-the-Scenes)
 
