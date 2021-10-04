@@ -175,6 +175,8 @@ What is the command line prompt?
 Can you access the internet via the command line?
 - _Yes!_
 
+Review Questions:
+
 What is your current working directory?
 - _It is the location on your computer that your CLI session currently resides and decides what files and directories you have immediate access to._
 
