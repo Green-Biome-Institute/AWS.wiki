@@ -4,6 +4,18 @@
 
 Now that we understand what the shell is (the program that interacts with the computer), and how we can interact with the shell by entering commands into the command line interface, there is a bit of information we need to go over. We will do our best to not dive too deep into the weeds on these topics, but instead only show you what you need to know and give you the awareness of further topics if you wish to learn more. So let’s just get through this bit of information and we will end module 1 with something more fun!
 
+## Learning Points for Section 3 - Behind the Scenes
+From this section you should take away that:
+
+- Most of the files you will interact with are either:
+  - **Directories**, which are like folders
+  - **Text and data files**, which hold information
+  - **Executables**, which tell the CLI to do something (like a genome assembly program!)
+- You can find out more information about most commands by using the manual command `man` beforehand. For example if you want to know more info about the list command `ls` just type `man ls`!
+- There are three types of permissions for files: **read**, **write**, and **execute**. As a **regular user**, you will not have access to read, write, or execute all the files.
+- If you need to do something that the CLI is not allowing you to do, like install a software, you can gain **administrator permissions** (also called privileges) by using the `sudo` command. (Also known as “**root user**" or “**superuser**” privileges).
+- **Environment variables** are containers that exist behind the scenes and hold information regarding the shell (like `PWD` holds the current working directory and `PATH` holds the paths to all of the directories that your computer looks through to find the commands you want it to run!)
+
 ## Different types of files
 For our purposes, it is important to know that there are, in general, several different types of files you will use. 
 1. We have already discussed “**directories**”. Directories are organizational files, like folders, used for creating hierarchical clusters of other files. We can use these to organize our data and programs. 
@@ -151,17 +163,10 @@ Now, we can see from the command prompt that we have moved to a different direct
 
 You’ll see that there is a ton of stuff in this directory! This is where lots of the important programs are stored on your Linux system. They are alphabetically organized here, so let's scroll up to the "_w_”s. You can see that it is the 8th to last “_w_” entry. So when you enter the command `whoami`, your computer searches for that command in all the directories stories in your `PATH`. When it finds a command that matches what you entered, it executes it! This is important to know because if you try to use a software and it is not installed in one of these directories, the CLI will not be able to find it!
 
-## Summary of Behind the Scenes
+
 Okay. I know that was a lot of information, so let’s just do a brief recap:
 
-- Most of the files you will interact with are either:
-  - **Directories**, which are like folders
-  - **Text and data files**, which hold information
-  - **Executables**, which tell the CLI to do something (like a genome assembly program!)
-- You can find out more information about most commands by using the manual command `man` beforehand. For example if you want to know more info about the list command `ls` just type `man ls`!
-- There are three types of permissions for files: **read**, **write**, and **execute**. As a **regular user**, you will not have access to read, write, or execute all the files.
-- If you need to do something that the CLI is not allowing you to do, like install a software, you can gain **administrator permissions** (also called privileges) by using the `sudo` command. (Also known as “**root user**" or “**superuser**” privileges).
-- **Environment variables** are containers that exist behind the scenes and hold information regarding the shell (like `PWD` holds the current working directory and `PATH` holds the paths to all of the directories that your computer looks through to find the commands you want it to run!)
+
 
 [Move on to Section 4: Making, Moving, Copying, Editing, and Removing Files!](https://github.com/Green-Biome-Institute/AWS/wiki/Section-4:-Making,-Moving,-Copying,-Editing,-and-Removing-Files!)
 
