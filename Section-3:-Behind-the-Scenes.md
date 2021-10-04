@@ -166,6 +166,37 @@ You’ll see that there is a ton of stuff in this directory! This is where lots 
 
 Okay. I know that was a lot of information, so let’s just do a brief recap:
 
+### Review Questions:
+
+What are directories?
+- _They are like folder and they store other files or more directories._
+
+What is a subdirectory vs a parent directory?
+- _A subdirectory is inside of a parent directory._
+
+What are text and data files used for?
+- _Text and data files hold information! They can have a variety of different filetypes, like excel files (.xls), comma-separated values (.csv), or the text-based format for storing both a biological sequence and its corresponding quality scores (.fastq), etc._
+
+What is an executable?
+- _An executable is a file whose contents holds instructions for the computer to follow. Can be thought of as a "program"._
+
+How can you find out more information about a given command?
+- _Use the manual! To read the manual, use the command `man [command-name]`, example for `ls`: `man ls`. You can also sometimes use the option `--help` after the command, ex: `[command] --help`_
+
+What is a command option?
+- _A command option is a feature for customizing a command. Sometimes commands can be run in different ways (like using ls to list in different ways) or the options are used to input datafiles._
+
+What command can you use to gain administrator privileges on the CLI session?
+- _The command `sudo` is used for gaining administrator privileges, but is dangerous to use because you can potentially overwrite important files!_
+
+What is a variable?
+- _A variable is a storage container for information._
+
+What is the path of a directory?
+- _A directories path is the series of directories that lead the computer to that directory. For example, in `dir1/dir2/dir3/dir4/file.txt.`, the path to the file `file.txt` is `dir1/dir2/dir3/dir4/`._
+
+What command is useful for when we are a bit lost and don't know where we are on the computer?
+- _The command `pwd` is useful for finding out what our current working directory is._
 
 
 [Move on to Section 4: Making, Moving, Copying, Editing, and Removing Files!](https://github.com/Green-Biome-Institute/AWS/wiki/Section-4:-Making,-Moving,-Copying,-Editing,-and-Removing-Files!)
