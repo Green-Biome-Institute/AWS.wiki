@@ -5,6 +5,8 @@
 Building this out as I go
 
 Vocabulary sheet:
+- Command Line Interface (CLI)
+- Graphical User Interface (GUI)
 - Bash
 - Hostname
 - Username
@@ -23,6 +25,7 @@ Vocabulary sheet:
 - PATH
 - PWD
 - Administrator / root privileges (sudo)
+- Data analysis pipeline
 
 Command vocabulary sheet:
 - `whoami`
