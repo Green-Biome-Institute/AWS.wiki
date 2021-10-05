@@ -6,7 +6,7 @@ A couple notes:
 - Vocabulary words will be in **bold**
 - Computer commands or information that you will copy and paste or get as responses from your computer will be in `code text like this`.
 
-A fun article on using the command line as a researcher (5 min)
+A fun article on using the command line as a researcher (5 min):
 
 [5 reasons why researchers should learn to love the command line](https://www.nature.com/articles/d41586-021-00263-0)
 
