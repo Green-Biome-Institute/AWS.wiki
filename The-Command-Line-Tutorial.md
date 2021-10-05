@@ -8,9 +8,8 @@ A couple notes:
 
 A fun article on using the command line as a researcher (5 min)
 
-_5 reasons why researchers should learn to love the command line_:
+[5 reasons why researchers should learn to love the command line](https://www.nature.com/articles/d41586-021-00263-0)
 
-[https://www.nature.com/articles/d41586-021-00263-0](https://www.nature.com/articles/d41586-021-00263-0)
 
 
 There are 9 sections in this Command Line Tutorial. They will be broken up into two training modules:
