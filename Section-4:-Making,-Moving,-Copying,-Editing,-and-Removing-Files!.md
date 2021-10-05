@@ -20,7 +20,8 @@ Before we continue, it’s important to note that you all have been paired up in
 Since we’re all working on the same computer system as other people, let’s make our own designated workspace before we continue. To do this we will use the make directory command, `mkdir`, to make directories using our names. If you want to make a file or directory that has a space in it, use a dash `-` or underscore `_`, because file and directory names cannot have spaces! So my directory will be `flints-dir`:
 
 `$ mkdir [your-name]-dir`
-Ex for me: `$ mkdir flints-dir`
+
+_Ex for me: `$ mkdir flints-dir`_
 
 Now, listing by using `ls`:
 
@@ -29,8 +30,11 @@ Now, listing by using `ls`:
 We can see that our directory was created. You may also see the folder with the name of the other person who is working on this computer at the same time. That will be important to note later on. Next, let’s move into our directory and list again:
 
 `$ cd [your-name]-dir`
-Ex for me: `$ cd flints-dir`
+
+_Ex for me: `$ cd flints-dir`_
+
 then
+
 `$ ls`
 
 You can see that it is currently empty in this newly generated directory with your name. Let’s change that. 
@@ -38,14 +42,18 @@ You can see that it is currently empty in this newly generated directory with yo
 Let’s add a subdirectory called `share-dir`. Now that we have created our own individual directory as a workspace, we don’t have to worry about using our names to identify our files. This is just like how you can’t have two files on your computer desktop named `my-text.txt`, they have to be named something different. However if you have two folders on your desktop: `folder-1` and `folder-2`, they could both have a text file within them with the same name. To do this, use the `mkdir` command again:
 
 `$ mkdir share-dir`
+
 Then to see that the folder was generated use the list command again:
+
 `$ ls`
 
 ## Creating files
 Now that we have created a directory to organize things in, let’s create a file. To do this, we can use the `touch` command:
 
 `$ touch myfile.txt`
+
 then
+
 `$ ls`
 
 ## Moving files around
@@ -56,13 +64,17 @@ Our high-level directory with our name in it now consists of a directory called 
 The reason I am using dashes instead of spaces is to remind you that file and directory names can’t have spaces in them. Now to move the `myfile.txt` file into the directory `share-dir`, we will use the following command:
 
 `$  mv myfile.txt share-dir`
+
 Then to see that the file was moved, use the list command again:
+
 `$ ls`
 
 When you list the contents now, the file `myfile.txt` is gone! It has moved into the folder `share-dir`. Let’s confirm that by going into the `share-dir` directory and listing the contents:
 
 `$  cd share-dir`
+
 Then
+
 `$ ls`
 
 There’s our file again! 
@@ -75,8 +87,11 @@ But `myfile.txt` isn’t really a great name, is it? Let’s change it. To do th
 Let’s try that out by changing the `myfile.txt.` to have our names in it again:
 
 `$ mkdir myfile.txt [your-name]-file.txt`
-Ex for me: `$ mv myfile.txt flints-file.txt`
+
+_Ex for me: `$ mv myfile.txt flints-file.txt`_
+
 Then 
+
 `$  ls`
 
 Great, we renamed our file! It’s important to have specific names for data, files, and directories. This will help you dramatically in the future when you are looking back through your experiments. For example, having a data file named `data001.fastq` is substantially less helpful than one named `data-090221-lambdaphage-assembly-kmer75.fastq`, where we see the date of the data and information relevant to it, even if the second is a bit longer! 
@@ -90,7 +105,8 @@ We are going to begin by learning about `nano`, because it is easier to use and 
 To edit our file with `nano` we will use the command like this:
 
 `$ nano [your-name]-file.txt`
-Ex for me: `$ nano flints-file.txt`
+
+_Ex for me: `$ nano flints-file.txt`_
 
 You will see that the program `nano` has taken over your CLI! There is an empty black screen with some commands at the bottom. You can see one of these commands is `^G Get Help`. Let’s try that first by pressing `(control + G)` on our keyboards. 
 
@@ -127,7 +143,8 @@ Let’s save this by pressing `(control + O)` and then when it asks you `File Na
 To read a file without entering it using the nano command, we can use a command that was used in the beginning example, `cat`, followed by the filename:
 
 `$ cat [your-name]-file.txt`
-Ex for me: `$ cat flints-file.txt`
+
+_Ex for me: `$ cat flints-file.txt`_
 
 The CLI will output the text that is inside of your file!
 
@@ -139,14 +156,18 @@ Now, let’s try sharing a copy of this file. In order to do this, we first have
 Let’s just add the word “_share_” into the name so that the copy will read `“[your-name]-file-share.txt”:`
 
 `$ cp [your-name]-file.txt [your-name]-file-share.txt `
-Ex for me: `$ cp flints-file-share.txt`
+
+_Ex for me: `$ cp flints-file-share.txt`_
+
 Then 
+
 `$  ls`
 
 Now when we list, there are 2 files in our directory `share-dir`. Let’s read the second one with the cat command:
 
 `$ cat [your-name]-file-share.txt `
-Ex for me: `$ cat flints-file-share.txt`
+
+_Ex for me: `$ cat flints-file-share.txt`_
 
 You can see that this is an exact copy of the first file with the same text inside of it!
 
@@ -166,7 +187,7 @@ Now that we are here, we can list the contents of our home directory:
 
 And we see that the other person using this EC2 instance has a folder with their name in it. Let’s enter that folder using `cd`:
 
-_$ cd [their-name]-dir_
+`$ cd [their-name]-dir`
 
 Now that we are in their folder, let’s go into their share folder:
 
@@ -179,20 +200,26 @@ We want to find the path to this location. Use the `pwd` command:
 This will return the following:
 
 `home/ubuntu/[their-name]-dir/share-dir`
-Ex for me: `home/ubuntu/flints-dir/share-dir`
+
+_Ex for me: `home/ubuntu/flints-dir/share-dir`_
 
 Now that we have the path to their directory, let’s go back to our own, where we’ve stored the text file to share:
 
 `$ cd ../..`
+
 Then to go straight into our `share-dir` directory:
+
 `$ cd [your-name]-dir/share-dir/`
-Ex for me: `$ cd flints-dir/share-dir/`
+
+_Ex for me: `$ cd flints-dir/share-dir/`_
 
 Okay, let's share the file with them using the `mv` command!:
 
 `$ mv [your-name]-file-share.txt home/ubuntu/[their-name]-dir/share-dir`
-Ex for sharing with me me: `$ mv [your-name]-file-share.txt  home/ubuntu/flints-dir/share-dir/`
-Ex for me sharing with them: `$ mv flints-file-share.txt  home/ubuntu/[their-name]-dir/share-dir/`
+
+_Ex for sharing with me me: `$ mv [your-name]-file-share.txt  home/ubuntu/flints-dir/share-dir/`_
+
+_Ex for me sharing with them: `$ mv flints-file-share.txt  home/ubuntu/[their-name]-dir/share-dir/`_
 
 Now, let’s see what happened! Use the list command:
 
@@ -201,7 +228,8 @@ Now, let’s see what happened! Use the list command:
 There _should_ be someone else’s text file in your `share-dir` directory. Let’s find out what their favorite plant is by reading is using `cat`:
 
 `$ cat [their-name]-file-share.txt`
-Ex for me: `$ cat flints-file-share.txt`
+
+_Ex for me: `$ cat flints-file-share.txt`_
 
 Great job! 
 
@@ -209,8 +237,11 @@ Great job!
 Our very last command for this module will be to remove files. For whatever reason, maybe you really don’t like that person’s favorite plant. You don’t want it in your share directory! Let’s get rid of it using the remove command, `rm`. The remove command can remove both files and directories and has a variety of different options. Sometimes you want to delete large directories with lots of files in them! For now, we just want to delete one file, so we use the syntax `rm [filename]`. In this case that will look like:
 
 `$ rm [their-name]-file-share.txt`
-Ex for deleting my file: `$ rm flints-file-share.txt`
+
+_Ex for deleting my file: `$ rm flints-file-share.txt`_
+
 Then list again:
+
 `$ ls `
 
 And it’s gone! You now only have your own file in your `share-dir` directory. 
@@ -218,5 +249,30 @@ And it’s gone! You now only have your own file in your `share-dir` directory.
 
 We’ve gone through a lot of material, so this is where this training module will end! Let’s recap the material from in this section:
 
+## Review Questions:
+
+What command do you use to create a new directory?
+- _You can use the `mkdir [directory-name]` command to build new directories._
+
+What command do you use to create empty text or data files?
+- _You can use the `touch [filename]` command to create empty text or data files_
+
+How do you move files to different locations?
+- _You use the `mv` command to move files or directories to different locations._
+
+How can you get the path of a location that you want to move a file into?
+- _You can either use `/..` to signify that you want to move the file into the parent directory, or you can navigate into the directory you want to move the file into and use `pwd` to find its path. Then you put a ~ at the beginning of the path because that will tell the computer that it should look for that path within the home directory._
+
+How do you edit files?
+- _To edit files you can open them in the Nano editor by using the command `nano [filename]`._
+
+How do you read files into the CLI window?
+- _You use the command `cat [filename]` to read a file._
+
+How do you copy files?
+- _You use the command `cp [filename1] [filename2]` copy `filename1 `into a new file with the name `filename2`._
+
+How do you delete files?
+- _You use the command `rm [filename]` to delete files_
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
