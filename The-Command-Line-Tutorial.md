@@ -23,10 +23,11 @@ There are 9 sections in this Command Line Tutorial. They will be broken up into 
 
 ### Module 2:
 - [Section 5: More Complex Commands](https://github.com/Green-Biome-Institute/AWS/wiki/Section-5:-More-complex-but-useful-commands)
-- Section 6: Interacting With Others and the Internet
-- Section 7: Implementing 3rd Part Softwares (Like Genome Assemblers!)
-- Section 8: Basics of Bash Scripting
-- Section 9: Example Genome Assembly Pipeline Walkthrough
+  - Review
+- Section 6: Interacting with Other Computers & Virtual Terminal Sessions
+- Section 7: Software Dependencies & More Complex Software Manuals
+- Section 8: Basics of bash scripting
+- Section 9: Conclusion
 
 ### Vocabulary and Commands Covered:
 [List of Vocabulary and Commands](https://github.com/Green-Biome-Institute/AWS/wiki/Vocabulary-and-Commands-Covered)
