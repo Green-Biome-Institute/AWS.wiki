@@ -2,7 +2,7 @@
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
 
-## Review
+# Review
 
 Before we jump straight in, let’s quickly go over a couple of the concepts and commands that we discussed previously that you should be familiar with now.
 
@@ -48,7 +48,8 @@ With that review done, we can move onto the content of this module. The aim of t
 - Unzipping files with common file extensions
 - Creating new virtual terminal sessions to run programs on
 
-## Learning Points for Section 5: More complex but useful commands
+# Section 5: More complex but useful commands
+## Learning Points
 From this section you should take away:
 - A bunch of great new commands including:
   - `lsblk`: List block devices on a Linux system
