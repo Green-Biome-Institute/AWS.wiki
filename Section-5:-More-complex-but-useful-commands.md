@@ -48,6 +48,30 @@ With that review done, we can move onto the content of this module. The aim of t
 - Unzipping files with common file extensions
 - Creating new virtual terminal sessions to run programs on
 
+## Learning Points for Section 5: More complex but useful commands
+From this section you should take away:
+- A bunch of great new commands including:
+  - `lsblk`: List block devices on a Linux system
+  - `df -h`: Display amount of free space in your system
+  - `top`: Real-time view of what softwares your computer system is currently running
+  - `wc`: Newline, word, byte counter
+  - `grep`: Search for patterns within files or directories
+  - `|`: Pipe command allows you to take the output of one command and use it as the input for another
+  - `sed`: Search for patterns and replace them with something else
+  - `wget`: Download files from web servers
+  - `curl`: Download files from web servers
+  - `tar`: Compress/uncompress files with the .tar or .tar.gz file extension
+  - `gunzip`: Compress/uncompress files with the .gz file extension
+  - `unzip`: Compress/uncompress files with the .zip file extension
+  - `pip` and `conda`: Download Python packages
+  - `git clone`: Download Github repositories
+  - `*`: wildcard operator allows you to include all the files and directories in your current working directory or all files that end with [txt]* or begin with [text]*
+  - `>`: Redirection operator that directs the output of a command into a new file (or overwrites the existing one)
+  - `>>`: Redirection operator that is the same as `>`, except if a file already exists, it appends the output of the command to the left of it to the end of the file on the right of it
+
+
+
+
 ## Finding out more about our EC2 Instance or computer
 ### `df -h`, `lsblk`, `top`
 
