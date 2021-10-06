@@ -39,18 +39,18 @@ A directory is like a folder, it can contain files or other directories.
 - `sudo [command]` - execute [command] with administrator privileges
 - `clear` - clear the current text from the CLI window
 
-With that review done, we can move onto the content of this module. The aim of this module will be to build on our current commands with some more complex ones. These commands will be used to:
-- Tell us information about the computer like how much storage is left so we know that there is enough room to download a file or how much computer memory is being used.
-- Tell us information of files or directories	
-- Search for names and information within files and directories and replacing information within those files
-  - For example, Imagine I have a file with 1,000,000 data entries! If each entry is labelled with a number (entry 1 has a label 0000001 followed by its data, entry 2 has a label 0000002 followed by its data, and so on), how do we read only the data of entry number 235,683 without reading the whole file?
-- Downloading files from the internet or github
-- Unzipping files with common file extensions
-- Creating new virtual terminal sessions to run programs on
+With that review done, we can move onto the content of this module. 
 
 # Section 5: More complex but useful commands
 ## Learning Points
-From this section you should take away:
+The aim of this module will be to build on our current commands with some more complex ones. These commands will be used to:
+- Tell us information about the computer like how much storage is left so we know that there is enough room to download a file or how much computer memory is being used.
+- Tell us information of files or directories	
+- Search for names and information within files and directories and replacing information within those files
+  - For example, Imagine I have a file with _1,000,000_ data entries! If each entry is labelled with a number (entry 1 has a label `0000001` followed by its data, entry 2 has a label `0000002` followed by its data, and so on), how do we read only the data of entry number `235,683` without reading the whole file?
+- Downloading files from the internet or github
+- Unzipping files with common file extensions
+- Creating new virtual terminal sessions to run programs on
 - A bunch of great new commands including:
   - `lsblk`: List block devices on a Linux system
   - `df -h`: Display amount of free space in your system
@@ -121,7 +121,7 @@ In order to exit out of the `top` program press:
 These three commands can give us quite a bit of information about our computer! We now can figure out how much storage space our EC2 instance has, how much is available or being used, what the names of the storage blocks are, what programs are running on the instance (even if we can’t physically see them running on the screen)
 
 ## Finding out more about our files or directories 
-### `wc`, `grep`, pipe `|`, `sed`
+### `wc`, `grep`, pipe operator `|`, `sed`
 
 Next, let’s find out some more information about the files and directories on our system.
 
