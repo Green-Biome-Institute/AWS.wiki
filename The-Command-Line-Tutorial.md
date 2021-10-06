@@ -22,7 +22,7 @@ There are 9 sections in this Command Line Tutorial. They will be broken up into 
 
 
 ### Module 2:
-- Section 5: More Complex Commands
+- [Section 5: More Complex Commands](https://github.com/Green-Biome-Institute/AWS/wiki/Section-5:-More-complex-but-useful-commands)
 - Section 6: Interacting With Others and the Internet
 - Section 7: Implementing 3rd Part Softwares (Like Genome Assemblers!)
 - Section 8: Basics of Bash Scripting
