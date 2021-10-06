@@ -22,8 +22,8 @@ There are 9 sections in this Command Line Tutorial. They will be broken up into 
 
 
 ### Module 2:
+- Review
 - [Section 5: More Complex Commands](https://github.com/Green-Biome-Institute/AWS/wiki/Section-5:-More-complex-but-useful-commands)
-  - Review
 - Section 6: Interacting with Other Computers & Virtual Terminal Sessions
 - Section 7: Software Dependencies & More Complex Software Manuals
 - Section 8: Basics of bash scripting
