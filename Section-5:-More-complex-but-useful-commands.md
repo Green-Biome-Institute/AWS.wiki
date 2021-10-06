@@ -1,3 +1,6 @@
+[Back to Section 4: The Basics](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2:-The-Basics)
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
 
 ## Review
 
@@ -320,3 +323,7 @@ $ cat f0-9summary.txt
 There we go! By using the `>` redirect, we overwrote the file f0-9summary.txt with the output of `cat file*`, which is the readout of all of the text files file0.txt through file9.txt! Great job!
 
 I hope you can appreciate now how much all of this content builds on itself. So many of these commands can be used together to make **your** life easier as a scientist.
+
+
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
