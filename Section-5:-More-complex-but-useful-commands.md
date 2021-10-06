@@ -1,4 +1,3 @@
-# Section 5: More complex but useful commands
 
 ## Review
 
