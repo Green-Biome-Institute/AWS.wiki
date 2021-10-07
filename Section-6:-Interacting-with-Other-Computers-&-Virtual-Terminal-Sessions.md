@@ -1,3 +1,7 @@
+[Back to Section 5: More Complex but Useful Commands](https://github.com/Green-Biome-Institute/AWS/wiki/Section-5%3A-More-complex-but-useful-commands/_edit)
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+
 ## Learning Points for Section 6 - Interacting with Other Computers & Virtual Terminal Sessions
 What you should take away from this section:
 - The `SSH` (Secure Shell Protocol) command allows for you to create a secure connection to another computer host (like an EC2 instance), giving you access to the information on the computer and ability to execute commands on it. `SSH` usually requires a password or keypair to create the connection.
@@ -105,3 +109,6 @@ We can see that our virtual terminal `myterminal` is still there! Let’s go bac
 The `attach-session` option tells `tmux` that you want to reattach to a currently running virtual terminal. The ` -t` option tells tmux that the following word will be the name of the virtual terminal that you want to attach!
 
 Okay we’re back in, we’ve proved that you can run a program behind the scenes without having to watch it run. You can even exit the EC2 instance and turn off your computer and come back later… the program is running in the cloud! Let’s stop endlesscounting.sh with `(Control + C)`.
+
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
