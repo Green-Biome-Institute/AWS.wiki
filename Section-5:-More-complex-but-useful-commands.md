@@ -349,6 +349,6 @@ There we go! By using the `>` redirect, we overwrote the file f0-9summary.txt wi
 
 I hope you can appreciate now how much all of this content builds on itself. So many of these commands can be used together to make **your** life easier as a scientist.
 
-
+[Move on to Section 6: Interacting with Other Computers & Virtual Terminal Sessions](https://github.com/Green-Biome-Institute/AWS/wiki/Section-6:-Interacting-with-Other-Computers-&-Virtual-Terminal-Sessions)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
