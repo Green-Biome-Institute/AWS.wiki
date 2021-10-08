@@ -36,7 +36,7 @@ Contents:
   - CLI commands
 - [Having processes continue to run after leaving the command line interface / terminal.](https://github.com/Green-Biome-Institute/AWS/wiki/Multiplexing-terminals-so-that-programs-run-in-the-background)
 - [Using the SRA toolkit for downloading SRA files](https://github.com/Green-Biome-Institute/AWS/wiki/Using-the-SRA-toolkit-for-downloading-SRA-files)
-- [The Command Line Tutorials!](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+- [The Command Line Tutorials!](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
 - The AWS Tutorials!
 
 
