@@ -4,7 +4,7 @@
 
 # Review
 
-Before we jump straight in, let’s quickly go over a couple of the concepts and commands that we discussed previously that you should be familiar with now.
+Before we jump straight in to Module 2, let’s quickly go over a couple of the concepts and commands that we discussed previously that you should be familiar with now.
 
 ### Concepts:
 
