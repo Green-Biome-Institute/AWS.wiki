@@ -110,5 +110,5 @@ The `attach-session` option tells `tmux` that you want to reattach to a currentl
 
 Okay we’re back in, we’ve proved that you can run a program behind the scenes without having to watch it run. You can even exit the EC2 instance and turn off your computer and come back later… the program is running in the cloud! Let’s stop endlesscounting.sh with `(Control + C)`.
 
-
+[Move on to Section 7: Software Dependencies & More Complex Software Manuals](https://github.com/Green-Biome-Institute/AWS/wiki/Section-7:-Software-Dependencies-&-More-Complex-Software-Manuals)
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
