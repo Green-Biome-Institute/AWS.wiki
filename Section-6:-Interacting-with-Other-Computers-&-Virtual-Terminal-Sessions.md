@@ -1,4 +1,4 @@
-[Back to Section 5: More Complex but Useful Commands](https://github.com/Green-Biome-Institute/AWS/wiki/Section-5%3A-More-complex-but-useful-commands/_edit)
+[Back to Section 5: More Complex but Useful Commands](https://github.com/Green-Biome-Institute/AWS/wiki/Section-5:-More-complex-but-useful-commands)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
 
