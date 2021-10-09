@@ -1,3 +1,7 @@
+[Back to Section 7: Software Dependencies & More Complex Software Manuals](https://github.com/Green-Biome-Institute/AWS/wiki/Section-7:-Software-Dependencies-&-More-Complex-Software-Manuals)
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+
 ## Learning Points for Section 8: Basics of Bash Scripting
 Things you should take away from this section:
 1. An executable is also known as a script or program and is a set of instructions for the computer to follow.
@@ -82,3 +86,7 @@ Each time the computer goes through this for loop, it checks to see if `i` is no
 I know, I know, y’all are capable of counting. But hopefully you can see where we are headed. What if, instead of the command in the for loop being `echo`, it was a program that did genome assembly? Well, then it would run 100,000 genome assemblies! Seems a bit far-fetched, but that's beside the point (this is where it gets cool!): a script is whatever you want it to be as long as it follows bashes guidelines and uses commands that it can find the instructions for. You can be as creative as you want! The people who wrote the larger softwares that you use as a scientist started exactly where you are right now: with a basic understanding of the command line interface and curiosity! 
 
 Once again, this introduction to bash scripting is just the tip of an iceberg. If you’d like to pursue more, there is endless information on the internet via courses, youtube videos, tutorials, etc. If you only want to know the basics, that’s fine too! 
+
+
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
