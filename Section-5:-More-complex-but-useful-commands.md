@@ -1,4 +1,4 @@
-[Back to Section 4: The Basics](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2:-The-Basics)
+[Back to Section 4: The Basics](https://github.com/Green-Biome-Institute/AWS/wiki/Section-4:-Making,-Moving,-Copying,-Editing,-and-Removing-Files!)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
 
