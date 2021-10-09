@@ -1,6 +1,6 @@
 [Back to Section 4: The Basics](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2:-The-Basics)
 
-[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
 
 # Review
 
@@ -351,4 +351,4 @@ I hope you can appreciate now how much all of this content builds on itself. So 
 
 [Move on to Section 6: Interacting with Other Computers & Virtual Terminal Sessions](https://github.com/Green-Biome-Institute/AWS/wiki/Section-6:-Interacting-with-Other-Computers-&-Virtual-Terminal-Sessions)
 
-[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
