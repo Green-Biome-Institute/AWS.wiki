@@ -1,6 +1,6 @@
 [Back to Section 5: More Complex but Useful Commands](https://github.com/Green-Biome-Institute/AWS/wiki/Section-5:-More-complex-but-useful-commands)
 
-[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
 
 ## Learning Points for Section 6 - Interacting with Other Computers & Virtual Terminal Sessions
 What you should take away from this section:
@@ -112,4 +112,4 @@ Okay we’re back in, we’ve proved that you can run a program behind the scene
 
 [Move on to Section 7: Software Dependencies & More Complex Software Manuals](https://github.com/Green-Biome-Institute/AWS/wiki/Section-7:-Software-Dependencies-&-More-Complex-Software-Manuals)
 
-[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
