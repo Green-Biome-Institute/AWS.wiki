@@ -1,6 +1,6 @@
 [Back to Section 3: Behind the Scenes](https://github.com/Green-Biome-Institute/AWS/wiki/Section-3:-Behind-the-Scenes)
 
-[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
 
 Let’s move onto some more fun objectives. In this section we will be learning some practical command line skills. These will include making, moving, editing, copying, and removing files and directories. 
 
@@ -277,4 +277,4 @@ How do you delete files?
 
 [Move on to Section 5: More Complex but Useful Commands](https://github.com/Green-Biome-Institute/AWS/wiki/Section-5:-More-complex-but-useful-commands)
 
-[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
