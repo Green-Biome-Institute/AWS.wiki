@@ -1,4 +1,4 @@
-[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
 
 ## Learning Points for Section 1 - Introduction
 From this section you should take away that:
@@ -100,4 +100,4 @@ How do you review past commands?
 
 [Move on to Section 2: The Basics](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2:-The-Basics)
 
-[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
