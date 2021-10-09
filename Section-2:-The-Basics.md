@@ -1,6 +1,6 @@
 [Go back to to Section 1: Introduction](https://github.com/Green-Biome-Institute/AWS/wiki/Section-1:-Introduction)
 
-[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
 
 With the introduction done, it’s time for us to start learning how to do these things ourselves. We will now explore the syntax is of basic command prompts, different filetypes, navigation around your computer, vocabulary related to the command line (understand what certain words mean (what is a "directory”?)), and how to get more information/understand it if we have a question about a command prompt. (ls, cd, select all “*”, ...)
 
@@ -194,4 +194,4 @@ How do you move back to your home directory?
 
 [Move on to Section 3: Behind the Scenes](https://github.com/Green-Biome-Institute/AWS/wiki/Section-3:-Behind-the-Scenes)
 
-[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial)
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
