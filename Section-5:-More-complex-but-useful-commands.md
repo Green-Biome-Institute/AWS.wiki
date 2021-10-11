@@ -365,6 +365,61 @@ There we go! By using the `>` redirect, we overwrote the file f0-9summary.txt wi
 
 I hope you can appreciate now how much all of this content builds on itself. So many of these commands can be used together to make **your** life easier as a scientist.
 
+## Review Questions:
+
+What command displays the amount of free storage space in our EC2 instance?
+- _`df -h`!_
+
+What is a block device similar with your own computer to in the context of an EC2 instance?
+- _It is like an external hard drive, that when mounted (attached) onto the computer, adds storage space that you can save files to._
+
+What command lists the block devices?
+- _`lsblk`_
+
+What command shows us a real-time view of the softwares that our EC2 instance is currently running?
+- _`top`_
+
+What command shows us the number of newlines, words, and bytes in a specific file (or multiple files!)?
+- _`wc`_
+
+What command searches for patterns within files or directories?
+- _`grep`_
+
+What command takes the output of one command and allows you to use it as the input of a second command?
+- _The pipe command `|`._
+
+What command can search for and change a pattern inside of a file?
+- _`sed`_
+
+Which commands download files from web servers?
+- _`wget` and `curl`_
+
+What command would you use to uncompress a `.tar` or `.tar.gz` file?
+- _`tar`_
+
+What command would you use to uncompress a `.gz` file?
+- _`gunzip`_
+
+What command would you use to uncompress a `.zip` file?
+- _`unzip`_
+
+What commands can you use to download python packages?
+- _`pip` and `conda` (but you can only use `conda` if the program Anaconda is installed, for our EC2 instances, you can use `conda` instead of `pip`!)_
+
+How do you download a Github repository to your current working directory?
+- _`git clone [desired-repository-url]`_
+
+Which character is symbolic of "all files" (for instance, "list all files in the current directory", or "list all files that end with ".txt")?
+- _`*`_
+
+Which character redirects the the output of a command into a new file and overwrites any other file that might already exist with the name you gave it?
+- _`>`_
+
+Which character redirects the the output of a command into a new file and but, instead of overwriting another file, appends that output to the end of the file instead?
+- _`>>`_
+
+
+
 [Move on to Section 6: Interacting with Other Computers & Virtual Terminal Sessions](https://github.com/Green-Biome-Institute/AWS/wiki/Section-6:-Interacting-with-Other-Computers-&-Virtual-Terminal-Sessions)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
