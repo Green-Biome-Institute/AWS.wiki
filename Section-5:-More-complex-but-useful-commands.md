@@ -59,6 +59,7 @@ The aim of this module will be to build on our current commands with some more c
   - `grep`: Search for patterns within files or directories
   - `|`: Pipe command allows you to take the output of one command and use it as the input for another
   - `sed`: Search for patterns and replace them with something else
+  - `apt` : Download software packages.
   - `wget`: Download files from web servers
   - `curl`: Download files from web servers
   - `tar`: Compress/uncompress files with the .tar or .tar.gz file extension
@@ -390,6 +391,9 @@ What command takes the output of one command and allows you to use it as the inp
 
 What command can search for and change a pattern inside of a file?
 - _`sed`_
+
+What are commands that you can use for downloading software packages?
+- _`apt`, `yum`, `dpkg`. For using `apt` the syntax is: `sudo apt install [package-name]`_
 
 Which commands download files from web servers?
 - _`wget` and `curl`_
