@@ -87,6 +87,24 @@ I know, I know, y’all are capable of counting. But hopefully you can see where
 
 Once again, this introduction to bash scripting is just the tip of an iceberg. If you’d like to pursue more, there is endless information on the internet via courses, youtube videos, tutorials, etc. If you only want to know the basics, that’s fine too! 
 
+## Review Questions
 
+What is Bash?
+- _Bash is the program that receives the commands you enter in the Command Line Interface window, looks for the instructions to operate those commands on the computer, and then executes those instructions._
+
+What is a bash script?
+- _A bash script is a collection of instructions that Bash follows one after another. This is done to automate tasks instead of having to manually enter them yourself._
+
+What is a variable?
+- _A variable is a container used to temporarily store information. It can change when it is assigned another value (numbers or text)._
+
+What is a `for` loop?
+- _A `for` loop is a set of instructions for the computer to follow until a condition is met. When the computer enters a for loop, it is given conditions (like "until the variable `i` is equal to 100, with `i` starting at 0, and `i` increasing by 1 every loop) that tell it when (if ever) to leave the `for` loop. For as long as it is inside of the for loop, it follow the instructions inside of it._
+
+If you try to operate a script and it tells you you don't have the correct permissions, what command can you use to change the permissions of the file so that you can execute it?
+- _`chmod +x [filename]`_
+
+Is scripting / programming something that you are capable of learning?
+- _**Of course!! All it takes is practice.**_
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
