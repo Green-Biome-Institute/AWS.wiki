@@ -101,6 +101,8 @@ This is a command for listing the block devices on a Linux system. In this case,
 
 The important things to note in this output are the columns `NAME` and `SIZE`.The `NAME` column shows the names of these storage blocks and the `SIZE` column shows the size of those storage blocks in either megabytes (`M`) or gigabytes (`G`). 
 
+When you add more storage onto an EC2 instances, this command is used. The procedure regarding doing that will be on the EC2 instance wiki page.
+
 Before we use the next command, note that it will take over your CLI window:
 
 `$ top`
