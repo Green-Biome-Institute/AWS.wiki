@@ -53,6 +53,21 @@ Why? Because it will give a good understanding of what you are doing, the option
 
 I have one last comment on this subject… people are more likely to respond to you when you have put forward an attempt to understand the issue you are asking about. If you have a question about a bioinformatics software, the author is much more likely to help you (and be enthusiastic to help you) if your question involves the ways you already tried to solve the problem and the places you looked for the answer. Include links! The forums for many programs are usually moderated by the author of that software who is looking to make it more effective, so asking clear questions has the potential to help both you and the author.
 
+## Review Questions
+What are 2 tools you can use for finding software that is relevant to doing analysis that you are interested in?
+- _Both a literature search and Google are good options for finding the names and use cases of analysis softwares._
+
+Where should you look to find out how to download and install a third party software? 
+- _Look at the documentation pages for the software. This is usually in the Github repository or on the university / academic lab's website._
+
+Where can you find out more information about how to use the software? What command or option is useful for doing this?
+- _Look at the documentation, README, or manual pages (these are all effectively synonymous). Use the command `man [software-package]` or the `--help` option after you have installed the software._
+
+What information should you include when you ask a question on an online forum (or any time you ask a question for that matter!)?
+- _Be sure to include:
+  - The question you are asking in as clear terms as you can word it,
+  - How you have already tried to answer the question, meaning other questions you have asked, webpages or sources you have looked at, and attempts at solving the problem you have already tried._
+
 
 [Move on to Section 8: Basics of Bash Scripting](https://github.com/Green-Biome-Institute/AWS/wiki/Section-8:-The-Basics-of-Bash-Scripting)
 
