@@ -15,7 +15,6 @@ Vocabulary sheet:
 - Shell scripting
 - Command line environment
 - Environment variable
-- Wildcard characters “*” and “?”
 - Executables
 - Terminal
 - Shell
