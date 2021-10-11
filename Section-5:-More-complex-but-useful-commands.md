@@ -202,7 +202,7 @@ So for this example we will use:
 $ sed 's/Oct/October/' data.csv > edited.csv
 $ cat edited.csv
 ```
-Now when we read the newly created file `edited.csv`, it is an exact copy of  `data.csv`, but all of the locations with “Oct” have been changed to “October. 
+Now when we read the newly created file `edited.csv`, it is an exact copy of  `data.csv`, but all of the locations with “Oct” have been changed to “October". 
 
 Note: This exact command will actually only change the first “Oct” to “October” on each line. There are more options for `sed` to use for changing every occurrence of the pattern you want to replace, inserting or deleting text, etc. Read the `man` page if you’re more interested!
 Downloading software and information
@@ -212,7 +212,8 @@ Downloading software and information
 
 With those tools in our toolbox, let’s move on to downloaded things from the internet! We will use the following commands for downloading new softwares and downloading data (both from public resources or from our own repositories). 
 
-Apt
+`apt`
+
 A simple way for downloading new software (also commonly called “packages” or “software packages”), you can use Linux’s “Advanced Package Tool”: `apt`. `apt` is useful for both downloading new packages and for updating existing ones. There are lots of different software packages installed on our EC2 instances and many of them are constantly undergoing edits by developers. In order to update our software we can use the command:
 
 `$ sudo apt update`
@@ -225,7 +226,7 @@ You can see that in order for `apt` to be allowed to interact with certain behin
 
 Instead of updating softwares we already have, we can also use the `apt` command for downloading new softwares as well.  The syntax for this looks like:
 
-`apt install [package-name]’
+`apt install [package-name]`
 
 For example, to download a package called “pip” enter:
 
@@ -233,7 +234,7 @@ For example, to download a package called “pip” enter:
 
 Since pip is already installed on this EC2 instance, it will either tell you it is updated or that there is an update available. You can just press “n” to cancel the download. In the future if you need the package you are downloading, you would instead press “Y”.
 
-Pip / conda
+`pip` / `conda`
 
 `apt` will be your most commonly used package installer for packages. Sometimes `apt` will not be able to find your package. Sometimes it is because the package is just not available to `apt` and must be downloaded and installed in a different way that the developer will tell you in the manual or sometimes it is because the package is specific to a different example. For example, there is a programming language called “Python”. A programming language is nothing more than a set of words (a language) that are interpreted by the computer as instructions to do things. Just like in both Spanish and English you can say the word “hello”, but the letters that are put together to do that are different. In Bash, if you use the command `echo hello!`, it would print “hello!” If you use the command print(‘hello!’) it would also print “hello! Many times, software packages that must be installed are written in different languages and those packages need different package-manager applications to install them. Continuing on with the Python example, because Python is probably one of the most used languages, especially in biology, the command for downloading Python packages is `pip` or `conda`. `conda` refers to a type of Python that is called “Anaconda”. The syntax for pip install is
 
@@ -268,16 +269,18 @@ Many times, when you download a file, there will actually be many files within i
 First using `tar`:
 
 `$ tar -xvf mytarfile.tar`
+
 Then
+
 `$ ls`
 
 You can see that the tar file is still there, but there is also a new directory! If you look inside of that new directory “f0-9” you’ll see 10 files. There’s nothing in them, this is just an example of multiple files being stored within one tar file. Let’s move onto the zipped file and use the `unzip` command:
 
-$ unzip myzipfile.zip
+`$ unzip myzipfile.zip`
 
 The last file now looks to have a combination of file extensions `.tar.gz`. This file will also be unzipped with tar:
 
-$ tar -xvf mytargzfile.tar.gz
+`$ tar -xvf mytargzfile.tar.gz`
 
 If you see a file that only has `.gz`, you can use the command `gunzip` just like you did `unzip`.
 
@@ -296,13 +299,17 @@ As an example, let’s download the Green Biome Institutes Amazon Web Services (
 Then use the command:
 
 `$ git clone https://github.com/Green-Biome-Institute/AWS`
+
 Then 
+
 `$ ls`
 
 You can see some text was printed and then we list the contents of our home directory, a new directory called AWS was generated. Navigate into it:
 
 `$ cd AWS/`
+
 Then
+
 `$ ls`
 
 Here, you’ll find all of the code that is currently in the GBI’s AWS Github repository. And look at that, you now have another copy of the `hello.txt` file that we downloaded earlier using `wget`! 
@@ -315,12 +322,17 @@ Using these files that we have just unzipped, let’s learn 2 new operators.
 The first redirect operator is `>`. This operator redirects an output into something else. For instance, imagine you want to put all of the information from the files the directory `f0-9` into a single file called f0-9-summary.txt. Well, you could read each file using cat, copy the output, and then go into the nano editor for `f0-9-summary.txt`, paste it in! But as we experienced with the previous extended-data.csv file, there could be tons of files with tons of information, and doing this would be exhausting. Lets instead use the redirect operator, `>`, to just put the output of `cat file0.txt` into a new file `f0-9-summary.txt`.:
 
 `$ cat file0.txt > f0-9summary.txt`
+
 Then
+
 `$ cat f0-9summary.txt`
+
 The next redirect operator is `>>`. The single greater than sign, `>`, will actually overwrite the `f0-9summary.txt` file every time you use it. The double greater than sign, `>>` will append to an existing file. So now we can use:
 
 `$ cat file1.txt >> f0-9summary.txt`
+
 Then 
+
 `$ cat f0-9summary.txt`
 
 Now, you can see the data from both file0.txt and file1.txt has been added to the file `f0-9summary.txt`.
@@ -343,9 +355,11 @@ This only reads out files that end in “9.txt”, which we only have one of.
 
 Let’s use `*` and `>` together now to create one summary file that has all the content of file0.txt through file9.txt in it:
 
-$ cat file* > f0-9summary.txt
+`$ cat file* > f0-9summary.txt`
+
 then
-$ cat f0-9summary.txt
+
+`$ cat f0-9summary.txt`
 
 There we go! By using the `>` redirect, we overwrote the file f0-9summary.txt with the output of `cat file*`, which is the readout of all of the text files file0.txt through file9.txt! Great job!
 
