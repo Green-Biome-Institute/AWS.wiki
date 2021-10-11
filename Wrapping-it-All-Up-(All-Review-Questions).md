@@ -1,3 +1,8 @@
+[Back to Section 8: Basics of Bash Scripting](https://github.com/Green-Biome-Institute/AWS/wiki/Section-8:-The-Basics-of-Bash-Scripting)
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
+
+
 You've finished the Command Line Training Module for Scientists! Nice work! Let's see if you can answer all of the review questions without going back to the wiki pages related to them... This time the questions don't have the answers immediately underneath. They are at the bottom of this page, so refrain from scrolling down to test yourself. Copy and paste the questions into a text document (like word) and try answering them!
 
 
@@ -281,9 +286,4 @@ You've finished the Command Line Training Module for Scientists! Nice work! Let'
 
 
 
-
-
-
-
-
-***
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
