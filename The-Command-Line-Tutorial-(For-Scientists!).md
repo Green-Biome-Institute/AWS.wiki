@@ -27,5 +27,8 @@ There are 9 sections in this Command Line Tutorial. They will be broken up into 
 - [Section 7: Software Dependencies & More Complex Software Manuals](https://github.com/Green-Biome-Institute/AWS/wiki/Section-7:-Software-Dependencies-&-More-Complex-Software-Manuals)
 - [Section 8: Basics of Bash Scripting](https://github.com/Green-Biome-Institute/AWS/wiki/Section-8:-The-Basics-of-Bash-Scripting)
 
+### Conclusion:
+- [Section 9: Wrapping it all up (all review questions!)]()
+
 ### Vocabulary and Commands Covered:
 [List of Vocabulary and Commands](https://github.com/Green-Biome-Institute/AWS/wiki/Vocabulary-and-Commands-Covered)
