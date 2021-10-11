@@ -64,9 +64,9 @@ Where can you find out more information about how to use the software? What comm
 - _Look at the documentation, README, or manual pages (these are all effectively synonymous). Use the command `man [software-package]` or the `--help` option after you have installed the software._
 
 What information should you include when you ask a question on an online forum (or any time you ask a question for that matter!)?
-- _Be sure to include:
-  - The question you are asking in as clear terms as you can word it,
-  - How you have already tried to answer the question, meaning other questions you have asked, webpages or sources you have looked at, and attempts at solving the problem you have already tried._
+- _Be sure to include:_
+  - _The question you are asking in as clear terms as you can word it,_
+  - _How you have already tried to answer the question, meaning other questions you have asked, webpages or sources you have looked at, and attempts at solving the problem you have already tried._
 
 
 [Move on to Section 8: Basics of Bash Scripting](https://github.com/Green-Biome-Institute/AWS/wiki/Section-8:-The-Basics-of-Bash-Scripting)
