@@ -54,6 +54,7 @@ Why? Because it will give a good understanding of what you are doing, the option
 I have one last comment on this subject… people are more likely to respond to you when you have put forward an attempt to understand the issue you are asking about. If you have a question about a bioinformatics software, the author is much more likely to help you (and be enthusiastic to help you) if your question involves the ways you already tried to solve the problem and the places you looked for the answer. Include links! The forums for many programs are usually moderated by the author of that software who is looking to make it more effective, so asking clear questions has the potential to help both you and the author.
 
 ## Review Questions
+
 What are 2 tools you can use for finding software that is relevant to doing analysis that you are interested in?
 - _Both a literature search and Google are good options for finding the names and use cases of analysis softwares._
 
