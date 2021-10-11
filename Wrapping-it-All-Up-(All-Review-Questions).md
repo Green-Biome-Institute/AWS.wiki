@@ -140,7 +140,7 @@ You've finished the Command Line Training Module for Scientists! Nice work! Let'
 65. If you try to operate a script and it tells you you don't have the correct permissions, what command can you use to change the permissions of the file so that you can execute it?
 
 66. Is scripting / programming something that you are capable of learning?
-- _**Of course!! All it takes is practice.**_
+_**Of course!! All it takes is practice.**_ (I thought I'd just give you the answer to this one)
 
 
 ***
