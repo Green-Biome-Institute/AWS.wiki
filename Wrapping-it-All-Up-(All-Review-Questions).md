@@ -2,11 +2,12 @@
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
 
+## Conclusion
 
 You've finished the Command Line Training Module for Scientists! Nice work! Let's see if you can answer all of the review questions without going back to the wiki pages related to them... This time the questions don't have the answers immediately underneath. They are at the bottom of this page, so refrain from scrolling down to test yourself. Copy and paste the questions into a text document (like word) and try answering them!
 
 
-# Questions
+## Questions
 
 1. How does the CLI compare to the graphical user interface of your computer? 
 
@@ -147,7 +148,7 @@ You've finished the Command Line Training Module for Scientists! Nice work! Let'
 ***
 
 
-# Answers
+## Answers
 
 
 1. _You can do many of the same things on the command line as you can with your mouse. You can open and navigate around folders, create and edit files, and use programs._
