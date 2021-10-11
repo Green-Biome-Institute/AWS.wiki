@@ -137,152 +137,153 @@ You've finished the Command Line Training Module for Scientists! Nice work! Let'
 - _**Of course!! All it takes is practice.**_
 
 
+***
 
+***
 
 
+# Answers
 
 
+1. _You can do many of the same things on the command line as you can with your mouse. You can open and navigate around folders, create and edit files, and use programs._
 
+2. _It is an important skill for many fields of science that require analyzing large datasets, for have a larger set of tools to analyze data with because many programs don't have GUIs, and for furthering your career as a scientist._
 
+3. _You can set up multiple data analyses to run one after another to change variables in between runs, meaning that you don't have to manually do that yourself and free up your own time._
 
+4. _You press the up arrow._
 
-1. - _You can do many of the same things on the command line as you can with your mouse. You can open and navigate around folders, create and edit files, and use programs._
+5. _They get sent to a computer in the cloud! Your personal computer will not receive any of the commands you send it!_
 
-2. - _It is an important skill for many fields of science that require analyzing large datasets, for have a larger set of tools to analyze data with because many programs don't have GUIs, and for furthering your career as a scientist._
+6. _It is the area for you to enter text and commands that will be sent to the computer. The prompt contains text that holds information regarding the user who is logged into the computer, the name of the computer (the host), the current working directory (where you **are** on the computer, and the type of user you are._
 
-3. - _You can set up multiple data analyses to run one after another to change variables in between runs, meaning that you don't have to manually do that yourself and free up your own time._
+7. _Yes!_
 
-4. - _You press the up arrow._
+8. _It is the location on your computer that your CLI session currently resides and decides what files and directories you have immediate access to._
 
-5. - _They get sent to a computer in the cloud! Your personal computer will not receive any of the commands you send it!_
+9. _You use the command `pwd`._
 
-6. - _It is the area for you to enter text and commands that will be sent to the computer. The prompt contains text that holds information regarding the user who is logged into the computer, the name of the computer (the host), the current working directory (where you **are** on the computer, and the type of user you are._
+10. _You use the command `ls`._
 
-7. - _Yes!_
+11. _You use the command `cd` with the folder named after it: `cd example-dir`._
 
-8. - _It is the location on your computer that your CLI session currently resides and decides what files and directories you have immediate access to._
+12. _You use the command `cd` or `cd ~`_
 
-9. - _You use the command `pwd`._
+13. _They are like folder and they store other files or more directories._
 
-10. - _You use the command `ls`._
+14. _A subdirectory is inside of a parent directory._
 
-11. - _You use the command `cd` with the folder named after it: `cd example-dir`._
+15. _Text and data files hold information! They can have a variety of different filetypes, like excel files (.xls), comma-separated values (.csv), or the text-based format for storing both a biological sequence and its corresponding quality scores (.fastq), etc._
 
-12. - _You use the command `cd` or `cd ~`_
+16. _An executable is a file whose contents holds instructions for the computer to follow. Can be thought of as a "program"._
 
-13. - _They are like folder and they store other files or more directories._
+17. _Use the manual! To read the manual, use the command `man [command-name]`, example for `ls`: `man ls`. You can also sometimes use the option `--help` after the command, ex: `[command] --help`_
 
-14. - _A subdirectory is inside of a parent directory._
+18. _A command option is a feature for customizing a command. Sometimes commands can be run in different ways (like using ls to list in different ways) or the options are used to input datafiles._
 
-15. - _Text and data files hold information! They can have a variety of different filetypes, like excel files (.xls), comma-separated values (.csv), or the text-based format for storing both a biological sequence and its corresponding quality scores (.fastq), etc._
+19. _The command `sudo` is used for gaining administrator privileges, but is dangerous to use because you can potentially overwrite important files!_
 
-16. - _An executable is a file whose contents holds instructions for the computer to follow. Can be thought of as a "program"._
+20. _A variable is a storage container for information._
 
-17. - _Use the manual! To read the manual, use the command `man [command-name]`, example for `ls`: `man ls`. You can also sometimes use the option `--help` after the command, ex: `[command] --help`_
+21. _A directories path is the series of directories that lead the computer to that directory. For example, in `dir1/dir2/dir3/dir4/file.txt.`, the path to the file `file.txt` is `dir1/dir2/dir3/dir4/`._
 
-18. - _A command option is a feature for customizing a command. Sometimes commands can be run in different ways (like using ls to list in different ways) or the options are used to input datafiles._
+22. _The command `pwd` is useful for finding out what our current working directory is._
 
-19. - _The command `sudo` is used for gaining administrator privileges, but is dangerous to use because you can potentially overwrite important files!_
+23. _You can use the `mkdir [directory-name]` command to build new directories._
 
-20. - _A variable is a storage container for information._
+24. _You can use the `touch [filename]` command to create empty text or data files_
 
-21. - _A directories path is the series of directories that lead the computer to that directory. For example, in `dir1/dir2/dir3/dir4/file.txt.`, the path to the file `file.txt` is `dir1/dir2/dir3/dir4/`._
+25. _You use the `mv` command to move files or directories to different locations._
 
-22. - _The command `pwd` is useful for finding out what our current working directory is._
+26. _You can either use `/..` to signify that you want to move the file into the parent directory, or you can navigate into the directory you want to move the file into and use `pwd` to find its path. Then you put a ~ at the beginning of the path because that will tell the computer that it should look for that path within the home directory._
 
-23. - _You can use the `mkdir [directory-name]` command to build new directories._
+27. _To edit files you can open them in the Nano editor by using the command `nano [filename]`._
 
-24. - _You can use the `touch [filename]` command to create empty text or data files_
+28. _You use the command `cat [filename]` to read a file._
 
-25. - _You use the `mv` command to move files or directories to different locations._
+29. _You use the command `cp [filename1] [filename2]` copy `filename1 `into a new file with the name `filename2`._
 
-26. - _You can either use `/..` to signify that you want to move the file into the parent directory, or you can navigate into the directory you want to move the file into and use `pwd` to find its path. Then you put a ~ at the beginning of the path because that will tell the computer that it should look for that path within the home directory._
+30. _You use the command `rm [filename]` to delete files_
 
-27. - _To edit files you can open them in the Nano editor by using the command `nano [filename]`._
+31. _`df -h`!_
 
-28. - _You use the command `cat [filename]` to read a file._
+32. _It is like an external hard drive, that when mounted (attached) onto the computer, adds storage space that you can save files to._
 
-29. - _You use the command `cp [filename1] [filename2]` copy `filename1 `into a new file with the name `filename2`._
+33. _`lsblk`_
 
-30. - _You use the command `rm [filename]` to delete files_
+34. _`top`_
 
-31. - _`df -h`!_
+35. _`wc`_
 
-32. - _It is like an external hard drive, that when mounted (attached) onto the computer, adds storage space that you can save files to._
+36. _`grep`_
 
-33. - _`lsblk`_
+37. _The pipe command `|`._
 
-34. - _`top`_
+38. _`sed`_
 
-35. - _`wc`_
+39. _`apt`, `yum`, `dpkg`. For using `apt` the syntax is: `sudo apt install [package-name]`_
 
-36. - _`grep`_
+40. _`wget` and `curl`_
 
-37. - _The pipe command `|`._
+41. _`tar`_
 
-38. - _`sed`_
+42. _`gunzip`_
 
-39. - _`apt`, `yum`, `dpkg`. For using `apt` the syntax is: `sudo apt install [package-name]`_
+43. _`unzip`_
 
-40. - _`wget` and `curl`_
+44. _`pip` and `conda` (but you can only use `conda` if the program Anaconda is installed, for our EC2 instances, you can use `conda` instead of `pip`!)_
 
-41. - _`tar`_
+45. _`git clone [desired-repository-url]`_
 
-42. - _`gunzip`_
+46. _`*`_
 
-43. - _`unzip`_
+47. _`>`_
 
-44. - _`pip` and `conda` (but you can only use `conda` if the program Anaconda is installed, for our EC2 instances, you can use `conda` instead of `pip`!)_
+48. _`>>`_
 
-45. - _`git clone [desired-repository-url]`_
+49. _To use the Secure Shell Protocol, SSH, you use the command `ssh`._
 
-46. - _`*`_
+50. _It acts like a password and is necessary to get permission to use SSH to log into another computer._
 
-47. - _`>`_
+51. _To use the Secure Copy Protocol, SCP, you use the command `scp`._
 
-48. - _`>>`_
+52. _You need to have the username you will log into the other computer system with and the hostname of the computer. For SCP, you also need to have the path to the location you want to copy your file to or the path and the filename that you want to copy to your own computer._
 
-49. - _To use the Secure Shell Protocol, SSH, you use the command `ssh`._
+53. _It force quits the program and send you back to the command prompt!_
 
-50. - _It acts like a password and is necessary to get permission to use SSH to log into another computer._
+54. _`tmux` or `screen`_
 
-51. - _To use the Secure Copy Protocol, SCP, you use the command `scp`._
+55. You press and release `(Command + B)` together and then press `D` 
 
-52. - _You need to have the username you will log into the other computer system with and the hostname of the computer. For SCP, you also need to have the path to the location you want to copy your file to or the path and the filename that you want to copy to your own computer._
+56. `attach-session` to tell tmux you want to attach to a currently running virtual terminal and `-t [virtual-terminal-name` to tell tmux the name of that virtual termianl you want to attach to.
 
-53. - _It force quits the program and send you back to the command prompt!_
+57. _Both a literature search and Google are good options for finding the names and use cases of analysis softwares._
 
-54. - _`tmux` or `screen`_
+58. _Look at the documentation pages for the software. This is usually in the Github repository or on the university / academic lab's website._
 
-55. - You press and release `(Command + B)` together and then press `D` 
+59. _Look at the documentation, README, or manual pages (these are all effectively synonymous). Use the command `man [software-package]` or the `--help` option after you have installed the software._
 
-56. - `attach-session` to tell tmux you want to attach to a currently running virtual terminal and `-t [virtual-terminal-name` to tell tmux the name of that virtual termianl you want to attach to.
+60. _Be sure to include:_
+  _The question you are asking in as clear terms as you can word it,_
+  _How you have already tried to answer the question, meaning other questions you have asked, webpages or sources you have looked at, and attempts at solving the problem you have already tried._
 
-57. - _Both a literature search and Google are good options for finding the names and use cases of analysis softwares._
+61. _Bash is the program that receives the commands you enter in the Command Line Interface window, looks for the instructions to operate those commands on the computer, and then executes those instructions._
 
-58. - _Look at the documentation pages for the software. This is usually in the Github repository or on the university / academic lab's website._
+62. _A bash script is a collection of instructions that Bash follows one after another. This is done to automate tasks instead of having to manually enter them yourself._
 
-59. - _Look at the documentation, README, or manual pages (these are all effectively synonymous). Use the command `man [software-package]` or the `--help` option after you have installed the software._
+63. _A variable is a container used to temporarily store information. It can change when it is assigned another value (numbers or text)._
 
-60. - _Be sure to include:_
-  - _The question you are asking in as clear terms as you can word it,_
-  - _How you have already tried to answer the question, meaning other questions you have asked, webpages or sources you have looked at, and attempts at solving the problem you have already tried._
+64. _A `for` loop is a set of instructions for the computer to follow until a condition is met. When the computer enters a for loop, it is given conditions (like "until the variable `i` is equal to 100, with `i` starting at 0, and `i` increasing by 1 every loop) that tell it when (if ever) to leave the `for` loop. For as long as it is inside of the for loop, it follow the instructions inside of it._
 
-61. - _Bash is the program that receives the commands you enter in the Command Line Interface window, looks for the instructions to operate those commands on the computer, and then executes those instructions._
+65. _`chmod +x [filename]`_
 
-62. - _A bash script is a collection of instructions that Bash follows one after another. This is done to automate tasks instead of having to manually enter them yourself._
 
-63. - _A variable is a container used to temporarily store information. It can change when it is assigned another value (numbers or text)._
 
-64. - _A `for` loop is a set of instructions for the computer to follow until a condition is met. When the computer enters a for loop, it is given conditions (like "until the variable `i` is equal to 100, with `i` starting at 0, and `i` increasing by 1 every loop) that tell it when (if ever) to leave the `for` loop. For as long as it is inside of the for loop, it follow the instructions inside of it._
 
-65. - _`chmod +x [filename]`_
 
 
 
 
 
 
-
-
-
+***
