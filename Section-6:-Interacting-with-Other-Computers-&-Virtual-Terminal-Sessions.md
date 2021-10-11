@@ -110,6 +110,32 @@ The `attach-session` option tells `tmux` that you want to reattach to a currentl
 
 Okay we’re back in, we’ve proved that you can run a program behind the scenes without having to watch it run. You can even exit the EC2 instance and turn off your computer and come back later… the program is running in the cloud! Let’s stop endlesscounting.sh with `(Control + C)`.
 
+## Review Questions
+Which command allows for you to create a secure connection to another computer host (like an EC2 instance)?
+- _To use the Secure Shell Protocol, SSH, you use the command `ssh`._
+
+What is a private keypair used for?
+- _It acts like a password and is necessary to get permission to use SSH to log into another computer._
+
+Which command would you use to copy a file from your computer to another computer?
+- _To use the Secure Copy Protocol, SCP, you use the command `scp`._
+
+What information besides the keypair is required to log into another computer system with SSH? What extra information do you need for using SCP?
+- _You need to have the username you will log into the other computer system with and the hostname of the computer. For SCP, you also need to have the path to the location you want to copy your file to or the path and the filename that you want to copy to your own computer._
+
+What happens when you use the command `(Control + C)` when a program is running?
+- _It force quits the program and send you back to the command prompt!_
+
+What command would you use to create a virtual terminal for running programs on behind the scenes on your EC2 instance?
+- _`tmux` or `screen`_
+
+What do you press to log out of a `tmux` virtual terminal?
+- You press and release `(Command + B)` together and then press `D` 
+
+Which `tmux` options do you use to reattach to a virtual terminal?
+- `attach-session` to tell tmux you want to attach to a currently running virtual terminal and `-t [virtual-terminal-name` to tell tmux the name of that virtual termianl you want to attach to.
+
+
 [Move on to Section 7: Software Dependencies & More Complex Software Manuals](https://github.com/Green-Biome-Institute/AWS/wiki/Section-7:-Software-Dependencies-&-More-Complex-Software-Manuals)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
