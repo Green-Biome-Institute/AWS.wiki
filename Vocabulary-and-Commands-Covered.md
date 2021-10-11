@@ -32,23 +32,23 @@ Command vocabulary sheet:
 - `whoami` : Output the user currently logged into and executing commands at the command line window
 - `date` : Output the current date and time
 - `cal` : Output a calendar view with the current day highlighted on it
-- `echo [words]` : print [words] onto the screen
-- `man [commands]` : read the manual for [command] 
-- `pwd` : print your current working directory
-- `ls` : list the contents of your current working directory
-- `cd [directory]` : change directory into [directory]
-- `cat [file]` : read [file] onto the screen
+- `echo [words]` : Print [words] onto the screen
+- `man [commands]` : Read the manual for [command] 
+- `pwd` : Print your current working directory
+- `ls` : List the contents of your current working directory
+- `cd [directory]` : Change directory into [directory]
+- `cat [file]` : Read [file] onto the screen
 - `touch [filename]` : Create a new file with the name [filename]
-- `mkdir [dir-name]` : make a directory named [dir-name]
-- `rmdir [dir-name]` : remove a directory named [dir-name]
-- `rm [file]` : remove [file]
-- `mv [file] [destination]` : move [file] to [destination]
-- `cp [file1] [new-filename]` : make a copy of [file1] with the new name [filename]
-- `nano [file]` : enter the nano editor and edit [file]
-- `vim [file]` : open the vim editor and edit [file] 
-- `exit` : exit the current EC2 instance, nano editor, or terminal session
-- `sudo [command]` : execute [command] with administrator privileges
-- `clear` : clear the current text from the CLI window
+- `mkdir [dir-name]` : Make a directory named [dir-name]
+- `rmdir [dir-name]` : Remove a directory named [dir-name]
+- `rm [file]` : Remove [file]
+- `mv [file] [destination]` : Move [file] to [destination]
+- `cp [file1] [new-filename]` : Make a copy of [file1] with the new name [filename]
+- `nano [file]` : Enter the nano editor and edit [file]
+- `vim [file]` : Open the vim editor and edit [file] 
+- `exit` : Exit the current EC2 instance, nano editor, or terminal session
+- `sudo [command]` : Execute [command] with administrator privileges
+- `clear` : Clear the current text from the CLI window
 - `lsblk`: List block devices on a Linux system
 - `df -h`: Display amount of free space in your system
 - `top`: Real-time view of what softwares your computer system is currently running
