@@ -76,6 +76,10 @@ Finally, to delete a bucket itself, it must be empty of all objects, then you ca
 
 `aws s3 rb s3://[bucket-name]`
 
+In order to copy multiple files with similar names you can use wild cards and do:
+
+`aws s3 cp s3://[bucket-name] ./ --recursive --exclude="*" --include="your_file_pattern*"`
+
 
 
 ***
