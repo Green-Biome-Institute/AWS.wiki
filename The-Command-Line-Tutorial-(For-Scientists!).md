@@ -1,5 +1,9 @@
 Most of this training module is procedural! There are instructions to follow regarding commands to type and explanations of what they do and why. Some examples are included for topics where it might be helpful to see something happen before you learn it.
 
+During the live training, please follow along with me as we walk through the material. You can then refer to the written material when we begin entering commands and programming or later for review.
+
+If you are going through this on your own and you don't yet have access to AWS, then you'll need to ask your instructor to create an EC2 instance for you and to give you the "login command" for the training module.
+
 A couple notes:
 
 - This training will be hosted on what is called an EC2 instance. We will get more into what that actually means in the AWS tutorial, but for now, all that you need to know is that an EC2 instance is like a virtual computer. When you log into it, you are interacting with a computer in the cloud that is separate from your own! 
