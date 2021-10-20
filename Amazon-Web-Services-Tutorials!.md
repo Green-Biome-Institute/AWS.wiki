@@ -1,1 +1,20 @@
-Just like the (command line tutorial)[https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!)], there are 2 modules for the Amazon Web Services Tutorial
+Just like the [Command Line Tutorial](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!)), there are 2 modules for the Amazon Web Services Tutorial as well. However, instead of the second directly building off of the first, these two modules will be quite a bit different.
+
+After completing the CLI tutorial, you should have a good foundation with navigating around and manipulating files and directories within the command line. The first module in this tutorial will shift slightly and focus on the fundamentals of AWS. What is it? Why will we use it? How do we use it for analysis? The second module in this tutorial will then wrap up everything we have done by using our new CLI skills and AWS knowledge to go take you through an entire genome assembly pipeline from just having your sequencing data to having the resulting assembly with information and statistics describing it.
+
+### Module 1 - Fundamentals of Amazon Web Services:
+- Section 1: What is Amazon Web Services? (& Identity and Access Management)
+- Section 2: Elastic Cloud Computing (EC2) and Simple Storage Service (S3)
+- Section 3: Amazon Machine Images (AMI) and the GBI AWS Github as a resource
+
+### Module 2 - Genome Assembly Walkthrough:
+- Section 4: Setting up our EC2 instance
+- Section 5: Setting up and running our genome assembly software
+- Section 6: Checking our assembly quality and understanding our results
+- Section 7: Downloading data, terminating the EC2 instance, and wrapping up.
+
+### Conclusion:
+- Section 8: Wrapping it all up (all review questions)
+
+### Vocabulary and Commands Covered:
+List of Vocabulary and Commands
