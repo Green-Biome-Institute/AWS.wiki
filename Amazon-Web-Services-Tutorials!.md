@@ -1,0 +1,1 @@
+Just like the command line tutorial, there are 2 modules for the Amazon Web Services Tutorial
