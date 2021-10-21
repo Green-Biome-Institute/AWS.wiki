@@ -1,3 +1,6 @@
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
+
+
 Learning Points for Section 2 - Elastic Cloud Computing (EC2), Elastic Block Store (EBS), and Simple Storage Service (S3)
 
 
@@ -101,3 +104,16 @@ Now select `Next: Configure Security Group`
 9. This will open up a window to select key pairs. Click on the dropdown menu beneath `Select a key pair`. Use the keypair “GBI-AWS-keypair | RSA`. This is the keypair that you were given before this tutorial. You can also generate a new one in the future when you are building an EC2 instance. There is a public and a private keypair. The public keypair is stored by AWS and the private keypair is stored by the user. Key pairs are used as credentials to log into your account. You MUST have the keypair for logging into an EC2 instance, and if you create a new one and don’t download it from this page, you will NOT be able to get it again. 
 
 10. Your instance will now start up and you can go back to the EC2 Instances dashboard to check its status. It may take a few minutes to load.
+
+
+
+
+
+
+
+
+
+
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
+
