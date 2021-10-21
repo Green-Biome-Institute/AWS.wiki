@@ -4,7 +4,7 @@ After completing the CLI tutorial, you should have a good foundation with naviga
 
 ### Module 1 - Fundamentals of Amazon Web Services:
 - [Section 1: What is Amazon Web Services? (Identity and Access Management and Finances)](https://github.com/Green-Biome-Institute/AWS/wiki/Section-1:-What-is-Amazon-Web-Services%3F-(Identity-and-Access-Management-and-Finances))
-- [Section 2: Elastic Cloud Computing (EC2), Elastic Block Store (EBS)](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2---Elastic-Cloud-Computing-(EC2),-Elastic-Block-Store-(EBS),-and-Simple-Storage-Service-(S3))
+- [Section 2: Elastic Cloud Computing (EC2) and Elastic Block Store (EBS)](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2---Elastic-Cloud-Computing-(EC2)-and-Elastic-Block-Store-(EBS))
 - Section 3: Simple Storage Service (S3) and Amazon Machine Images (AMI)
 - Section 4: The GBI AWS Github as a resource
 
