@@ -120,3 +120,5 @@ What is resource tagging?
 Where can you find information regarding the costs of any resource before you use it?
 - _You can find the costs associated with any given resource through links on the GBI AWS Github page. (You can also google to find this information as well.)_
 
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
