@@ -1,7 +1,17 @@
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
 
-Learning Points for Section 2 - Elastic Cloud Computing (EC2), Elastic Block Store (EBS), and Simple Storage Service (S3)
+## Learning Points for Section 2 - Elastic Cloud Computing (EC2), Elastic Block Store (EBS), and Simple Storage Service (S3):
+
+1. EC2 instances are virtual computers that you can create in the AWS cloud with different sizes, efficiencies, and computational power.
+2. vCPUs are the virtual computer cores of an EC2 instance.
+3. Memory is the RAM of an EC2 instance and large amounts of it are required for certain assembly softwares.
+4. The cost of an EC2 instance scales with its memory size and vCPU number.
+5. An EBS volume is like a hard drive attached to an EC2 instance with however much storage you want it to have.
+6. When you stop an EC2 instance, it stops accumulating costs, but the EBS volume attached to it does not.
+7. An EBS volume only stops accruing costs when it is terminated. 
+8. You will know how to create your own EC2 instance using the EC2 dashboard on the AWS website.
+9. You will know how to find the information relevant to that EC2 instance to log into it.
 
 
 ## Elastic Cloud Computing (EC2)
@@ -105,11 +115,48 @@ Now select `Next: Configure Security Group`
 
 10. Your instance will now start up and you can go back to the EC2 Instances dashboard to check its status. It may take a few minutes to load.
 
+### Logging into your first instance
 
+Let's go back to the EC2 dashboard and check out the instance that was created. During the live training there will be a bunch of new ones. Each person is able to find the instance that they created by going through all the instances by checking the box next to each one, and then selecting the `Tags` tab. In this tab you will be able to see the five labels we used to tag each individual resource. When you find the one that you created, move your mouse to the `Name` column of that instance and a notepad will appear on the right side of it. Click on that notepad, write in [your-name-ec2] (for example for me `flint-ec2`), and then press enter. Now you can see the instance label has been assigned to the instance and it is easier to identify. We always want to make our work as organized and documented as possible, it makes all the work afterwards much easier.
 
+Let’s log into your EC2 instance! 
 
+Open up the command line interface. 
 
+Let’s remember the components of the SSH command… the following example is from [Section 6](https://github.com/Green-Biome-Institute/AWS/wiki/Section-6:-Interacting-with-Other-Computers-&-Virtual-Terminal-Sessions) of the Command Line Tutorial:
 
+`$ ssh -i ~/path/to/keypairs/GBI-training-module-keypair.pem ubuntu@ec2-xx-xx-xxx-xxx.us-west-2.compute.amazonaws.com`
+
+First, find the keypair `GBI-AWS-keypair.pem` that was sent to you and put it on your desktop. The path to it should be `~/Desktop/GBI-training-module-keypair.pem`.
+
+Scroll to the right on the EC2 dashboard and find the `Public IPv4 DNS` for your instance. The user you will log in with will be “Ubuntu” because we created an instance running Ubuntu as the operating system. Put those components together just like in the above SSH example and press enter to execute the command and log in!
+As you can see… there is nothing here! This instance is brand new and therefore doesn’t have any of the software that was available to you on the previous EC2 instance you worked on in the CLI tutorial. Every single EC2 instance that each person in this training created is a completely different virtual computer with different space in a datacenter in Oregon allocated to it. 
+
+## Review Questions
+
+What is an EC2 instance?
+- _EC2 instances are virtual computers that you can create in the AWS cloud with different sizes, efficiencies, and computational power._
+
+What is a vCPU on an EC2 instance?
+- _vCPUs are the virtual computer cores of an EC2 instance._
+
+What is Memory on an EC2 instance?
+- _Memory is the RAM of an EC2 instance and large amounts of it are required for certain assembly softwares._
+
+What does an EC2 instance’s cost scale with?
+- _The cost of an EC2 instance scales with its memory size and vCPU number._
+
+What is an EBS volume?
+- _An EBS volume is like a hard drive attached to an EC2 instance with however much storage you want it to have._
+
+When you stop an EC2 instance, what costs associated with it are still accruing until they are terminated?
+- _When you stop an EC2 instance, it stops accumulating costs, but the EBS volume attached to it does not. An EBS volume only stops accruing costs when it is terminated._
+
+Where do you go to create your own customized EC2 instance?
+- _The EC2 dashboard on the AWS web page._
+
+Where do you find the information about your EC2 instance that is used to SSH into and work on it?
+- _The EC2 dashboard within that specific EC2 instance’s row._
 
 
 
