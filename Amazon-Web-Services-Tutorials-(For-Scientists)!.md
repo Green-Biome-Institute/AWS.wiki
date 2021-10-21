@@ -3,7 +3,7 @@ Just like the [Command Line Tutorial](https://github.com/Green-Biome-Institute/A
 After completing the CLI tutorial, you should have a good foundation with navigating around and manipulating files and directories within the command line. The first module in this tutorial will shift slightly and focus on the fundamentals of AWS. What is it? Why will we use it? How do we use it for analysis? The second module in this tutorial will then wrap up everything we have done by using our new CLI skills and AWS knowledge to go take you through an entire genome assembly pipeline from just having your sequencing data to having the resulting assembly with information and statistics describing it.
 
 ### Module 1 - Fundamentals of Amazon Web Services:
-- [Section 1: Intro to Amazon Web Services, Identity & Access Management (IAM), and Billing](https://github.com/Green-Biome-Institute/AWS/wiki/Section-1:-What-is-Amazon-Web-Services%3F-(Identity-and-Access-Management-and-Finances))
+- [Section 1: Intro to Amazon Web Services, Identity & Access Management (IAM), and Billing](https://github.com/Green-Biome-Institute/AWS/wiki/Section-1:-Intro-to-Amazon-Web-Services,-Identity-&-Access-Management-(IAM),-and-Billing)
 - [Section 2: Elastic Cloud Computing (EC2) and Elastic Block Store (EBS)](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2---Elastic-Cloud-Computing-(EC2)-and-Elastic-Block-Store-(EBS))
 - Section 3: Simple Storage Service (S3) and Amazon Machine Images (AMI)
 - Section 4: The GBI AWS Github as a resource
