@@ -1,6 +1,6 @@
-Welcome to the AWS wiki!
+## Welcome to the AWS wiki!
 
-Here you will find information on the following:
+### Here you will find information on the following:
 1) Using Amazon Web Services for the purpose of genome assembly,
 2) Plant de novo genome assembly using short read, long read, and hybrid short/long read genome assemblers,
 3) Genome assembly QC softwares and metrics,
@@ -8,8 +8,12 @@ Here you will find information on the following:
 5) Tutorials for the command line and implementing genome assembly,
 6) Literature related to plant genetics, de novo genome assembly, assembly in the cloud, and assembly QC!
 
-Contents:
+### Tutorials / Trainings:
 
+- [Command Line Tutorials!](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
+- [Amazon Web Services Tutorials!](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
+
+### Informational Content:
 
 - [Introduction to Amazon Web Services (AWS)](https://github.com/Green-Biome-Institute/AWS/wiki/Introduction-to-Amazon-Web-Services-(AWS)) 
 - [Identity and Account Management (IAM) users and logging into the Green Biome Institute AWS account](https://github.com/Green-Biome-Institute/AWS/wiki/Identity-and-Account-Management-(IAM)-users-and-logging-into-the-Green-Biome-Institute-AWS-account)
@@ -36,12 +40,11 @@ Contents:
   - CLI commands
 - [Having processes continue to run after leaving the command line interface / terminal.](https://github.com/Green-Biome-Institute/AWS/wiki/Multiplexing-terminals-so-that-programs-run-in-the-background)
 - [Using the SRA toolkit for downloading SRA files](https://github.com/Green-Biome-Institute/AWS/wiki/Using-the-SRA-toolkit-for-downloading-SRA-files)
-- [Command Line Tutorials!](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
-- [Amazon Web Services Tutorials!](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
 
+### Genome Assembly! 
 
-Genome Assembly! Per Assemblathon 2(1), _"An assembler may produce an excellent assembly when judged by one approach, but a much poorer assembly when judged by another... Even when an assembler performs well across a range of metrics in one species, it is no guarantee that this assembler will work as well with a different genome... Comparisons between the performance of the same assembler in different species are confounded by the different nature of the input sequence data that was provided for each species."_ Therefore it is important that we gain experience with multiple different assemblers and find areas they work and benefit each other - this being especially true in plant genomics where there is substantially less information to go off of than other fields of genomics. Here are pages for implementing a variety of different _de novo_ genome assemblers in AWS:
+Per Assemblathon 2(1), _"An assembler may produce an excellent assembly when judged by one approach, but a much poorer assembly when judged by another... Even when an assembler performs well across a range of metrics in one species, it is no guarantee that this assembler will work as well with a different genome... Comparisons between the performance of the same assembler in different species are confounded by the different nature of the input sequence data that was provided for each species."_ Therefore it is important that we gain experience with multiple different assemblers and find areas they work and benefit each other - this being especially true in plant genomics where there is substantially less information to go off of than other fields of genomics. Here are pages for implementing a variety of different _de novo_ genome assemblers in AWS:
 - Short read:
   - [SOAPdenovo](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-SOAPdenovo2-on-EC2)
   - [ABySS](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-ABySS-on-EC2)
