@@ -2,7 +2,7 @@
 
 Now that we have completed the command line training modules and have the basics of the command line interface down, we are going to take a look at the Amazon Web Services. 
 
-## Learning Points for Section 1 - Introduction
+## Learning Points for Section 1: What is Amazon Web Services? (Identity and Access Management and Finances)
 
 From this section, you should take away:
 1) Cloud computing services are computation and storage resources that can be used pay-as-you-go through the internet.
