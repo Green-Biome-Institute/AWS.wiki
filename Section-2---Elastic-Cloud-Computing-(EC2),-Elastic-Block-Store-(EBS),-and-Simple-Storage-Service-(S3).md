@@ -1,4 +1,3 @@
-
 Learning Points for Section 2 - Elastic Cloud Computing (EC2), Elastic Block Store (EBS), and Simple Storage Service (S3)
 
 
