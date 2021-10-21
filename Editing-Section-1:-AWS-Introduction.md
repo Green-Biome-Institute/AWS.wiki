@@ -92,7 +92,8 @@ For Elastic Block Storage (EBS), which can be thought of as the harddrive of you
 1 TB		per month = $80.00		per day = $2.67 		per hour = $0.111
 
 
-Review Questions:
+## Review Questions:
+
 What are cloud computing services?
 - _They are computation and storage resources that can be used pay-as-you-go through the internet._
 
