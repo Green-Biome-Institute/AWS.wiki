@@ -18,7 +18,8 @@ From this section, you should take away:
 
 Let’s go all the way to the most surface level aspect of this training module.
 
-## What is cloud computing? (Also sometimes just referred to reverently as “The Cloud”)
+## What is cloud computing? 
+### (Also sometimes just referred to reverently as “The Cloud”)
 
 Cloud computing can be thought of as a fancy name for a bunch of computer components (think harddrive storage or Central Processing Units [CPUs]) that you are physically separated from but can connect to and use via the internet. 
 
