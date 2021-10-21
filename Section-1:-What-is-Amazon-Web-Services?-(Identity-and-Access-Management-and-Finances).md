@@ -1,4 +1,4 @@
-[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
 Now that we have completed the command line training modules and have the basics of the command line interface down, we are going to take a look at the Amazon Web Services. 
 
@@ -122,4 +122,4 @@ Where can you find information regarding the costs of any resource before you us
 - _You can find the costs associated with any given resource through links on the GBI AWS Github page. (You can also google to find this information as well.)_
 
 
-[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
