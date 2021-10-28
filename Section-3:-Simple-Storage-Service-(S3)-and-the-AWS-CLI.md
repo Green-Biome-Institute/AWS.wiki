@@ -1,3 +1,6 @@
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
+
+
 ### Learning Points for Section 3: Simple Storage Service (S3) and the AWS CLI
 1. The main differences between EBS, S3, and S3 Glacier storage services are their latency, relationship with other AWS services, and cost
 2. The AWS CLI is a set of commands that you can use (much like `ls` or `cp`) that allow you to interact with AWS services from the command line (within an EC2 instance!)
@@ -112,3 +115,8 @@ And you’ll see that the file from our S3 bucket has been downloaded to our EC2
 Lastly, let’s go in and delete that bucket so that it doesn’t accrue anymore costs. Remember, each second that information is stored will be billed! We could do this step from the CLI if we had given the EC2 instance both read and write privileges. Instead, we’ll do it by navigating back to the S3 desktop on the AWS web page. Before we delete a bucket, we must delete the contents inside of it. So click on your bucket, then on box next to the file, and press “Delete” to delete the file. This will take you to a new window where you must enter “permanently delete” before you can select the “Delete” option. Now, go back to the S3 dashboard and select the circle next to your bucket and press “Delete”. This will take you to another new window where you must type the name of your bucket before deleting it. Enter the name of your bucket and then press “Delete bucket”.
 
 Good work!
+
+
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
+
