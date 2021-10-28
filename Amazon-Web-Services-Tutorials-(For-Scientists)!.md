@@ -5,8 +5,8 @@ After completing the CLI tutorial, you should have a good foundation with naviga
 ### Module 1 - Fundamentals of Amazon Web Services:
 - [Section 1: Intro to Amazon Web Services, Identity & Access Management (IAM), and Billing](https://github.com/Green-Biome-Institute/AWS/wiki/Section-1:-Intro-to-Amazon-Web-Services,-Identity-&-Access-Management-(IAM),-and-Billing)
 - [Section 2: Elastic Cloud Computing (EC2) and Elastic Block Store (EBS)](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2---Elastic-Cloud-Computing-(EC2)-and-Elastic-Block-Store-(EBS))
-- Section 3: Simple Storage Service (S3) and Amazon Machine Images (AMI)
-- Section 4: The GBI AWS Github as a resource
+- Section 3: Simple Storage Service (S3) and the AWS CLI
+- Section 4: Amazon Machine Images (AMI), the GBI AMI, and the GBI AWS Github as a Resource
 
 ### Module 2 - Genome Assembly Walkthrough:
 - Section 5: Setting up our EC2 instance
