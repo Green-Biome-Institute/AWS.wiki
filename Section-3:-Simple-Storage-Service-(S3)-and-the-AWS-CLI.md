@@ -13,7 +13,7 @@ The one service I expect that some of you will already have heard of is S3, even
 
 S3 is one of AWS’s most prominent storage services. It is a very “simple” method for storing information in Amazon’s cloud. Remember, just like an EC2 instance, when we say “storing in the cloud”, all we are talking about is renting storage space on a harddrive in one of Amazon’s data centers. You can think of it as unlimited storage capacity - you can store as much information / data as you want! Of course, for every byte of information you store, you are taking a bit of physical space in an Amazon data center, and therefore you must pay for it. Before we look at the pricing, let’s look at the basics of using S3.
 
-### The Structure of S3
+## The Structure of S3
 
 First, let’s navigate to the AWS S3 desktop by typing “S3” into the search bar at the top of the AWS homepage. Select the first option “S3: Scalable Storage in the Cloud”.
 
@@ -25,7 +25,7 @@ Next we have what are called “prefixes”. Prefixes are just like the PATH tha
 
 Lastly, when we store files in a bucket (for example a fastq or fast5 file!) it is called an “object”. Objects can be as large as 5TB (5,000 gigabytes). You can store as many objects as you want in an S3 bucket.
 
-### Building an S3 Bucket
+## Building an S3 Bucket
 
 Let’s put pen to paper and try this out. First we’ll each create a bucket. 
 
@@ -41,7 +41,7 @@ Let’s put pen to paper and try this out. First we’ll each create a bucket.
 
 That’s it! Going back to the S3 dashboard, you will see your bucket listed under “Buckets”.
 
-### Storing items in an S3 Bucket
+## Storing items in an S3 Bucket
 
 Now that we have created our own bucket, let’s store something in it. To do this:
 
@@ -88,7 +88,7 @@ Breaking this command down we are
 
 The output of this shows all the buckets currently in the GBI account that you have access to.
 
-### Using the AWS CLI to read from S3 Buckets
+## Using the AWS CLI to read from S3 Buckets
 
 Now, let’s go a step further and list the contents of our specific bucket!:
 
@@ -110,7 +110,7 @@ Now, list the contents of your home directory:
 
 And you’ll see that the file from our S3 bucket has been downloaded to our EC2 instance!
 
-### Deleting S3 Objects and Buckets
+## Deleting S3 Objects and Buckets
 
 Lastly, let’s go in and delete that bucket so that it doesn’t accrue anymore costs. Remember, each second that information is stored will be billed! We could do this step from the CLI if we had given the EC2 instance both read and write privileges. Instead, we’ll do it by navigating back to the S3 desktop on the AWS web page. Before we delete a bucket, we must delete the contents inside of it. So click on your bucket, then on box next to the file, and press “Delete” to delete the file. This will take you to a new window where you must enter “permanently delete” before you can select the “Delete” option. Now, go back to the S3 dashboard and select the circle next to your bucket and press “Delete”. This will take you to another new window where you must type the name of your bucket before deleting it. Enter the name of your bucket and then press “Delete bucket”.
 
