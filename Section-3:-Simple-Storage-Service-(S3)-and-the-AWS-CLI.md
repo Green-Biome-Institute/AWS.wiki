@@ -5,8 +5,7 @@
 1. The main differences between EBS, S3, and S3 Glacier storage services are their latency, relationship with other AWS services, and cost
 2. The AWS CLI is a set of commands that you can use (much like `ls` or `cp`) that allow you to interact with AWS services from the command line (within an EC2 instance!)
 3. You can upload information (data, pictures, plots, files, etc.) to S3 using either the AWS website or through the AWS CLI.
-4. An Amazon Machine Image is a snapshot of an EC2 instance that contains an operating system and pre-installed software/data.
-5. You can create an Amazon Machine Image by following the normal protocol to create an EC2 instance, but starting by choosing the correct AMI at the beginning of the process.
+4. To use the AWS CLI tool, you use the command `aws` followed by the service you’d like to use, like `s3`, and then command you want to use with that service, like `ls` or `cp`
 
 ## Simply Storage Service (S3)
 The one service I expect that some of you will already have heard of is S3, even if just in passing. This is because this service is extremely widely used! If you haven’t figured it out by now, S3 stands for Simple Storage Service! 
