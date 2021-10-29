@@ -1,3 +1,4 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
 
 early documentation on WENGAN use, still updating this page
 
@@ -49,3 +50,5 @@ Resources:
 [https://github.com/adigenova/wengan](https://github.com/adigenova/wengan)
 
 [https://github.com/adigenova/wengan_demo#running-the-ecoli-demo](https://github.com/adigenova/wengan_demo#running-the-ecoli-demo)
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
