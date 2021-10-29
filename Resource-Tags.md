@@ -1,6 +1,6 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
 
-
-AWS Keys
+## AWS Keys
 
 
 AWS resources all have the ability to be "tagged." Tagging is a type of resource metadata, which just means it is information that describes other information, in this case, it describes the resource you are giving information about. For example, we will create metadata that describes what our EC2 instances are doing, who made them, how much they cost while running, etc.
@@ -9,7 +9,7 @@ AWS resources all have the ability to be "tagged." Tagging is a type of resource
 ***
 
 
-Why is this useful? There are two main reasons. 
+## Why is this useful? There are two main reasons. 
 
 First, tagging on our resources allows us to monitor those resources' usage. This is incredibly important for managing expenses on AWS, because any resource activated and running for longer than it has to be means extra money being paid (which inherently that means less money for you to do cool things with!). Not only does it allow for administrators to pinpoint where costs are accruing, it also allows them to set up budgets and possibly create backstops for resources (meaning if they hit some amount of money, they are terminated). 
 
@@ -26,7 +26,9 @@ The general rule of thumb for the best practices when tagging are:
 ***
 
 
-Now, to the actual process of tagging information. Tags consist of two elements:
+## Now, to the actual process of tagging information. 
+
+Tags consist of two elements:
 1) Tag key. The tag key is the same across all users, examples are "userid", "project", "cost", or "resourcesize". As you can tell, these are more generic, i.e. they label a group of metadata, within which there is more specific information.
 2) Tag value. This is that "specific information" above. Tag values will describe the given tag key for that resources exact purpose or identity. For example, for the tag key "userid" above, maybe we have 3 students with the respective User IDs: 001, 002, and 003. When the first student creates a new EC2 instance, they would create a new tag with the tag key "userid", then add its tag value "001". 
 
@@ -36,4 +38,4 @@ During the creation of any resource, part of the procedure is the creation of ta
 
 
 
-
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
