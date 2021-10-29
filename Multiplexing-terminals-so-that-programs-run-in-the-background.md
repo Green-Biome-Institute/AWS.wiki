@@ -1,11 +1,11 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 Before running any program that will take a long time to run, it is a good idea to create a separate terminal session where that program will run. This can be thought of as a second desktop of your computer, which runs programs in the background uninterrupted, while you do other things. For this purpose we will use the program "tmux." This software gives the ability to mulitplex terminal sessions, meaning you can create new ones, and then "attach" and "detach" from them, which can be though of as logging into and out of them, while they continue to run. So before you launch an assembly, you will want to create a new terminal session using tmux, attach into it, start the assembly within that new session, then detach from it. This gives you the ability to re-attach anytime you want to check the status of the assembly or to exit the entire instance without stopping your program from running.
 
 Tmux is pre-installed on Ubuntu instances. As always, look into the documentation provided at the bottom when you have any questions. Some simple commands to get you started are as follows:
 
 
-***
-
-_Using Tmux_
+## Using Tmux
 
 To create a new session:
 
@@ -40,8 +40,11 @@ ex. `tmux kill-session -t arabidopsis-assembly`
 
 ***
 
-_Further information_
+### Further information
 
 [https://tmuxguide.readthedocs.io/en/latest/tmux/tmux.html](https://tmuxguide.readthedocs.io/en/latest/tmux/tmux.html)
 
 [https://github.com/tmux/tmux/wiki](https://github.com/tmux/tmux/wiki)
+
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
