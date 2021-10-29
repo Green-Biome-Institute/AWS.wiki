@@ -1,3 +1,5 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 **Finishing up after an assembly**
 
 It's important to circle back to one of the main points about cloud computing and storage - _if you are using it, you are paying for it!_
@@ -21,3 +23,6 @@ Lastly to delete an S3 bucket or an object within it, check out the instructions
 ***
 
 https://www.binarytides.com/linux-commands-hardware-info/
+
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
