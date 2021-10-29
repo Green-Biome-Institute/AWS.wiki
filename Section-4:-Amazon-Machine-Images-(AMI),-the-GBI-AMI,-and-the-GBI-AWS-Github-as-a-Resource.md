@@ -127,6 +127,7 @@ The last thing to know about is that within the GBI account, there is an EC2 AMI
 52. IOGA
 53. Org.Asm
 54. Unicycler
+55. Jellyfish
 
 There are also a series of softwares relevant to transposable elements that will be uploaded and documented on this AMI as well. These will be available by Dec 1, 2021. (If it is past that date and I haven’t updated this page yet, please remind me to do so!)
 
