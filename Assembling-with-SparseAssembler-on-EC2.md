@@ -1,3 +1,5 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 This page will help you if you would like to run SparseAssembler to assemble a genome using short-read Illumina data in AWS.
 
 # SparseAssembler on Ubuntu
@@ -116,3 +118,5 @@ scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubunt
 Resources
 
 [https://github.com/yechengxi/SparseAssembler](https://github.com/yechengxi/SparseAssembler)
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
