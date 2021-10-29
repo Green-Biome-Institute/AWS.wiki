@@ -1,3 +1,5 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 This page will help you if you would like to run ABySS to assemble a genome using short-read Illumina data in AWS.
 
 # ABySS on Ubuntu
@@ -104,3 +106,6 @@ Resources
 [https://www.bcgsc.ca/resources/software/abyss](https://www.bcgsc.ca/resources/software/abyss)
 
 Parameter Optimization [https://groups.google.com/g/abyss-users/c/uAX9MwJMTcc?pli=1](https://groups.google.com/g/abyss-users/c/uAX9MwJMTcc?pli=1)
+
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
