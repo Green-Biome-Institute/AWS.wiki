@@ -1,3 +1,5 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 # String Graph Assembler
 
 I am including some documentation on the String Graph Assembler, though I’m not going to dive too deep. It will probably not be one we use often, however I think it serves a good purpose as a short read input-data assembler that does not use De Bruijn graphs and is a good example of subprograms, which all the assemblers use. Assemblers generally are written/made as a series of subprograms, which run consecutively. These are sub-processes like pre-processing of data, creation of contigs, scaffolding, polishing, etc. 
@@ -155,3 +157,5 @@ scp -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem local_path_to_data
 ```
 
 Now to use it, please reference the discussion at the top of this github page.
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
