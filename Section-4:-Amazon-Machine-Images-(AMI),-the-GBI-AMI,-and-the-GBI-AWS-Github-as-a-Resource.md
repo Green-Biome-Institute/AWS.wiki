@@ -118,19 +118,19 @@ There are also a series of softwares relevant to transposable elements that will
 
 Each of these softwares will be documented here on the Github and on the AMI itself with a brief description of the software, links to find more information about it, the command you can use to find further information about the software, and an example command usage to operate the software!
 
-Conclusion
+## Conclusion
 
 Okay! Let’s look at a high-level review of what you now know how to do (or at least are aware of how to review and implement):
 
 You can:
-Open up and navigate the CLI
-Execute commands and 3rd party softwares on the CLI
-Get help from the internet and man pages regarding commands and softwares within the CLI itself
-Log into and navigate around AWS
-Create private virtual computers called EC2 instances on AWS
-Store data and files as S3 objects within S3 buckets on AWS
-Understand permissions requirements of AWS and how they apply to your uses
-Understand the billing aspects of AWS and how to find out how much money will be charged to the GBI AWS account for the services you want to use before you use them
+* Open up and navigate the CLI
+* Execute commands and 3rd party softwares on the CLI
+* Get help from the internet and man pages regarding commands and softwares within the CLI itself
+* Log into and navigate around AWS
+* Create private virtual computers called EC2 instances on AWS
+* Store data and files as S3 objects within S3 buckets on AWS
+* Understand permissions requirements of AWS and how they apply to your uses
+* Understand the billing aspects of AWS and how to find out how much money will be charged to the GBI AWS account for the services you want to use before you use them
 
 I’d say that’s pretty fantastic! In the next tutorial module we’re going to put this ALL together in one big walkthrough of genome assembly and QC, starting from just having genetic sequencing results and nothing else, to having a fully assembled and annotated genome! You are going to do it all by typing each command yourself, proving that you are entirely capable of becoming a bioinformatics master.
 
