@@ -1,4 +1,6 @@
-**Using NECAT to assemble a genome on an EC2 instance**
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
+## Using NECAT to assemble a genome on an EC2 instance
 
 _Note: this software must be run on an x86 infrastructure. It will not work using ARM._ 
 
@@ -81,3 +83,4 @@ Your results will be in the file `./project-name/6-bridge_contigs/bridged_contig
 
 Example: `scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubuntu@ec2-44-242-148-188.us-west-2.compute.amazonaws.com:~/lambda-phage-data/lambda-phage-ont /Users/flintmitchell/Desktop/GBI/Results`
 
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
