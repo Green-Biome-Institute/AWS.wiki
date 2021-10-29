@@ -1,3 +1,5 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 **Identity and Account Management (IAM) users and logging into the Green Biome Institute AWS account**
 
 It’s important to have a bit of information about Identity and Account Management (IAM) before jumping into AWS. IAM Identity Services is what allows for us to create a series of users (you and I) within the Green Biome Institute AWS account that all have the correct resources and permissions. This helps create a secure virtual environment and prevent implementing resources in the cloud that are unnecessary (and costly). There are IAM users, groups, and roles.
@@ -18,3 +20,5 @@ When a new user is created, it will have a dedicated set of credentials. These a
 _IAM Roles_
 
 IAM is not only used to manage users, however. It is also used to give permissions to the services we use as well. These are called IAM roles and are used to give temporary permissions/access to a user or service. For example an EC2 instance must have an IAM role with the correct permissions to access our S3 storage buckets in order to use relevant data within them. If you are unable to access any services you might need from an EC2 instance, it might be because that instance doesn't have the correct IAM role assigned.
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
