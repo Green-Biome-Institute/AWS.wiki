@@ -1,6 +1,8 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 This page will help you if you would like to run BUSCO to check the quality of your assemblies
 
-# BUSCO on Ubuntu
+## BUSCO on Ubuntu
 
 _BUSCO: Assessing the completeness of genome assemblies and gene sets using single-copy orthologs._
 
@@ -273,3 +275,5 @@ Resources:
 [https://busco.ezlab.org/busco_userguide.html](https://busco.ezlab.org/busco_userguide.html)
 
 [https://doi.org/10.1093/bioinformatics/btv351](https://doi.org/10.1093/bioinformatics/btv351)
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
