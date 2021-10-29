@@ -1,3 +1,5 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 This page will help you if you would like to run SOAPdenovo2 to assemble a genome using short-read Illumina data in AWS.
 
 **SOAPdenovo2 on Ubuntu**
@@ -114,3 +116,4 @@ great documentation on using SOAPdenovo2 for genome assembly:
 Good presentation from UCSC on using SOAPdenovo2
 [https://banana-slug.soe.ucsc.edu/_media/lecture_notes:soap_team2_report.pdf](https://banana-slug.soe.ucsc.edu/_media/lecture_notes:soap_team2_report.pdf)
 
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
