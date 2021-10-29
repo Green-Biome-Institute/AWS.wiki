@@ -35,21 +35,35 @@ You’re clearly already aware that it exists because the tutorials we’ve been
 
 First, let’s navigate to the homepage of the GitHub repository.
 
+[https://github.com/Green-Biome-Institute/AWS](https://github.com/Green-Biome-Institute/AWS)
+
 Here you can see a brief README file. A README, as you can now appreciate after the command line tutorial, is a text file, which talks about the software or GitHub repository it is in. Sometimes it is brief, like this one. Sometimes, the entirety of the manual page for a software is in the README. That said, when you look at a new software package or GitHub repository, it is helpful to look at the README and see if there is anything valuable in it for you to learn.
 
 Next, we can see that above the README, there is a list of files. These are files that have been uploaded to the AWS GBI Github as they are relevant to the work being done here. When you clone this GitHub repository, all of these files (including the README), will be copied into the directory you are cloning the repo into. Some of the files here deal with genome assemblers that we will be using. 
 
 Let’s navigate back to the wiki for this Github repo.
 
+[https://github.com/Green-Biome-Institute/AWS/wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 Below the tutorials, we see there are a couple dozen links to pages that deal with topics we have already discussed (like AWS services) as well as pages dedicated to softwares we have not yet mentioned. Let’s take a look into these. 
 
-First, click on the EC2 instance page. Scrolling around here you can see that much of the information from the tutorial is present. The can only cover the basics in this tutorial, so there is some more detailed information regarding the EC2 service here in its dedicated page.
+First, click on the EC2 instance page. 
 
-Next, let’s navigate to the TMUX / screen page. We only introduced TMUX in our tutorial, but there is another software that can be used to run programs behind the scenes called “screen”. In this page there is more information regarding tmux and tmux commands as well as a description of screen and how to use it.
+[https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-Elastic-Cloud-Computing-(EC2)-Instances)
 
-Now, let’s move on below to the genome assembly related softwares. There are a bunch of softwares here, just in case you’d like to play around with different ones. Let’s click on one of the main assembly softwares that you might already be familiar with: ABYSS2.
+Scrolling around here you can see that much of the information from the tutorial is present. The can only cover the basics in this tutorial, so there is some more detailed information regarding the EC2 service here in its dedicated page.
 
-Within the ABYSS2 page, you’ll find it is broken up into a couple different sections. First, we have a brief description of ABYSS and information relevant to it. Then, we have a full set of steps that show you how to build an EC2 instance, install the dependencies of ABYSS onto it, install ABYSS onto it, and then use ABYSS! This includes the basic commands and some quirks of the assembler that I may have found. Then, it will tell you what the results files will look like and how to download those results off of the EC2 instance.
+Next, let’s navigate to the TMUX / screen page.
+
+[https://github.com/Green-Biome-Institute/AWS/wiki/Multiplexing-terminals-so-that-programs-run-in-the-background](https://github.com/Green-Biome-Institute/AWS/wiki/Multiplexing-terminals-so-that-programs-run-in-the-background)
+
+We only introduced TMUX in our tutorial, but there is another software that can be used to run programs behind the scenes called “screen”. In this page there is more information regarding tmux and tmux commands as well as a description of screen and how to use it.
+
+Now, let’s move on below to the genome assembly related softwares. There are a bunch of softwares here, just in case you’d like to play around with different ones. Let’s click on one of the main assembly softwares that you might already be familiar with: ABySS2.
+
+[https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-ABySS-on-EC2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-ABySS-on-EC2)
+
+Within the ABySS2 page, you’ll find it is broken up into a couple different sections. First, we have a brief description of ABySS and information relevant to it. Then, we have a full set of steps that show you how to build an EC2 instance, install the dependencies of ABySS onto it, install ABYSS onto it, and then use ABYSS! This includes the basic commands and some quirks of the assembler that I may have found. Then, it will tell you what the results files will look like and how to download those results off of the EC2 instance.
 
 This is actually one of the most important things you can take away from this tutorial module: the Github is a resource for YOU! When you have questions regarding an AWS service, a CLI command, or a relevant bioinformatics software, come check out the Github and see if there is information regarding it! There will likely be something that ca point you in the right direction or information that will help you in your search for further answers.
 
@@ -135,17 +149,6 @@ You can:
 I’d say that’s pretty fantastic! In the next tutorial module we’re going to put this ALL together in one big walkthrough of genome assembly and QC, starting from just having genetic sequencing results and nothing else, to having a fully assembled and annotated genome! You are going to do it all by typing each command yourself, proving that you are entirely capable of becoming a bioinformatics master.
 
 Onwards!
-
-
-
-
-
-
-
-
-
-
-
 
 
 
