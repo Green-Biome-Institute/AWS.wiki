@@ -1,3 +1,5 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 This page will help you if you would like to run Canu to assemble a genome in AWS.
 
 **Canu on Ubuntu**
@@ -107,3 +109,4 @@ Download awscli so I can use S3 buckets
 Number of cores = number of threads
 [https://forums.aws.amazon.com/thread.jspa?threadID=25011](https://forums.aws.amazon.com/thread.jspa?threadID=25011)
 
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
