@@ -1,6 +1,8 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 This page will help you if you would like to run Flye to assemble a genome in AWS.
 
-**Flye on Ubuntu**
+## Flye on Ubuntu
 
 _Note: Flye runs using Anaconda. One a Linux-based OS, we need to use an ‘x86’ system, since Anaconda is not supported on ARM processors (at least not for our purposes)._
 
@@ -95,3 +97,6 @@ Download miniconda (Anaconda Python but without unnecessary packages since this 
 
 Number of cores = number of threads
 [https://forums.aws.amazon.com/thread.jspa?threadID=25011](https://forums.aws.amazon.com/thread.jspa?threadID=25011)
+
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
