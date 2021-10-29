@@ -1,6 +1,8 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 This page will help you if you would like to run MaSuRCA to do a hybrid assembly of a genome using both short-read Illumina data and long-read PacBio or ONT data in AWS.
 
-# MaSuRCA on Ubuntu
+## MaSuRCA on Ubuntu
 
 _The MaSuRCA assembler combines the benefits of deBruijn graph and Overlap-Layout-Consensus assembly approaches_
 ([MaSuRCA github](https://github.com/alekseyzimin/masurca))
@@ -112,3 +114,4 @@ Resources
 
 [https://github.com/alekseyzimin/masurca](https://github.com/alekseyzimin/masurca)
 
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
