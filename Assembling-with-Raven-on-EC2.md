@@ -1,3 +1,5 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 This page will help you if you would like to run Raven to assemble a genome in AWS.
 
 **Raven on Ubuntu**
@@ -109,3 +111,5 @@ Download miniconda (Anaconda Python but without unnecessary packages since this 
 
 Number of cores = number of threads
 [https://forums.aws.amazon.com/thread.jspa?threadID=25011](https://forums.aws.amazon.com/thread.jspa?threadID=25011)
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
