@@ -1,6 +1,8 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 This page will help you if you would like to run Raven to assemble a genome in AWS.
 
-Wtdbg2 on Ubuntu 20.04
+## Wtdbg2 on Ubuntu 20.04
 
 Note: Using a Linux-based OS, we need to use an ‘x86’ architecture. And remember, if you ever have any questions that aren't answered on here, the softwares homepage/github will usually have documentation regarding its use. Wtdbg2 specifically has some great information on its github. There is a link in the resources at the bottom of this page. 
 
@@ -52,3 +54,5 @@ Just like with the other assemblers, I will be updating this page with more info
 Resources for the above steps that may help you:
 
 [https://github.com/ruanjue/wtdbg2](https://github.com/ruanjue/wtdbg2)
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
