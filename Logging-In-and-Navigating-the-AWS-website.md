@@ -1,4 +1,6 @@
-**Logging In and Navigating the AWS website**
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
+## Logging In and Navigating the AWS website
 
 Go to _https://aws.amazon.com/_. In the upper right hand corner there is a large orange button labelled “_Sign In to the Console_.” Sign in with your user credentials. When you log into AWS you will enter the AWS Management Console. 
 
@@ -29,3 +31,5 @@ This is extremely easy to change, just click on the region on the top right and 
 
 
 ***
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
