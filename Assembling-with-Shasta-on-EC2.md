@@ -1,3 +1,5 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
 This page will help you if you would like to run Shasta to assemble a genome in AWS.
 
 **Shasta on Ubuntu 20.04**
@@ -37,3 +39,4 @@ Resources for Shasta:
 
 [https://www.biorxiv.org/content/10.1101/715722v1.full.pdf](https://www.biorxiv.org/content/10.1101/715722v1.full.pdf)
 
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
