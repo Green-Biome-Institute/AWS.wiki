@@ -1,14 +1,13 @@
-**Elastic Cloud Computing (EC2) Instances**
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
+## Elastic Cloud Computing (EC2) Instances
 
 Alright! We’ve made it to the good stuff. Elastic Cloud Computing, or EC2, is the cerebral cortex of our bioinformatics pipeline. EC2 instances are effectively private virtual computers where you can customize your CPU, memory, storage, networking, and security capacity. You can customize these instances yourself or build off of existing instances, called Amazon Machine Images, or AMIs. AMIs are simply instances that have already been set up with an operating system (like Linux) and any software that that AMI would need to host a specific service. For our purposes, I will make these pre-set up instances with the software that we aim to use to do genome assembly. This means all you will have to do is log in, start an instance with the correct size from a pre-made GBI AMI, upload data (and know how to access it), and run the assembly software!
 
 Here, I’ll briefly go over creating EC2 instances, assigning the correct permissions (or checking that a pre-made instance already has them), connecting to the instance, uploading software to the instance (if needed), running software on an instance, interfacing with data stored in S3, and downloading the results to your local computer/data storage location afterwards.
 
 
-***
-
-
-_Creating new EC2 instances_
+## Creating new EC2 instances
 
 Sign into the AWS website using your IAM role and search EC2 in the search bar at the top of the page. An option for EC2 with the description “Virtual Servers in the Cloud” will pop up, click on that and it will take you to the EC2 dashboard. This is where you can find all the information about instances that are running on the GBI AWS account. Even though there are pre-made AMIs for you, there are still steps you have to take to build an instance from one of them, which is why I am giving the full description of how to start a new one.
 
@@ -29,18 +28,13 @@ Sign into the AWS website using your IAM role and search EC2 in the search bar a
 10. Your instance will now start up and you can go back to the EC2 Instances dashboard to check its status. It may take a few minutes to load. 
 
 
-***
 
-
-_To create an EC2 Instance from an existing AMI_
+## To create an EC2 Instance from an existing AMI
 
 One step 3 above for creating a new instance, simply select “My AMIs” on the left sidebar. Then choose the correct pre-made AMI with the assembly or QC software you need. From here, follow the instructions as above. Now when you launch the instance, it will have all the software already uploaded. To find the specific AMI ID for any of our pre-made AMIs go to the software's respective page on this wiki.
 
 
-***
-
-
-_Connecting to an instance_
+## Connecting to an instance
 
 Let’s SSH connect to your EC2 instance to do computing! 
 
@@ -78,8 +72,7 @@ For an Ubuntu AMI, the user name is `ubuntu.`
 from [https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#TroubleshootingInstancesConnectingMindTerm](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/TroubleshootingInstancesConnecting.html#TroubleshootingInstancesConnectingMindTerm)
 
 
-***
-
+## SCP
 
 _For copying data from your computer to the EC2 instance or vice versa, you can use the `scp` command._
 
@@ -90,10 +83,7 @@ for example, copying the text file `sequencing_data_XY.txt` from the `desktop` o
 `scp -i /Users/flintmitchell/Desktop/AWS/keypairs/flints-keypair.pem /Users/flintmitchell/Desktop/sequencing_data_XY.txt ubuntu@ec2-54-67-42-117.us-west-1.compute.amazonaws.com:~/`
 
 
-***
-
-
-_EBS storage help_
+## EBS storage help
 
 If you didn't add enough EBS storage to an instance, you can modify it by following these instructions:
 [https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/requesting-ebs-volume-modifications.html](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/requesting-ebs-volume-modifications.html)
@@ -125,3 +115,6 @@ https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html
 https://docs.aws.amazon.com/cli/latest/userguide/cli-services-s3-commands.html
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connection-prereqs.html
 https://dearsikandarkhan.medium.com/files-copying-between-aws-ec2-and-local-d07ed205eefa
+
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
