@@ -1,12 +1,12 @@
-**Data Storage with S3**
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
+## Data Storage with S3
 
 As its title suggests, Amazon Simple Storage Service (S3) is a straightforward, robust utility for storing and retrieving data in the cloud. The basic building block of S3 is called an S3 bucket, which are the containers where we store information. You can create “prefixes” within buckets, which are like folders and used for organization. Finally, when you store a file in the cloud, maybe a fastq or fast5 file, it is called an "object." There should be no issue with file size as objects in S3 buckets can be up to 5 TB. However, like with computing power, every bit of storage used must be paid for so it is best to only have data in the cloud when it is being used.
 
 There are two main methods for creating buckets, uploading data into them, and deleting them. First is from the AWS online interface and the second is from the command line.
 
-***
-
-_Creating a bucket from the AWS online interface_
+## Creating a bucket from the AWS online interface_]
 
 1. Type S3 in the search bar and navigate to the S3 dashboard, which should list all the S3 buckets in the account that you have permission to see. 
 2. Click the orange button that says “_Create bucket._” You should see the Create bucket interface now. 
@@ -29,10 +29,7 @@ Lastly, to delete a bucket, go to the main S3 dashboard where all the buckets ar
 That’s it!
 
 
-***
-
-
-_Interacting with S3 using the command line_
+ ## Interacting with S3 using the command line
 
 In order to interface from the command line, you will have to be logged into an AWS EC2 instance with read/write access to S3 via ssh or AWS Instance connect (as described here). 
 
@@ -85,7 +82,7 @@ In order to copy multiple files with similar names you can use wild cards and do
 ***
 
 
-More information:
+### More information:
 
 https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html
 
@@ -94,3 +91,5 @@ https://docs.aws.amazon.com/cli/latest/userguide/cli-services-s3-commands.html
 https://www.sqlshack.com/learn-aws-cli-interact-with-aws-s3-buckets-using-aws-cli/
 
 https://www.youtube.com/watch?v=NHAuCWIHevk
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
