@@ -1,5 +1,7 @@
 [Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
 
+[Documentation for the AWS GBI AMI](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-GBI-AMI-Documentation)
+
 ## Here is a list of resources that I've found useful or relevant for genome assembly tools and plant genetics:
 
 This has a good collection of many free and open source softwares related to genome assembly:
