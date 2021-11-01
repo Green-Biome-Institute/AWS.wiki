@@ -27,10 +27,12 @@ $PICTURE OF THIS OUTPUT
 **Software Example of Use:**
 
 Example command from the manual to count k-mers:
+
 `jellyfish count -m 22 -o output -c 3 -s 10000000 -t 32 input.fasta`
+
 Description of the above command:
-“This will count the the 22-mers in input.fasta with 32 threads. The counter field in the hash uses only 3 bits and the hash has at least 10 million entries.
-The output files will be named output 0, output 1, etc. (the prefix is specified with the -o switch). If the hash is large enough (has specified by the -s switch) to fit all the k-mers, there will be only one output file named output 0. If the hash filled up before all the mers were read, the hash is dumped to disk, zeroed out and reading in mers resumes. Multiple intermediary files will be present on the disks, named output 0, output 1, etc”
+  “This will count the the 22-mers in input.fasta with 32 threads. The counter field in the hash uses only 3 bits and the hash has at least 10 million entries.
+  The output files will be named output 0, output 1, etc. (the prefix is specified with the -o switch). If the hash is large enough (has specified by the -s switch) to fit all the k-mers, there will be only one output file named output 0. If the hash filled up before all the mers were read, the hash is dumped to disk, zeroed out and reading in mers resumes. Multiple intermediary files will be present on the disks, named output 0, output 1, etc”
 
 **Description of Software:**
 
@@ -40,7 +42,7 @@ From the README:
 `jellyfish count`
 Or 
 `jellyfish merge`
-A helpful manual for jellyfish, which includes information on how to execute the command, relevant and required options, and recommendations for use can be found at:
+  A helpful manual for jellyfish, which includes information on how to execute the command, relevant and required options, and recommendations for use can be found at:
 [https://www.cbcb.umd.edu/software/jellyfish/jellyfish-manual-1.1.pdf](https://www.cbcb.umd.edu/software/jellyfish/jellyfish-manual-1.1.pdf)
 
 
