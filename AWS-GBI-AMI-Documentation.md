@@ -91,7 +91,8 @@ https://github.com/FelixKrueger/TrimGalore/blob/master/Docs/Trim_Galore_User_Gui
 Date: 11.01.2021
 
 **Verification of installation:**
-For the time being, I did not link these commands into the PATH of this instance because there are quite a few of them. 
+
+For the time being,I only linked `blastn` and `blastp` into the PATH of this instance, but not the rest (because there are quite a few of them). 
 
 In order to use the BLAST commands, simple go into the bin folder using this command from the directory this readme is in:
 
