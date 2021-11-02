@@ -117,6 +117,9 @@ Download the linux executable from the BLAST FTP database:
 ```
 (base) ubuntu@ip-172-31-52-167:~/GBI-software/BLAST$ wget https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/ncbi-blast-2.12.0+-x64-linux.tar.gz
 (base) ubuntu@ip-172-31-52-167:~/GBI-software/BLAST$ tar -zxvf ncbi-blast-2.12.0+-x64-linux.tar.gz 
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/BLAST/ncbi-blast-2.12.0+/bin$ sudo ln -s "$(pwd)/blastn" ~/../../usr/local/bin/blastn
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/BLAST/ncbi-blast-2.12.0+/bin$ sudo ln -s "$(pwd)/blastp" ~/../../usr/local/bin/blastp
+
 ```
 
 **Software Example of Use:**
