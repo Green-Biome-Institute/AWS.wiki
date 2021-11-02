@@ -50,17 +50,21 @@ Or
 ### TrimGalore
 Date: 11.01.2021
 
-**Verification of installation:**
+Location of installation:
+```
+(base) ubuntu@ip-172-31-52-167:~$ which trim_galore 
+/usr/local/bin/trim_galore
+```
+Version of the software on the AMI and date installed:
+```
+(base) ubuntu@ip-172-31-52-167:~$ trim_galore --version
 
-PATH of the software on the AMI:
-$PATH
+                        Quality-/Adapter-/RRBS-/Speciality-Trimming
+                                [powered by Cutadapt]
+                                  version 0.6.6
 
-**Version of the software on the AMI and date installed:**
-
-software-name --version
-$OUTPUT
-$PICTURE OF THIS OUTPUT
-
+                               Last update: 11 05 2020
+```
 **Process for Installation:**
 ```
 (base) ubuntu@ip-172-31-52-167:~/GBI-software$ curl -fsSL https://github.com/FelixKrueger/TrimGalore/archive/0.6.6.tar.gz -o trim_galore.tar.gz
