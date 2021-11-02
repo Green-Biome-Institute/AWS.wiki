@@ -85,3 +85,49 @@ From the README:
 The command takes in fastq files. The README has a brief introduction to the software, but a more helpful documentation of it can be found in the user guide. To find information on how to to use the trim_galore command and command options that you can use with it, look at the user guide here:
 https://github.com/FelixKrueger/TrimGalore/blob/master/Docs/Trim_Galore_User_Guide.md
 
+
+
+### BLAST
+Date: 11.01.2021
+
+**Verification of installation:**
+PATH of the software on the AMI:
+$PATH
+
+**Version of the software on the AMI and date installed:**
+software-name --version
+$OUTPUT
+$PICTURE OF THIS OUTPUT
+
+**Process for Installation:**
+Blast software and executables:
+[https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download](https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
+
+Download the linux executable from the BLAST FTP database:
+[https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/BLAST$ wget https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/ncbi-blast-2.12.0+-x64-linux.tar.gz
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/BLAST$ tar -zxvf ncbi-blast-2.12.0+-x64-linux.tar.gz 
+```
+
+**Software Example of Use:**
+There are two main functions within BLAST: `blastp` and `blastn`. These are for protein and nucleotide sequences, respectively. For the `blastn` command, there are sub-functions:
+* `blastn` : Traditional BLASTN requiring an exact match of 11
+* `blastn-short` : BLASTN program optimized for sequences shorter than 50 bases
+* `megablast` : Traditional megablast used to find very similar (e.g., intraspecies or closely related species) sequences
+* `dc-megablast` : Discontiguous megablast used to find more distant (e.g., interspecies) sequences
+
+The basic `blastn` command syntax is:
+
+`blastn -query fasta.file -db database_name `
+
+However there are lots of options that are useful like `-out` for outputting the results to a file. For a full list, check out the manual linked below.
+
+**Description of Software:**
+
+BLAST web application: [https://blast.ncbi.nlm.nih.gov/Blast.cgi.](https://blast.ncbi.nlm.nih.gov/Blast.cgi.) 
+
+  BLAST stands for Basic Local Alignment Search tool. From the above website: “BLAST finds regions of similarity between biological sequences. The program compares nucleotide or protein sequences to sequence databases and calculates the statistical significance.” This is usually done to try and ascertain important functional or evolutionary information about a nucleotide or protein sequence. 
+
+  This is probably one of the most documented bioinformatics search tools available. To find out information regarding using the command line BLAST tool, check out the manual here: https://www.ncbi.nlm.nih.gov/books/NBK279690/. 
+
