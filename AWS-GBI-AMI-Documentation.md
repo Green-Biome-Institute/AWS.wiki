@@ -147,3 +147,101 @@ BLAST web application: [https://blast.ncbi.nlm.nih.gov/Blast.cgi.](https://blast
 
   This is probably one of the most documented bioinformatics search tools available. To find out information regarding using the command line BLAST tool, check out the manual here: https://www.ncbi.nlm.nih.gov/books/NBK279690/. 
 
+### Momi and Dadi
+
+**Date:**
+11.02.2021
+
+**Verification of installation:**
+```
+>>> momi.__file__
+'/home/ubuntu/dependency-software/miniconda3/envs/momi-env/lib/python3.7/site-packages/momi/__init__.py'
+```
+
+**Version of the software on the AMI and date installed:**
+```
+3.7/site-packages/momi-2.1.18-py3.7.egg-info$ cat PKG-INFO 
+Metadata-Version: 1.2
+Name: momi
+Version: 2.1.18
+Summary: MOran Model for Inference
+Home-page: https://github.com/jackkamm/momi2
+Author: Jack Kamm, Jonathan Terhorst, Richard Durbin, Yun S. Song
+Author-email: jkamm@stat.berkeley.edu, terhorst@stat.berkeley.edu, yss@eecs.berkeley.edu
+License: UNKNOWN
+Description: UNKNOWN
+Keywords: population genetics,statistics,site frequency spectrum,coalescent
+Platform: UNKNOWN
+Requires-Python: >=3.5
+```
+
+**Process for Installation:**
+
+Create conda env with python 3.7
+
+Install momi
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/momi$ conda create -n momi-env python=3.7
+(momi-env) ubuntu@ip-172-31-52-167:~/GBI-software/momi$ conda install momi -c conda-forge -c bioconda -c jackkamm
+```
+
+Install dadi:
+```
+(momi-env) ubuntu@ip-172-31-52-167:~$ conda install -c conda-forge nlopt
+(momi-env) ubuntu@ip-172-31-52-167:~/GBI-software/momi$ conda install -c conda-forge dadi
+```
+
+For momi, it appears to not be working with python 3.9, so I created a conda environment with python 3.7 and installed it within that env. Therefore in order to use momi (and I will put dadi in here because it is written by the same authors), you will need to enter the command:
+
+`(momi-env) ubuntu@ip-172-31-52-167:~/GBI-software/momi$ conda activate momi-env`
+
+And then once you are done, you will exit the environment with python 3.7 using the command:
+
+`(momi-env) ubuntu@ip-172-31-52-167:~/GBI-software/momi$ conda deactivate`
+
+**Software Example of Use:**
+
+In order to use momi, either create a python program and import momi, or enter the python shell, import momi into that shell, and then do your work within that shell as shown below (the last command calling the DemographicModel function of momi is from the manual linked to below):
+```
+$ python
+Python 3.7.11 (default, Jul 27 2021, 14:32:16) 
+[GCC 7.5.0] :: Anaconda, Inc. on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import momi
+>>> model = momi.DemographicModel(N_e=1.2e4, gen_time=29,
+                              muts_per_gen=1.25e-8)
+```
+
+Dadi example from manual importing an array of data
+```
+$ python
+Python 3.7.11 (default, Jul 27 2021, 14:32:16) 
+[GCC 7.5.0] :: Anaconda, Inc. on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import dadi
+>>> fs = dadi.Spectrum([0, 100, 20, 10, 1, 0])
+```
+**Description of Software:**
+Momi:
+
+From the README, “momi (MOran Models for Inference) is a Python package that computes the expected sample frequency spectrum (SFS), a statistic commonly used in population genetics, and uses it to fit demographic history." The main resources for this software are:
+
+The github: https://github.com/popgenmethods/momi2
+
+The documentation pages / tutorial : https://momi2.readthedocs.io/en/latest/introduction.html
+
+Dadi:
+
+From the README, “dadi is a powerful software tool for simulating the joint frequency spectrum (FS) of genetic variation among multiple populations and employing the FS for population-genetic inference. An important aspect of dadi is its flexibility, particularly in model specification, but with that flexibility comes some complexity. The main resources for this software are:
+
+The docs: https://dadi.readthedocs.io/en/latest/
+
+The bitbucket repo: https://bitbucket.org/gutenkunstlab/dadi/src/master/
+
+Both of these softwares are written nd intended to be worked with using Python. This means you must either write a python script that includes them OR you can work with them from the Python shell. To do this, enter the command `python` which will take you to the python shell (in the case of the `momi-env` I created and installed momi and dadi onto, this python shell is running python 3.7). From here you can import momi and dadi using:
+
+`>>> import momi, dadi`
+
+With them imported, you can call the functions within the two programs. Read the dadi docs (link above) to become more familiar with how to enter these commands into the python shell.
+
+
