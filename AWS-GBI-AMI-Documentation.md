@@ -8,21 +8,21 @@ This page will include the documentation I am recording as I install softwares o
 ### Jellyfish
 Date: 11.01.2021
 
-**Verification of installation:**
+**Location of installation:**
 
-PATH of the software on the AMI:
-$PATH
+/usr/bin/jellyfish
 
 **Version of the software on the AMI and date installed:**
-
-$DATE
-software-name --version
-$OUTPUT
-$PICTURE OF THIS OUTPUT
+```
+(base) ubuntu@ip-172-31-52-167:~$ jellyfish --version
+jellyfish 2.3.0
+```
 
 **Process for Installation:**
-
-[Copy the command information from the notes I took for each software]
+```
+sudo apt update
+sudo apt install jellyfish
+```
 
 **Software Example of Use:**
 
