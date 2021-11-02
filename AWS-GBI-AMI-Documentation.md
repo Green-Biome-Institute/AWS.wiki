@@ -78,7 +78,7 @@ Version of the software on the AMI and date installed:
 **Software Example of Use:**
 
 Basic command usage:
-trim_galore [options] <filename(s)>
+`trim_galore [options] <filename(s)>`
 
 There are a lot of options for this software because of the scope of things that it can do. For a full list, check out the user guide link below.
 
