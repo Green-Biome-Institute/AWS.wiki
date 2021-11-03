@@ -8,6 +8,15 @@ I would recommend using the `search` function of your browser to search for a so
 
 The date associated with these pages is simply the day that I put it onto the AMI, not necessarily the day that I installed the software or wrote any of this information. It is more of a placed holder for if someone else edits or adds to these files, there is a place for them log the timeframe they do so.
 
+The general layout for these README's are:
+- Software name
+- Date README uploaded
+- Location of the software on the AMI
+- Version of the software on the AMI
+- Links to / the method I used for installing the software (so you can reproduce it if needed)
+- Examples of the software (basic syntax of how to use the command sometimes with example commands I found in the documentation)
+- Brief description of the software and links to it's documentation, github, papers, or anything else I found relevant
+
 ## The Softwares
 
 ***
