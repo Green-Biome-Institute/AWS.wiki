@@ -656,3 +656,64 @@ The software appears to be well supported, with its last release in March of 202
 
 ***
 ***
+
+### Picard
+**Date:** 11.03.2021
+
+**Verification of installation:**
+
+The software itself is installed at `/home/ubuntu/GBI-software/Picard/picard/build/libs/picard.jar`
+
+I created an environment variable `$PICARD`, that is linked to this .jar file.
+
+**Version of the software on the AMI:**
+
+Version 2.26.4, released October 26, 2021
+
+Process for Installation:
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Picard$ git clone https://github.com/broadinstitute/picard.git
+Cloning into 'picard'...
+remote: Enumerating objects: 167266, done.
+remote: Counting objects: 100% (7305/7305), done.
+remote: Compressing objects: 100% (1505/1505), done.
+remote: Total 167266 (delta 6091), reused 6635 (delta 5623), pack-reused 159961
+Receiving objects: 100% (167266/167266), 205.56 MiB | 28.65 MiB/s, done.
+Resolving deltas: 100% (136390/136390), done.
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Picard$ ls
+GBI-README-Picard  picard
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Picard$ cd picard/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Picard/picard$ ./gradlew shadowJar
+```
+
+Then, to create the environment variable, I added the following line into the .bashrc file in the home directory:
+```
+PICARD=/home/ubuntu/GBI-software/Picard/picard/build/libs/picard.jar
+```
+Software Example of Use:
+In order to use the command, you can either go into the picard folder itself and then use:
+
+`java -jar build/libs/picard.jar [options]`
+
+Or you can use the environment variable I created:
+
+`java -jar $PICARD [options]`
+
+For example to get further information / help about the software, use the -h command:
+
+`java -jar $PICARD -h`
+
+Description of Software:
+
+This software is created by the Broad Institute and is actively being updated. There have been new releases every couple weeks for the past couple months. Therefore when you use this if there are any errors, it would be wise to either rebuild it (delete the `picard` folder within `GBI-software/Picard`, and rebuild using the commands in the installation procedure above (you won’t have to recreate the $PICARD env. variable, it should remain the same).
+
+Picard is described in the Github as:
+“A set of command line tools (in Java) for manipulating high-throughput sequencing (HTS) data and formats such as SAM/BAM/CRAM and VCF.”
+
+In order to see the full list of tools possible, either look at the help documentation (using the `-h` option shown in examples above) or check out the information at their website here:
+[https://broadinstitute.github.io/picard/](https://broadinstitute.github.io/picard/)
+
+In order to update to the most recent release, go to the Github repository here: [https://github.com/broadinstitute/picard](https://github.com/broadinstitute/picard)
+
+***
+***
