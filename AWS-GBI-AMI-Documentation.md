@@ -721,3 +721,54 @@ In order to update to the most recent release, go to the Github repository here:
 
 ***
 ***
+
+### HTSeq
+**Date:** 11.03.2021
+
+**Verification of installation:**
+
+```
+>>> HTSeq.__file__
+'/home/ubuntu/dependency-software/miniconda3/lib/python3.9/site-packages/HTSeq/__init__.py'
+```
+**Version of the software on the AMI:**
+
+```
+(base) ubuntu@ip-172-31-52-167:~/dependency-software/miniconda3/lib/python3.9/site-packages/HTSeq$ cat _version.py 
+__version__ = "0.13.5"
+
+```
+
+**Process for Installation:**
+
+`$ pip install HTSeq`
+
+Software Example of Use:
+HTSeq is a python package. Therefore in order to use it you can either:
+
+Write a python script that imports `HTSeq` and implements some of it’s functions
+or
+Use it in the Python shell by entering the `Python` command in the CLI and then importing HTSeq using “import HTSeq”. Then, within this Python shell you will have access to the HTSeq functions that are found in the user guide linked below!
+
+Example of reading in a file into the Python shell from [https://htseq.readthedocs.io/en/master/tour.html](https://htseq.readthedocs.io/en/master/tour.html):
+```
+(base) ubuntu@ip-172-31-52-167:~$ python
+Python 3.9.5 (default, Jun  4 2021, 12:28:51) 
+[GCC 7.5.0] :: Anaconda, Inc. on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import HTSeq
+>>> fastq_file = HTSeq.FastqReader("yeast_RNASeq_excerpt_sequence.txt", "solexa")
+>>> fastq_file
+<FastqReader object, connected to file name 'yeast_RNASeq_excerpt_sequence.txt'>
+```
+
+Description of Software:
+According to the docs:
+“HTSeq is a Python package for high-throughput sequencing assays.”
+
+This software is well documented, in order to find out more, there is a helpful `Overview` here: [https://htseq.readthedocs.io/en/master/overview.html](https://htseq.readthedocs.io/en/master/overview.html)
+
+On that link, there are tutorials and links to documentation regarding the functions within the software.
+
+***
+***
