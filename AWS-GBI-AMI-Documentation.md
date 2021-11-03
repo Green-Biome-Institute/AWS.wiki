@@ -508,3 +508,43 @@ And a Github page here: [https://github.com/marcelm/cutadapt/](https://github.co
 
 It appears to be continuously updated by the authors as the last update was in March of 2021.
 
+***
+***
+
+### CAP3
+**Date:** 11.03.2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which cap3
+/home/ubuntu/dependency-software/miniconda3/bin/cap3
+```
+**Version of the software on the AMI:**
+```
+VersionDate: 02/10/15
+```
+**Process for Installation:**
+
+[https://bioconda.github.io/recipes/cap3/README.html](https://bioconda.github.io/recipes/cap3/README.html)
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/CAP3$ conda install cap3
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/CAP3$ conda update cap3
+```
+**Software Example of Use:**
+
+From docs:
+Basic command syntax:
+`cap3 File_of_reads [options]`
+
+**Description of Software:**
+
+This appears to be the first/main paper associated with the software: [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC310812/pdf/x5.pdf](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC310812/pdf/x5.pdf)
+
+A helpful documentation page was adapted on the LSU website: [http://www.hpc.lsu.edu/docs/compbio/cap3.php](http://www.hpc.lsu.edu/docs/compbio/cap3.php)
+
+It takes in FASTA files and outputs the assembly in what they call “ace” format, which is `.ace`. It also outputs consensus sequences in the file `.contigs` and a report in the file `.results`.
+
+The last update to the software was 2015, so it’s not currently being monitored or updated.
+
+***
+***
