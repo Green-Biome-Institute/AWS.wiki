@@ -1,3 +1,5 @@
+[Back to Links to relevant softwares, papers, and resources](https://github.com/Green-Biome-Institute/AWS/wiki/Links-to-relevant-softwares,-papers,-and-resources)
+
 ## What is this page?
 
 This page will include the documentation I am recording as I install softwares onto the AMI. It includes the date I verified the successful installation of the software, the version of the software installed, the process for installation (this will be a copy of the commands I entered to install the software and either simulink it to usr/lib add it to the PATH if necessary), example of the software use (this will be either the generic command syntax or an example command, some of which are copied from the user guides or manuals), and a brief description of the software, including links to manuals, Githubs, or other relevant repositories.
@@ -1001,6 +1003,51 @@ Github: [https://github.com/samtools/samtools](https://github.com/samtools/samto
 Documentations page: [http://www.htslib.org/doc/](http://www.htslib.org/doc/)
 
 Or by looking at the man page : `man samtools`.
+
+***
+***
+
+### Trinity
+**Date:** 11.03.2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which Trinity 
+/usr/local/bin/Trinity
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ Trinity --version
+Trinity version: Trinity-v2.13.1
+```
+**Process for Installation:**
+
+Download the most recent release from: [https://github.com/trinityrnaseq/trinityrnaseq/releases](https://github.com/trinityrnaseq/trinityrnaseq/releases)
+```
+$ git clone https://github.com/trinityrnaseq/trinityrnaseq.git
+Enter into the cloned trinity repository on the EC2 instance
+$ make
+```
+**Software Example of Use:**
+
+For more information on Trinity, use the help command:
+```
+(base) ubuntu@ip-172-31-52-167:~$ Trinity --help
+```
+Example from the github:
+
+“Assemble RNA-Seq data like so:”
+```
+Trinity --seqType fq --left reads_1.fq --right reads_2.fq --CPU 6 --max_memory 20G
+```
+The resulting assembly files will be in 'trinity_out_dir/`.
+
+Description of Software:
+
+From the github:
+“Trinity, developed at the Broad Institute and the Hebrew University of Jerusalem, represents a novel method for the efficient and robust de novo reconstruction of transcriptomes from RNA-seq data. Trinity combines three independent software modules: Inchworm, Chrysalis, and Butterfly, applied sequentially to process large volumes of RNA-seq reads. Trinity partitions the sequence data into many individual de Bruijn graphs, each representing the transcriptional complexity at a given gene or locus, and then processes each graph independently to extract full-length splicing isoforms and to tease apart transcripts derived from paralogous genes.”
+
+You can find out more about the software at the github: [https://github.com/trinityrnaseq/trinityrnaseq/wiki](https://github.com/trinityrnaseq/trinityrnaseq/wiki)
 
 ***
 ***
