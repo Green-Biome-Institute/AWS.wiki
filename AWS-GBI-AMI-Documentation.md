@@ -624,7 +624,7 @@ b. Install the key: copy key "gm_key" into users home directory as:
 
 ProtHint is installed in the `dependency-software/ProtHint` directory, but is symlinked into `usr/local/bin` so it is accessible anywhere on the CLI.
 
-Software Example of Use:
+**Software Example of Use:**
 
 Basic Command Syntax:
 `braker.pl [OPTIONS] --genome=genome.fa {--bam=rnaseq.bam | --prot_seq=prot.fa}`
