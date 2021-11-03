@@ -548,3 +548,50 @@ The last update to the software was 2015, so it’s not currently being monitore
 
 ***
 ***
+
+### BWA
+**Date:** 11.03.2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which bwa
+/home/ubuntu/dependency-software/miniconda3/bin/bwa
+```
+**Version of the software on the AMI:**
+```
+Version: 0.7.17-r1188
+```
+**Process for Installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ mkdir BWA
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ cd BWA
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/BWA$ git clone https://github.com/lh3/bwa.git
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/BWA$ cd bwa/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/BWA/bwa$ make
+```
+Software Example of Use:
+
+Basic command syntax:
+Usage:   `./bwa <command> [options]`
+
+Example from the Github:
+```
+./bwa index ref.fa
+./bwa mem ref.fa read-se.fq.gz | gzip -3 > aln-se.sam.gz
+./bwa mem ref.fa read1.fq read2.fq | gzip -3 > aln-pe.sam.gz
+````
+
+Description of Software:
+
+Github can be found here: [https://github.com/lh3/bwa](https://github.com/lh3/bwa)
+
+From the docs:
+“BWA is a software package for mapping DNA sequences against a large reference genome, such as the human genome. It consists of three algorithms: BWA-backtrack, BWA-SW and BWA-MEM. The first algorithm is designed for Illumina sequence reads up to 100bp, while the rest two for longer sequences ranged from 70bp to a few megabases. BWA-MEM and BWA-SW share similar features such as the support of long reads and chimeric alignment, but BWA-MEM, which is the latest, is generally recommended as it is faster and more accurate. BWA-MEM also has better performance than BWA-backtrack for 70-100bp Illumina reads.”
+
+This note seems important to read before using BWA:
+“Note: To use BWA, you need to first index the genome with `bwa index'. There are three alignment algorithms in BWA: `mem', `bwasw', and `aln/samse/sampe'. If you are not sure which to use, try `bwa mem' first. Please `man ./bwa.1' for the manual.“
+
+The last release was in 2017, however issues are still actively being opened and resolved, so there is a community still supporting this software.
+
+***
+***
