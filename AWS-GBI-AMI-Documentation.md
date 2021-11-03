@@ -2,6 +2,10 @@
 
 This page will include the documentation I am recording as I install softwares onto the AMI. It includes the date I verified the successful installation of the software, the version of the software installed, the process for installation (this will be a copy of the commands I entered to install the software and either simulink it to usr/lib add it to the PATH if necessary), example of the software use (this will be either the generic command syntax or an example command, some of which are copied from the user guides or manuals), and a brief description of the software, including links to manuals, Githubs, or other relevant repositories.
 
+You can find this same information on the AMI itself, within the software's subdirectory of `GBI-software`. For example, the subdirectory `Picard` holds both the software I downloaded and installed from Picard's Github repo, but also a README file named `GBI-README-PICARD`. Within this file is a copy of its brief documentation that is on this wiki page you're currently reading. Each software has its own readme file with that syntax: `GBI-README-[SOFTWARE_NAME]`.
+
+I would recommend using the `search` function of your browser to search for a software you are interested in because this page is quite long.
+
 
 ## The Softwares
 
