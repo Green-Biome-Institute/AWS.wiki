@@ -244,4 +244,74 @@ Both of these softwares are written nd intended to be worked with using Python. 
 
 With them imported, you can call the functions within the two programs. Read the dadi docs (link above) to become more familiar with how to enter these commands into the python shell.
 
+### Plink
+**Date:** 11.02.2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which plink
+/usr/local/bin/plink
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ plink --version --noweb
+
+@----------------------------------------------------------@
+|        PLINK!       |     v1.07      |   10/Aug/2009     |
+|----------------------------------------------------------|
+|  (C) 2009 Shaun Purcell, GNU General Public License, v2  |
+|----------------------------------------------------------|
+|  For documentation, citation & bug-report instructions:  |
+|        http://pngu.mgh.harvard.edu/purcell/plink/        |
+@----------------------------------------------------------@
+```
+**Process for Installation:**
+
+repo:
+[https://zzz.bwh.harvard.edu/plink/download.shtml](https://zzz.bwh.harvard.edu/plink/download.shtml)
+Install:
+
+Download plink-1.07-x86_64.zip from above website
+Scp onto ec2
+```
+Flints-MacBook-Pro:Desktop flintmitchell$ scp -i ~/Desktop/GBI/AWS/AWS_keypairs/r5large-gbi-keypair.pem plink-1.07-x86_64.zip ubuntu@ec2-34-222-181-231.us-west-2.compute.amazonaws.com:/home/ubuntu/GBI-software/Plink/
+```
+then on the EC2 instance:
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ mkdir Plink
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ cd Plink/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Plink$ unzip plink-1.07-x86_64.zip 
+```
+**Software Example of Use:**
+
+USAGE: Type `plink` or `./plink` from the command line followed by the
+options of choice (see documentation)
+
+EXAMPLE DATA: Two example files test.ped and test.map are included in
+the distribution; for example, once PLINK is installed try running:
+```
+     plink --file test
+
+     plink --file test --freq
+
+     plink --file test --assoc
+
+     plink --file test --make-bed
+
+     plink --bfile test --assoc
+```
+
+**Description of Software:**
+
+From the plink documentation:
+“PLINK is a free, open-source whole genome association analysis toolset, designed to perform a range of basic, large-scale analyses in a computationally efficient manner.
+
+The focus of PLINK is purely on analysis of genotype/phenotype data, so there is no support for steps prior to this (e.g. study design and planning, generating genotype or CNV calls from raw data). Through integration with gPLINK and Haploview, there is some support for the subsequent visualization, annotation and storage of results.”
+
+The last release was in October of 2009 so it doesn’t appear to be updated anymore (for a while). However the documentation online is thorough. You can find that here:
+
+[https://zzz.bwh.harvard.edu/plink/index.shtml](https://zzz.bwh.harvard.edu/plink/index.shtml)
+
+
+
 
