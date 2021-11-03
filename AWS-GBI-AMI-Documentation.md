@@ -777,3 +777,49 @@ On that link, there are tutorials and links to documentation regarding the funct
 
 ***
 ***
+
+### Bedtools
+**Date:** 11.03.2021
+
+**Verification of installation:**
+
+```
+(base) ubuntu@ip-172-31-52-167:~$ which bedtools
+/home/ubuntu/dependency-software/miniconda3/bin/bedtools
+```
+**Version of the software on the AMI:**
+
+```
+(base) ubuntu@ip-172-31-52-167:~$ bedtools --version
+bedtools v2.30.0
+```
+**Process for Installation:**
+
+Install:
+[https://bedtools.readthedocs.io/en/latest/content/installation.html](https://bedtools.readthedocs.io/en/latest/content/installation.html)
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ mkdir bedtools
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ cd bedtools/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/bedtools$ wget https://github.com/arq5x/bedtools2/releases/download/v2.30.0/bedtools.static.binary
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/bedtools$ mv bedtools.static.binary bedtools
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/bedtools$ chmod a+x bedtools
+```
+
+**Software Example of Use:**
+
+Basic command syntax:
+`bedtools <subcommand> [options]`
+
+In order to get more information about any of bedtools commonly used functions, use the `-h` option like: `$ bedtools intersect -h` Or `$ bedtools merge -h`
+
+**Description of Software:**
+
+From the github:
+“Collectively, the bedtools utilities are a swiss-army knife of tools for a wide-range of genomics analysis tasks. The most widely-used tools enable genome arithmetic: that is, set theory on the genome. For example, bedtools allows one to intersect, merge, count, complement, and shuffle genomic intervals from multiple files in widely-used genomic file formats such as BAM, BED, GFF/GTF, VCF.”
+
+Github: [https://github.com/arq5x/bedtools2](https://github.com/arq5x/bedtools2)
+
+Documentation pages: [http://bedtools.readthedocs.io/](http://bedtools.readthedocs.io/)
+
+***
+***
