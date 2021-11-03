@@ -95,7 +95,7 @@ There are a lot of options for this software because of the scope of things that
 From the README: 
 “Trim Galore is a Perl wrapper around two tools: Cutadapt and FastQC.” This means that it is a software which contains and builds upon two legacy softwares (which are included on this AWS AMI): Cutadapt and FastQC. TrimGalore is intended to be used for quality control checks and trimming of sequencing data. The Github for TrimGalore can be found here: https://github.com/FelixKrueger/TrimGalore
 The command takes in fastq files. The README has a brief introduction to the software, but a more helpful documentation of it can be found in the user guide. To find information on how to to use the trim_galore command and command options that you can use with it, look at the user guide here:
-https://github.com/FelixKrueger/TrimGalore/blob/master/Docs/Trim_Galore_User_Guide.md
+[https://github.com/FelixKrueger/TrimGalore/blob/master/Docs/Trim_Galore_User_Guide.md](https://github.com/FelixKrueger/TrimGalore/blob/master/Docs/Trim_Galore_User_Guide.md)
 
 
 ***
@@ -106,8 +106,7 @@ https://github.com/FelixKrueger/TrimGalore/blob/master/Docs/Trim_Galore_User_Gui
 ### BLAST
 Date: 11.01.2021
 
-**Verification of installation:**
-
+Verification of installation:
 For the time being,I only linked `blastn` and `blastp` into the PATH of this instance, but not the rest (because there are quite a few of them). 
 
 In order to use the BLAST commands, simple go into the bin folder using this command from the directory this readme is in:
@@ -118,38 +117,38 @@ Then, you can run any of the blast commands, for example blastn:
 
 `$ ./blastn [options]`
 
-**Version of the software on the AMI and date installed:**
-
+Version of the software on the AMI and date installed:
 DESCRIPTION
    Nucleotide-Nucleotide BLAST 2.12.0+
 
-
-**Process for Installation:**
+Process for Installation:
 Blast software and executables:
 [https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download](https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
 
-Download the linux executable from the BLAST FTP database:
-[https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
-```
-(base) ubuntu@ip-172-31-52-167:~/GBI-software/BLAST$ wget https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/ncbi-blast-2.12.0+-x64-linux.tar.gz
-(base) ubuntu@ip-172-31-52-167:~/GBI-software/BLAST$ tar -zxvf ncbi-blast-2.12.0+-x64-linux.tar.gz 
-(base) ubuntu@ip-172-31-52-167:~/GBI-software/BLAST/ncbi-blast-2.12.0+/bin$ sudo ln -s "$(pwd)/blastn" ~/../../usr/local/bin/blastn
-(base) ubuntu@ip-172-31-52-167:~/GBI-software/BLAST/ncbi-blast-2.12.0+/bin$ sudo ln -s "$(pwd)/blastp" ~/../../usr/local/bin/blastp
+I was actually able to download it simply using apt-get:
+$ sudo apt-get install ncbi-blast+
 
-```
-
-**Software Example of Use:**
+Software Example of Use:
+Software Example of Use:
 There are two main functions within BLAST: `blastp` and `blastn`. These are for protein and nucleotide sequences, respectively. For the `blastn` command, there are sub-functions:
-* `blastn` : Traditional BLASTN requiring an exact match of 11
-* `blastn-short` : BLASTN program optimized for sequences shorter than 50 bases
-* `megablast` : Traditional megablast used to find very similar (e.g., intraspecies or closely related species) sequences
-* `dc-megablast` : Discontiguous megablast used to find more distant (e.g., interspecies) sequences
+`blastn` : Traditional BLASTN requiring an exact match of 11
+`blastn-short` : BLASTN program optimized for sequences shorter than 50 bases
+`megablast` : Traditional megablast used to find very similar (e.g., intraspecies or closely related species) sequences
+`dc-megablast` : Discontiguous megablast used to find more distant (e.g., interspecies) sequences
 
 The basic `blastn` command syntax is:
 
-`blastn -query fasta.file -db database_name `
+`blastn -query fasta.file -db database_name 
 
 However there are lots of options that are useful like `-out` for outputting the results to a file. For a full list, check out the manual linked below.
+
+As menitoned above, there are quite a few different commands that come with the NCBI BLAST software. These include:
+blast2sam.pl       blast_report       blastdb_convert    blastdbcheck       blastdbcp          blastp             
+blast_formatter    blastdb_aliastool  blastdb_path       blastdbcmd         blastn             blastx 
+
+the two most relevant (I think) are:
+blastn is for nucleotide sequences
+blastp is for protein sequences
 
 **Description of Software:**
 
