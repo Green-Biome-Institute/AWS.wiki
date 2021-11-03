@@ -5,6 +5,13 @@ This page will include the documentation I am recording as I install softwares o
 
 ## The Softwares
 
+
+
+***
+
+***
+
+
 ### Jellyfish
 Date: 11.01.2021
 
@@ -45,6 +52,10 @@ Or
   A helpful manual for jellyfish, which includes information on how to execute the command, relevant and required options, and recommendations for use can be found at:
 [https://www.cbcb.umd.edu/software/jellyfish/jellyfish-manual-1.1.pdf](https://www.cbcb.umd.edu/software/jellyfish/jellyfish-manual-1.1.pdf)
 
+
+***
+
+***
 
 
 ### TrimGalore
@@ -89,6 +100,10 @@ From the README:
 The command takes in fastq files. The README has a brief introduction to the software, but a more helpful documentation of it can be found in the user guide. To find information on how to to use the trim_galore command and command options that you can use with it, look at the user guide here:
 https://github.com/FelixKrueger/TrimGalore/blob/master/Docs/Trim_Galore_User_Guide.md
 
+
+***
+
+***
 
 
 ### BLAST
@@ -146,6 +161,12 @@ BLAST web application: [https://blast.ncbi.nlm.nih.gov/Blast.cgi.](https://blast
   BLAST stands for Basic Local Alignment Search tool. From the above website: “BLAST finds regions of similarity between biological sequences. The program compares nucleotide or protein sequences to sequence databases and calculates the statistical significance.” This is usually done to try and ascertain important functional or evolutionary information about a nucleotide or protein sequence. 
 
   This is probably one of the most documented bioinformatics search tools available. To find out information regarding using the command line BLAST tool, check out the manual here: https://www.ncbi.nlm.nih.gov/books/NBK279690/. 
+
+
+***
+
+***
+
 
 ### Momi and Dadi
 
@@ -244,6 +265,12 @@ Both of these softwares are written nd intended to be worked with using Python. 
 
 With them imported, you can call the functions within the two programs. Read the dadi docs (link above) to become more familiar with how to enter these commands into the python shell.
 
+
+***
+
+***
+
+
 ### Plink
 **Date:** 11.02.2021
 
@@ -314,5 +341,73 @@ The last release was in October of 2009 so it doesn’t appear to be updated any
 [https://zzz.bwh.harvard.edu/plink/index.shtml](https://zzz.bwh.harvard.edu/plink/index.shtml)
 
 
+***
+
+***
+
+### HISAT2
+**Date:** 11.02.2021
+
+**Verification of installation:**
+
+`/home/ubuntu/GBI-software/HISAT2/hisat2-2.2.1/hisat2-align-s`
+
+**Version of the software on the AMI:**
+
+`version 2.2.1`
+
+**Process for Installation:**
+
+Download the source from:
+[http://daehwankimlab.github.io/hisat2/download/](http://daehwankimlab.github.io/hisat2/download/) Unzip the zip file, then move to your EC2 instance using scp.
+Inside of the unzipped HISAT2 folder use
+`$ make`
+Then 
+`$ make install`
+And then add to PATH using export
+
+**Software Example of Use:**
+
+This software is extremely well documented using the help option:
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ hisat2 --help
+```
+
+The basic command usage is:
+```
+$ hisat2 [options]* -x <ht2-idx> {-1 <m1> -2 <m2> | -U <r> | --sra-acc <SRA accession number>} [-S <sam>]
+
+where:
+  <ht2-idx>  Index filename prefix (minus trailing .X.ht2).
+  <m1>       Files with #1 mates, paired with files in <m2>.
+             Could be gzip'ed (extension: .gz) or bzip2'ed (extension: .bz2).
+  <m2>       Files with #2 mates, paired with files in <m1>.
+             Could be gzip'ed (extension: .gz) or bzip2'ed (extension: .bz2).
+  <r>        Files with unpaired reads.
+             Could be gzip'ed (extension: .gz) or bzip2'ed (extension: .bz2).
+  <SRA accession number>        Comma-separated list of SRA accession numbers, e.g. --sra-acc SRR353653,SRR353654.
+  <sam>      File for SAM output (default: stdout)
+
+  <m1>, <m2>, <r> can be comma-separated lists (no whitespace) and can be
+  specified many times.  E.g. '-U file1.fq,file2.fq -U file3.fq'.
+
+```
+
+There is a good example for how to use the command here:
+[http://daehwankimlab.github.io/hisat2/howto/](http://daehwankimlab.github.io/hisat2/howto/)
+
+**Description of Software:**
+
+From the documentation:
+“HISAT2 is a fast and sensitive alignment program for mapping next-generation sequencing reads (whole-genome, transcriptome, and exome sequencing data) against the general human population (as well as against a single reference genome).” The last release date (which we are using) was on 7/24/2020, so this software is still quite new and was published most recently it looks like by the author in 2019:
+
+Kim, D., Paggi, J.M., Park, C. et al. Graph-based genome alignment and genotyping with HISAT2 and HISAT-genotype. Nat Biotechnol 37, 907–915 (2019). [https://doi.org/10.1038/s41587-019-0201-4](https://doi.org/10.1038/s41587-019-0201-4)
+
+The documentation can be found here: Github: [http://daehwankimlab.github.io/hisat2/manual/](http://daehwankimlab.github.io/hisat2/manual/)
+
+
+***
+
+***
 
 
