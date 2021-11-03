@@ -408,3 +408,61 @@ The documentation can be found here: Github: [http://daehwankimlab.github.io/his
 ***
 
 
+### FastQC
+**Date:** 11.02.2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which fastqc 
+/usr/local/bin/fastqc
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ fastqc --version
+FastQC v0.11.9
+```
+**Process for Installation:**
+
+Instructions can be found here: [https://raw.githubusercontent.com/s-andrews/FastQC/master/INSTALL.txt](https://raw.githubusercontent.com/s-andrews/FastQC/master/INSTALL.txt)
+
+Update java with 
+`sudo apt install default-jre`
+
+Download the most recent release for linux here: [https://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc](https://www.bioinformatics.babraham.ac.uk/projects/download.html#fastqc)
+
+**Software Example of Use:**
+
+I simulinked the FastQC command `fastqc` into usr/local/bin so that it is on the PATH and can be used from anywhere on the instance. You could also use the command from within it’s subdirectory `FastQC` of `GBI-software`.
+
+The software itself actually has a graphical component, however on the EC2 instance we are just working on it from the CLI. The documentation says it has a couple extra command options that are only available via the CLI. The plots are saved as .html files.
+
+The command syntax is as follows:
+
+```
+$ fastqc seqfile1 seqfile2 .. seqfileN
+
+With some optional commands:
+    fastqc [-o output dir] [--(no)extract] [-f fastq|bam|sam] 
+           [-c contaminant file] seqfile1 .. seqfileN
+```
+
+**Description of Software:**
+
+From the Github:
+“FastQC is a program designed to spot potential problems in high throughput sequencing datasets. It runs a set of analyses on one or more raw sequence files in `fastq` or `bam` format and produces a report which summarises the results.”
+
+The most recent update was in 2019. It appears to be continuously monitored, which makes sense considering how commonly used the software is.
+
+This tool is very useful and well documented. You can find plenty of information regarding 
+For information about the software, check out the documentation here: [https://www.bioinformatics.babraham.ac.uk/projects/fastqc/](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
+
+There is actually even a tutorial video for using FastQC! Check that out here: [https://www.youtube.com/watch?v=bz93ReOv87Y](https://www.youtube.com/watch?v=bz93ReOv87Y)
+
+If you have issues, the github may have solutions or similar questions that have been asked. You can find that here: [https://github.com/s-andrews/FastQC/](https://github.com/s-andrews/FastQC/)
+
+
+
+***
+
+
+***
