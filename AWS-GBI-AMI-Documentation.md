@@ -947,6 +947,7 @@ A set of tools written in Perl and C++ for working with VCF files, such as those
 It looks like your best bet for information regarding this tool is the manual page (`man vcftools`)! There is a ton of information there. 
 
 Github: [https://github.com/vcftools/vcftools](https://github.com/vcftools/vcftools)
+
 Website: [https://vcftools.github.io/](https://vcftools.github.io/)
 
 ***
