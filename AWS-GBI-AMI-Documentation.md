@@ -5,12 +5,9 @@ This page will include the documentation I am recording as I install softwares o
 
 ## The Softwares
 
-
-
 ***
 
 ***
-
 
 ### Jellyfish
 Date: 11.01.2021
