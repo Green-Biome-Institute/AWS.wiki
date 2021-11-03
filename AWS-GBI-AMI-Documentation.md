@@ -6,6 +6,7 @@ You can find this same information on the AMI itself, within the software's subd
 
 I would recommend using the `search` function of your browser to search for a software you are interested in because this page is quite long.
 
+The date associated with these pages is simply the day that I put it onto the AMI, not necessarily the day that I installed the software. It is more of a placed holder for if someone else edits or adds to these files, there is a place for them log the timeframe they do so.
 
 ## The Softwares
 
