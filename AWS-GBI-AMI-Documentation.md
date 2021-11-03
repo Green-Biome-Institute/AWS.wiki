@@ -17,7 +17,7 @@ The general layout for these README's are:
 - Examples of the software (basic syntax of how to use the command sometimes with example commands I found in the documentation)
 - Brief description of the software and links to it's documentation, github, papers, or anything else I found relevant
 
-You should always check the `man` page (or `--help` option) and the github or any other linked documentation page for answers regarding these softwares. These README's are really just meant to be a quick look at where to find further information and are in no way meant to be a replacement for what the actual authors have published!
+You should always check the `man` page (or `--help` option) and the github or any other linked documentation page for answers regarding these softwares. These README's are really just meant to a successful installation on this AMI and to be a quick look at where to find further information and are in no way meant to be a replacement for what the actual authors have published!
 
 ## The Softwares
 
