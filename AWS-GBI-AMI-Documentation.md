@@ -594,3 +594,65 @@ The last release was in 2017, however issues are still actively being opened and
 
 ***
 ***
+
+### Braker2
+**Date:** 11.03.2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which braker.pl
+/home/ubuntu/GBI-software/Braker2/BRAKER/scripts//braker.pl
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ braker.pl --version
+braker.pl version 2.1.6
+```
+**Process for Installation:**
+
+The process for installing the dependencies is fairly long but straightforward. There are quite a few associated tools. Follow the installation procedure on the github here: [https://github.com/Gaius-Augustus/BRAKER#installation](https://github.com/Gaius-Augustus/BRAKER#installation)
+
+An important note about GeneMark! GeneMark-EX will only run if a valid key file resides in your home directory. The key file will expire after 200 days, which means that you have to download a new GeneMark-EX release and a new key file after 200 days. The key file is downloaded as gm_key.gz. Instructions for this are in the GeneMark installation file:
+```
+Installation instructions for GeneMark* software
+
+a. Copy the content of distribution to desired location.
+b. Install the key: copy key "gm_key" into users home directory as:
+
+  cp gm_key ~/.gm_key
+```
+
+ProtHint is installed in the `dependency-software/ProtHint` directory, but is symlinked into `usr/local/bin` so it is accessible anywhere on the CLI.
+
+Software Example of Use:
+
+Basic Command Syntax:
+`braker.pl [OPTIONS] --genome=genome.fa {--bam=rnaseq.bam | --prot_seq=prot.fa}`
+
+Examples from docs:
+
+To run with RNA-Seq
+```
+braker.pl [OPTIONS] --genome=genome.fa --species=speciesname \
+    --bam=accepted_hits.bam
+braker.pl [OPTIONS] --genome=genome.fa --species=speciesname \
+    --hints=rnaseq.gff
+```
+To run with protein sequences
+```
+braker.pl [OPTIONS] --genome=genome.fa --species=speciesname \
+    --prot_seq=proteins.fa
+braker.pl [OPTIONS] --genome=genome.fa --species=speciesname \
+    --hints=prothint_augustus.gff
+```
+**Description of Software:**
+
+From the docs:
+“BRAKER2 is an extension of BRAKER1 which allows for fully automated training of the gene prediction tools GeneMark-EX F1 and AUGUSTUS from RNA-Seq and/or protein homology information, and that integrates the extrinsic evidence from RNA-Seq and protein homology information into the prediction and AUGUSTUS.
+
+In contrast to other available methods that rely on protein homology information, BRAKER2 reaches high gene prediction accuracy even in the absence of the annotation of very closely related species and in the absence of RNA-Seq data.”
+
+The software appears to be well supported, with its last release in March of 2021. There is a substantial amount of information about this software, so definitely refer to the documentation on the Github, found here: [https://github.com/Gaius-Augustus/BRAKER#braker](https://github.com/Gaius-Augustus/BRAKER#braker)
+
+***
+***
