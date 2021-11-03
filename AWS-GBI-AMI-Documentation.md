@@ -832,3 +832,67 @@ Documentation pages: [http://bedtools.readthedocs.io/](http://bedtools.readthedo
 
 ***
 ***
+
+### Bamtools
+**Date:** 11.03.2021
+
+**Verification of installation:**
+
+```
+(base) ubuntu@ip-172-31-52-167:~$ which bamtools
+/usr/bin/bamtools
+```
+**Version of the software on the AMI:**
+
+```
+(base) ubuntu@ip-172-31-52-167:~$ bamtools --version
+
+bamtools 2.5.1
+Part of BamTools API and toolkit
+Primary authors: Derek Barnett, Erik Garrison, Michael Stromberg
+(c) 2009-2012 Marth Lab, Biology Dept., Boston College
+```
+
+**Process for Installation:**
+
+BamTools requires CMake (version >= 3.0)
+
+BamTools also makes use of JsonCpp for certain serialization tasks:
+```
+(base) ubuntu@ip-172-31-52-167:~/dependency-software$ git clone https://github.com/Microsoft/vcpkg.git
+(base) ubuntu@ip-172-31-52-167:~/dependency-software$ cd vcpkg/
+(base) ubuntu@ip-172-31-52-167:~/dependency-software/vcpkg$ ./bootstrap-vcpkg.sh 
+(base) ubuntu@ip-172-31-52-167:~/dependency-software/vcpkg$ sudo ./vcpkg integrate install
+(base) ubuntu@ip-172-31-52-167:~/dependency-software/vcpkg$ sudo ./vcpkg install jsoncpp
+```
+Install BamTools:
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ mkdir Bamtools
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ cd Bamtools/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Bamtools$ git clone git://github.com/pezmaster31/bamtools.git
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Bamtools$ cd bamtools/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Bamtools/bamtools$ mkdir build
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Bamtools/bamtools$ cd build
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Bamtools/bamtools/build$ cmake -DCMAKE_INSTALL_PREFIX=/my/install/dir ..
+```
+
+**Software Example of Use:**
+
+The documentation is not super useful, but this website I found has some valuable information regarding important Bamtools commands:
+https://hcc.unl.edu/docs/applications/app_specific/bioinformatics_tools/data_manipulation_tools/bamtools/running_bamtools_commands/
+
+For example, “the basic usage of the BamTools count is:”
+```
+$ bamtools count -in input_alignments.bam
+```
+
+**Description of Software:**
+
+From the git: “BamTools is a project that provides both a C++ API and a command-line toolkit for reading, writing, and manipulating BAM (genome alignment) files.”
+
+Make sure to check out the link above in “Software Example of Use”, it is more helpful for implementing bamtools than the github wiki. That said, there is also a brief manual for the API on the Github worth checking out (though it only mentions how to use bamtools while programming, not necessarily from the CLI).
+
+Github: [https://github.com/pezmaster31/bamtools/wiki](https://github.com/pezmaster31/bamtools/wiki)
+
+***
+***
