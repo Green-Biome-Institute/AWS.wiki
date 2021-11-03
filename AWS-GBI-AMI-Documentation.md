@@ -17,6 +17,8 @@ The general layout for these README's are:
 - Examples of the software (basic syntax of how to use the command sometimes with example commands I found in the documentation)
 - Brief description of the software and links to it's documentation, github, papers, or anything else I found relevant
 
+You should always check the `man` page (or `--help` option) and the github or any other linked documentation page for answers regarding these softwares. These README's are really just meant to be a quick look at where to find further information and are in no way meant to be a replacement for what the actual authors have published!
+
 ## The Softwares
 
 ***
@@ -949,6 +951,56 @@ It looks like your best bet for information regarding this tool is the manual pa
 Github: [https://github.com/vcftools/vcftools](https://github.com/vcftools/vcftools)
 
 Website: [https://vcftools.github.io/](https://vcftools.github.io/)
+
+***
+***
+
+### Samtools
+**Date:** 11.03.2021
+
+**Verification of installation:**
+
+```
+(base) ubuntu@ip-172-31-52-167:~$ which samtools
+/home/ubuntu/dependency-software/miniconda3/bin/samtools
+```
+**Version of the software on the AMI:**
+
+```
+(base) ubuntu@ip-172-31-52-167:~$ samtools --version
+samtools 1.13
+Using htslib 1.13
+```
+**Process for Installation:**
+
+From the github:
+```
+$ autoheader            # Build config.h.in (this may generate a warning about AC_CONFIG_SUBDIRS - please ignore it).
+$ autoconf -Wno-syntax  # Generate the configure script
+$ ./configure           # Needed for choosing optional functionality
+$ make
+$ make install
+```
+**Software Example of Use:**
+
+Basic command syntax: 
+`samtools <command> [options]`
+
+A good web page with examples and descriptions can be found here!: [http://quinlanlab.org/tutorials/samtools/samtools.html](http://quinlanlab.org/tutorials/samtools/samtools.html)
+
+**Description of Software:**
+
+About from man page: “Samtools  is  a  set of utilities that manipulate alignments in the SAM (Sequence Alignment/Map), BAM, and CRAM formats.  It converts between the formats, does sorting,  merging and indexing, and can retrieve reads in any region swiftly.”
+
+Check the link above for examples and tutorials on using the samtools commands. 
+
+You can also find more information about samtools at:
+
+Github: [https://github.com/samtools/samtools](https://github.com/samtools/samtools)
+
+Documentations page: [http://www.htslib.org/doc/](http://www.htslib.org/doc/)
+
+Or by looking at the man page : `man samtools`.
 
 ***
 ***
