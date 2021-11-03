@@ -460,9 +460,51 @@ There is actually even a tutorial video for using FastQC! Check that out here: [
 
 If you have issues, the github may have solutions or similar questions that have been asked. You can find that here: [https://github.com/s-andrews/FastQC/](https://github.com/s-andrews/FastQC/)
 
-
-
+***
 ***
 
+### Cutadapt
+**Date:** 10.03.2021
 
-***
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which cutadapt 
+/home/ubuntu/dependency-software/miniconda3/bin/cutadapt
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ cutadapt --version
+3.4
+```
+**Process for Installation:**
+
+To install, follow the installation instructions on this page:
+[https://cutadapt.readthedocs.io/en/stable/installation.html](https://cutadapt.readthedocs.io/en/stable/installation.html)
+
+**Software Example of Use:**
+
+The basic command syntax is 
+
+`cutadapt [options] [file]`
+
+From the documentation:
+
+To trim a 3’ adapter, the basic command-line for Cutadapt is:
+`cutadapt -a AACCGGTT -o output.fastq input.fastq`
+
+Compressed files can also be used:
+cutadapt -a AACCGGTT -o output.fastq.gz input.fastq.gz
+
+**Description of Software:**
+
+From the Docs:
+“Cutadapt finds and removes adapter sequences, primers, poly-A tails and other types of unwanted sequence from your high-throughput sequencing reads.”
+
+This software is used for pre-assembly and analysis trimming, in order to remove sequences from the raw sequencing data that are not scientifically relevant. 
+
+There are a couple sources of information regarding Cutadapt. There is a documentation page here: [https://cutadapt.readthedocs.io/en/stable/develop.html](https://cutadapt.readthedocs.io/en/stable/develop.html)
+
+And a Github page here: [https://github.com/marcelm/cutadapt/](https://github.com/marcelm/cutadapt/)
+
+It appears to be continuously updated by the authors as the last update was in March of 2021.
+
