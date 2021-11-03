@@ -229,7 +229,10 @@ Type "help", "copyright", "credits" or "license" for more information.
                               muts_per_gen=1.25e-8)
 ```
 
-Dadi example from manual importing an array of data
+dadi example from manual for Importing data
+
+dadi represents frequency spectra using `dadi.Spectrum` objects. As described in the Manipulating spectra section, Spectrum objects are subclassed from numpy.masked_array and thus can be constructed similarly. 
+The most basic way to create a Spectrum is manually:
 ```
 $ python
 Python 3.7.11 (default, Jul 27 2021, 14:32:16) 
@@ -238,6 +241,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> import dadi
 >>> fs = dadi.Spectrum([0, 100, 20, 10, 1, 0])
 ```
+
 **Description of Software:**
 Momi:
 
