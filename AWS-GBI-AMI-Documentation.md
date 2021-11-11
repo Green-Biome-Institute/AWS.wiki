@@ -1733,3 +1733,73 @@ Documentation at [https://github.com/xiaochuanle/necat](https://github.com/xiaoc
 
 For further information regarding this assembler, check out the GBI github page for it at: h[ttps://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-NECAT-on-EC2](ttps://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-NECAT-on-EC2)
 
+
+***
+***
+
+### Flye
+**Date:** 11/11/2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which flye
+/usr/local/bin/flye
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ flye --version
+2.8.3-b1767
+```
+**Process for Installation:**
+
+Set up the basics and dependencies:
+```
+$ sudo apt update &&  sudo apt-get upgrade
+$ sudo apt install build-essential g++ make zlib1g zlib1g-dev
+```
+Download miniconda (Anaconda Python but without unnecessary packages since this instance will only need certain packages).
+```
+$ cd
+$ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+$ bash Miniconda3-latest-Linux-x86_64.sh
+```
+Press enter to scroll down the license agreement
+Enter `yes` for the default settings
+Next
+```
+$ rm Miniconda3-latest-Linux-x86_64.sh
+```
+
+If you accidentally did not enter yes for the miniconda assembly to initialize conda (this sets the correct PATH for your conda environment), use the following: 
+```
+$ conda init bash
+$ source ~/.bashrc
+```
+Lastly
+```
+$ conda update --name base conda --yes
+```
+
+Install Flye
+```
+$ cd
+$ git clone https://github.com/fenderglass/Flye
+$ cd Flye
+$ python setup.py install
+```
+**Software Example of Use:**
+
+Assemble your genome with Flye! Here's an example for oxford nanopore data of Lambda Phage:
+```
+flye --nano-raw /home/ubuntu/lambda-ont-data/fastq_runid_5dd3f31631aaf8b094e6dfd522b916c92d81e5a c_0.fastq --genome-size 48502 --out-dir ~/lambda-ont-flye-results/ --threads 4 
+```
+
+**Description of Software:**
+
+De novo assembler for single molecule sequencing reads using repeat graphs
+From the github:
+“Flye is a de novo assembler for single molecule sequencing reads, such as those produced by PacBio and Oxford Nanopore Technologies. It is designed for a wide range of datasets, from small bacterial projects to large mammalian-scale assemblies. The package represents a complete pipeline: it takes raw PacBio / ONT reads as input and outputs polished contigs. Flye also has a special mode for metagenome assembly.”
+
+Flye manual: [https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#examples](https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#examples)
+Github: [https://github.com/fenderglass/Flye](https://github.com/fenderglass/Flye)
+For more information on running this assembler in the GBI github: [https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Flye-on-EC2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Flye-on-EC2)
