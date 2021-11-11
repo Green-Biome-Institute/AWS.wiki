@@ -1315,3 +1315,108 @@ QUAST documentation: [http://quast.sourceforge.net/quast](http://quast.sourcefor
 
 ***
 ***
+
+### Fastx toolkit
+**Date:** 11/11/2021
+
+Note: Since it is a bunch of different softwares, you will note I only showed the use of one of them in this documentation.
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which fastq_to_fasta 
+/usr/local/bin/fastq_to_fasta
+```
+**Version of the software on the AMI:**
+Each software has it’s own version update. Use the `-h`option to find out for each. Example for `fastq_to_fasta`:
+```
+(base) ubuntu@ip-172-31-52-167:~$ fastq_to_fasta -h
+usage: fastq_to_fasta [-h] [-r] [-n] [-v] [-z] [-i INFILE] [-o OUTFILE]
+Part of FASTX Toolkit 0.0.14 by A. Gordon (assafgordon@gmail.com)
+```
+
+**Process for Installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ mkdir fastx-toolkit
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ cd fastx-toolkit
+```
+Must install libgtextutils first before installing fastx-toolkit:
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/fastx-toolkit$ git clone https://github.com/agordon/libgtextutils.git
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/fastx-toolkit$ cd libgtextutils/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/fastx-toolkit/libgtextutils$ ./reconf
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/fastx-toolkit/libgtextutils$ ./configure
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/fastx-toolkit/libgtextutils$ make
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/fastx-toolkit/libgtextutils$ sudo make install
+```
+Now fastx-toolkit:
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/fastx-toolkit$ wget https://github.com/agordon/fastx_toolkit/releases/download/0.0.14/fastx_toolkit-0.0.14.tar.bz2 
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/fastx-toolkit$ tar -xjvf fastx_toolkit-0.0.14.tar.bz2
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/fastx-toolkit/fastx_toolkit-0.0.14$ ./configure
+Because of an error I found this fix:
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/fastx-toolkit/fastx_toolkit$ cd src/fasta_formatter/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/fastx-toolkit/fastx_toolkit/src/fasta_formatter$ vim fasta_formatter.cpp 
+Press ‘esc’ then type ‘105j’ which will take you to the 105th line. Press the right arrow until you are at the end of usage(), press ‘i’ to enter editing mode in vim, and then press “enter” to type a new line. After this enter “exit(0)” then press “esc” again and then “:wq” to leave and save your changes.
+Now you can use the following without an error:
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/fastx-toolkit/fastx_toolkit$ make
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/fastx-toolkit/fastx_toolkit$ sudo make install
+```
+And it will be installed in the usr/include/bin
+
+
+**Software Example of Use:**
+(base) ubuntu@ip-172-31-52-167:~$ fastq_to_fasta -h
+usage: fastq_to_fasta [-h] [-r] [-n] [-v] [-z] [-i INFILE] [-o OUTFILE]
+Part of FASTX Toolkit 0.0.14 by A. Gordon (assafgordon@gmail.com)
+
+(base) ubuntu@ip-172-31-52-167:~$ fastx_quality_stats -h
+usage: fastx_quality_stats [-h] [-N] [-i INFILE] [-o OUTFILE]
+Part of FASTX Toolkit 0.0.14 by A. Gordon (assafgordon@gmail.com)
+
+(base) ubuntu@ip-172-31-52-167:~$ fastq_quality_boxplot_graph.sh -h
+Solexa-Quality BoxPlot plotter
+Generates a solexa quality score box-plot graph 
+
+(base) ubuntu@ip-172-31-52-167:~$ fastx_nucleotide_distribution_graph.sh -h
+FASTA/Q Nucleotide Distribution Plotter
+
+etc...
+
+**Description of Software:**
+
+The FASTX-Toolkit is a collection of command line tools for Short-Reads FASTA/FASTQ files preprocessing. FASTX TOOLKIT is unmaintained software, no new features have been added since 2010. Since it is a bunch of different softwares, you will note I only showed the use of one of them in this documentation. The usage of the others is the same as they are all installed in the same location on the EC2 instance. Just check out the documentation to see more:
+[http://hannonlab.cshl.edu/fastx_toolkit/commandline.html](http://hannonlab.cshl.edu/fastx_toolkit/commandline.html)
+
+The tools available:
+Available Tools
+FASTQ-to-FASTA converter
+- Convert FASTQ files to FASTA files.
+FASTQ Information
+- Chart Quality Statistics and Nucleotide Distribution
+FASTQ/A Collapser
+- Collapsing identical sequences in a FASTQ/A file into a single sequence (while maintaining reads counts)
+FASTQ/A Trimmer
+- Shortening reads in a FASTQ or FASTQ files (removing barcodes or noise).
+FASTQ/A Renamer
+- Renames the sequence identifiers in FASTQ/A file.
+FASTQ/A Clipper
+- Removing sequencing adapters / linkers
+FASTQ/A Reverse-Complement
+- Producing the Reverse-complement of each sequence in a FASTQ/FASTA file.
+FASTQ/A Barcode splitter
+- Splitting a FASTQ/FASTA files containing multiple samples
+FASTA Formatter
+- changes the width of sequences line in a FASTA file
+FASTA Nucleotide Changer
+- Converts FASTA sequences from/to RNA/DNA
+FASTQ Quality Filter
+- Filters sequences based on quality
+FASTQ Quality Trimmer
+- Trims (cuts) sequences based on quality
+FASTQ Masker
+- Masks nucleotides with 'N' (or other character) based on quality
+
+***
+***
+
+
