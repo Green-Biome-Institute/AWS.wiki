@@ -1051,3 +1051,267 @@ You can find out more about the software at the github: [https://github.com/trin
 
 ***
 ***
+
+### BUSCO & QUAST
+**Date:** 11/10/2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which busco && which quast.py
+/home/ubuntu/.local/bin/busco
+/usr/local/bin/quast.py
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ busco --version && quast.py --version
+BUSCO 5.2.2
+QUAST v5.1.0rc1, 278f61fe
+```
+**Process for Installation:**
+BUSCO:
+[https://busco.ezlab.org/busco_userguide.html#manual-installation](https://busco.ezlab.org/busco_userguide.html#manual-installation)
+
+Links (most from above website):
+[https://biopython.org/](https://biopython.org/)
+[https://pandas.pydata.org/](https://pandas.pydata.org/)
+[https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST)
+[http://bioinf.uni-greifswald.de/augustus/](http://bioinf.uni-greifswald.de/augustus/)
+[https://github.com/soedinglab/metaeuk](https://github.com/soedinglab/metaeuk)
+[https://github.com/hyattpd/Prodigal](https://github.com/hyattpd/Prodigal)
+[http://hmmer.org/](http://hmmer.org/)
+[https://github.com/smirarab/sepp/](https://github.com/smirarab/sepp/)
+[https://www.r-project.org/](https://www.r-project.org/)
+[https://ftp.osuosl.org/pub/cran/bin/linux/ubuntu/fullREADME.html](https://ftp.osuosl.org/pub/cran/bin/linux/ubuntu/fullREADME.html)
+
+Ubuntu already has python installed.
+
+Downloading pip
+```
+ubuntu@ip-172-31-58-54:~$ sudo apt update
+ubuntu@ip-172-31-58-54:~$ sudo apt upgrade
+ubuntu@ip-172-31-58-54:~$ sudo apt install python3-pip
+```
+Downloading Biopython and adding scripts to PATH
+```
+ubuntu@ip-172-31-58-54:~$ pip3 install biopython
+Collecting biopython
+  Downloading biopython-1.78-cp38-cp38-manylinux1_x86_64.whl (2.3 MB)
+     |████████████████████████████████| 2.3 MB 5.6 MB/s 
+Collecting numpy
+  Downloading numpy-1.20.3-cp38-cp38-manylinux_2_12_x86_64.manylinux2010_x86_64.whl (15.4 MB)
+     |████████████████████████████████| 15.4 MB 31.0 MB/s 
+Installing collected packages: numpy, biopython
+  WARNING: The scripts f2py, f2py3 and f2py3.8 are installed in '/home/ubuntu/.local/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed biopython-1.78 numpy-1.20.3
+ubuntu@ip-172-31-58-54:~$ cd /home/ubuntu/.local/bin
+ubuntu@ip-172-31-58-54:~/.local/bin$ export PATH=$PATH:$(pwd)
+ubuntu@ip-172-31-58-54:~/.local/bin$ echo $PATH
+/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ubuntu/.local/bin
+```
+Downloading Pandas
+```
+ubuntu@ip-172-31-58-54:~/.local/bin$ pip3 install pandas
+```
+Downloading tBlastn 2.2+
+Downloading the tar.gz file from here:
+[https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
+Scp copy to my linux EC2 instance:
+```
+Flints-MacBook-Pro:Downloads flintmitchell$ scp -i ~/Desktop/GBI/AWS/AWS_keypairs/keypair-r5xlarge-flint.pem ncbi-blast-2.11.0+-x64-linux.tar.gz ubuntu@ec2-44-242-146-7.us-west-2.compute.amazonaws.com:~/
+ubuntu@ip-172-31-58-54:~$ tar -zxvf ncbi-blast-2.11.0+-x64-linux.tar.gz 
+```
+Downloading Augustus 
+Dependencies:
+```
+ubuntu@ip-172-31-58-54:~$ sudo apt install libboost-iostreams-dev
+ubuntu@ip-172-31-58-54:~$ sudo apt install zlib1g-dev
+ubuntu@ip-172-31-58-54:~$ sudo apt install libgsl-dev 
+ubuntu@ip-172-31-58-54:~$ sudo apt install libboost-all-dev
+ubuntu@ip-172-31-58-54:~$ sudo apt install libsuitesparse-dev
+ubuntu@ip-172-31-58-54:~$ sudo apt install liblpsolve55-dev
+ubuntu@ip-172-31-58-54:~$ sudo apt install libsqlite3-dev
+ubuntu@ip-172-31-58-54:~$ sudo apt install libmysql++-dev
+ubuntu@ip-172-31-58-54:~$ sudo apt install libbamtools-dev
+ubuntu@ip-172-31-58-54:~$ sudo apt install samtools libhts-dev
+ubuntu@ip-172-31-58-54:~$ git clone https://github.com/Gaius-Augustus/Augustus.git
+ubuntu@ip-172-31-58-54:~$ cd Augustus/
+ubuntu@ip-172-31-58-54:~/Augustus$ make
+ubuntu@ip-172-31-58-54:~/Augustus$ sudo make install
+#To check success of global install	:
+ubuntu@ip-172-31-58-54:~/Augustus$ augustus --help
+```
+Downloading Prodigal
+```
+ubuntu@ip-172-31-58-54:~$ git clone https://github.com/hyattpd/Prodigal
+ubuntu@ip-172-31-58-54:~$ cd Prodigal/
+ubuntu@ip-172-31-58-54:~/Prodigal$ make
+ubuntu@ip-172-31-58-54:~/Prodigal$ sudo make install
+```
+Downloading Metaeuk
+```
+ubuntu@ip-172-31-58-54:~$ wget https://mmseqs.com/metaeuk/metaeuk-linux-sse41.tar.gz
+tar xzvf metaeuk-linux-sse41.tar.gz
+export PATH=$(pwd)/metaeuk/bin/:$PATH
+```
+Downloading Hmmer
+```
+ubuntu@ip-172-31-58-54:~$ sudo apt install hmmer
+```
+Downloading SEPP
+```
+ubuntu@ip-172-31-58-54:~$ git clone https://github.com/smirarab/sepp.git
+ubuntu@ip-172-31-58-54:~$ cd sepp
+ubuntu@ip-172-31-58-54:~/sepp$ python3 setup.py config
+ubuntu@ip-172-31-58-54:~/sepp$ sudo python3 setup.py install
+```
+Downloading R 
+```
+ubuntu@ip-172-31-58-54:~$ sudo apt update -qq
+ubuntu@ip-172-31-58-54:~$ sudo apt install --no-install-recommends software-properties-common dirmngr
+ubuntu@ip-172-31-58-54:~$ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E298A3A825C0D65DFD57CBB651716619E084DAB9
+ubuntu@ip-172-31-58-54:~$ sudo add-apt-repository "deb https://cloud.r-project.org/bin/linux/ubuntu focal-cran40/"
+ubuntu@ip-172-31-58-54:~$ sudo apt install --no-install-recommends r-base
+```
+Downloading ggplot2
+```
+ubuntu@ip-172-31-58-54:~$ sudo apt-get install r-base-dev
+ubuntu@ip-172-31-58-54:~$ sudo add-apt-repository ppa:c2d4u.team/c2d4u4.0+
+ubuntu@ip-172-31-58-54:~$ sudo apt-get install -y r-cran-ggplot2
+```
+Finally, downloading BUSCO
+```
+ubuntu@ip-172-31-58-54:~$ git clone https://gitlab.com/ezlab/busco.git
+ubuntu@ip-172-31-58-54:~$ cd busco/
+ubuntu@ip-172-31-58-54:~/busco$ python3 setup.py install --user
+#Check it is installed
+ubuntu@ip-172-31-58-54:~$ busco --help
+```
+Downloading ggplot2
+
+Using BUSCO!
+
+Command:
+```
+/home/ubuntu/.local/bin/busco -i a-thaliana-output.scafSeq -l viridiplantae_odb10 -o a-thaliana-BUSCO -m genome
+```
+or
+```
+/home/ubuntu/.local/bin/busco -i a-thaliana-output.scafSeq -l embryophyta_odb10 -o a-thaliana-BUSCO -m genome
+```
+
+Downloading QUAST
+```
+ubuntu@ip-172-31-54-244:~/GBIsoftware$ git clone https://github.com/ablab/quast.git
+```
+2 options for installation. First only installs part of the full software. Second is the full install and“includes (1) tools for SV detection based on read pairs, which is used for more precise misassembly detection, (2) and tools/data for reference genome detection in metagenomic datasets)”. A slight increase in the storage size of this AMI is okay so we will install the full option:
+```
+ubuntu@ip-172-31-54-244:~/GBIsoftware/quast$ sudo python3 ./setup.py install_full
+```
+
+Dependencies:
+For the main pipeline:
+Python2 (2.5 or higher) or Python3 (3.3 or higher) (installed with Ubuntu)
+Perl 5.6.0 or higher (installed with Ubuntu)
+GCC 4.7 or higher (installed with build-essential)
+GNU make and ar (installed with build-essential)
+zlib development files
+```
+ubuntu@ip-172-31-58-54:~$ sudo apt install zlib1g-dev
+```
+For the optional submodules:
+Time::HiRes perl module for GeneMark-ES (needed when using --gene-finding --eukaryote)
+Java 1.8 or later for GRIDSS (needed for SV detection)
+R for GRIDSS (needed for SV detection)
+
+Matplotlib and some other packages download for plotting capability of QUAST:
+```
+ubuntu@ip-172-31-58-54:~$ sudo apt-get update && sudo apt-get install -y pkg-config libfreetype6-dev libpng-dev python3-matplotlib
+```
+**Software Example of Use:**
+Here is an example of the BUSCO command:
+```
+$ busco -i [input-sequence.file] -l [busco-lineage] -o [output-prefix] -m [busco-analysis-mode] -c [num-cores]
+```
+The input sequence file can be an assembly of a genome, transcriptome, or protein sequences in FASTA format.
+Use the following command to list all of the current possible busco lineage datasets:
+```
+$ busco --list-datasets
+```
+With this list, I would first look at the taxonomy of the organism you are using and find which BUSCO dataset you think will overlap most. You can also choose a couple of them and then run BUSCO several times to see which gives you the best results. Or you can replace the lineage with the following command to test against all the eukaryote lineages and find which your assembly best fits. Obviously running busco multiple times increases the amount of time your instance has to operate and therefore the cost of your analysis so it is good to think about the correct lineage dataset to use before jumping in.
+```
+$ --auto-lineage-euk
+```
+Using the -c flag you can assign a certain number of AWS cores.
+2 examples using an A. Thaliana assembly "a-thaliana-output.scafSeq" with two different BUSCO lineages, outputting results into a folder named "a-thaliana-BUSCO"
+```
+$ busco -i a-thaliana-output.scafSeq -l viridiplantae_odb10 -o a-thaliana-BUSCO -m genome
+$ busco -i a-thaliana-output.scafSeq -l embryophyta_odb10 -o a-thaliana-BUSCO -m genome
+```
+If you start a busco run with the above command and it fails for any reason, it will have already created a folder for that busco run with the prefix you entered. This will prevent you from running the busco command again with the same prefix! So first, before retrying busco, you should delete the busco folder from the failed run (after you have figured out what went wrong and are sure nothing in that folder is valuable for you).
+To do this do:
+```
+$ rm -rf [busco-folder-name]
+# example for a folder named "athal-masurca-busco"
+$ rm -rf athal-masurca-busco
+```
+QUAST:
+QUAST runs from a command line as follows:
+```
+python quast.py [options] <contig_file(s)>
+```
+**Description of Software:**
+
+First off, what is BUSCO? Many tools used to assess the quality of a genome assembly look at "per-base error rates, insert size distributions; or genome biases, e.g. k-mer distributions; or fragment (contig) length distributions, e.g. N50, which summarizes assembly contiguity in a single number: half the genome is assembled on contigs of length N50 or longer." [https://doi.org/10.1093/bioinformatics/btv351](https://doi.org/10.1093/bioinformatics/btv351)
+
+Using these metrics alone does not take into consideration the actual content of the genome assembly. In order to take a shot at the "content" of an assembly (the genes that make it up), Benchmarking Universal Single-Copy Orthologs (BUSCO) are used. As their name describes, these are genes that have remained single-copy (they have not been duplicated or lost) since the last speciation event (a lineage-splitting event that resulted in two or more different species). Since these single copy orthologs are assumed to be highly conserved within a given clade, they can be used as a content-quality assessment - i.e. what percentage of genes that we expect to find in this organism's genome from one of it's close ancestors do we find?.
+
+When looking a the results of a BUSCO run, you will find the result broken down into several categories dealing with the completeness of the given genes within a BUSCO lineage set. These categories are Complete (C), Fragmented (F), and Missing (M). Further, within the Complete (C) category, is Complete and single-copy (S) and Complete and duplicated (D). Having a high percentage of complete genes means that many of the genes in the BUSCO lineage dataset that you chose are present in the assembly you submitted the BUSCO analysis of.
+On this topic, there is a note I found important that is printed when running BUSCO: Busco evaluations are valid when an appropriate dataset is used, i.e., the dataset belongs to the lineage of the species to test. Because of overlapping markers/spurious matches among domains, busco matches in another domain do not necessarily mean that your genome/proteome contains sequences from this domain. However, a high busco score in multiple domains might help you identify possible contaminations.
+```
+Here is an example of a result that I got using Arabidopsis Thaliana data:
+# BUSCO version is: 5.1.2 
+# The lineage dataset is: viridiplantae_odb10 (Creation date: 2020-09-10, number of genomes: 57, number of BUSCOs: 425)
+# Summarized benchmarking in BUSCO notation for file /home/ubuntu/masurca-athal-pacraw/superReadSequences.named.fasta
+# BUSCO was run in mode: genome
+# Gene predictor used: metaeuk
+
+	***** Results: *****
+
+	C:88.5%[S:27.3%,D:61.2%],F:10.6%,M:0.9%,n:425	   
+	376	Complete BUSCOs (C)			   
+	116	Complete and single-copy BUSCOs (S)	   
+	260	Complete and duplicated BUSCOs (D)	   
+	45	Fragmented BUSCOs (F)			   
+	4	Missing BUSCOs (M)			   
+	425	Total BUSCO groups searched		   
+```
+Dependencies and versions:
+	hmmsearch: 3.3
+	metaeuk: 9dee7a78db0f2a8d6aafe7dbf18ac06bb6e23bf0
+
+At a glance, there is a high number of duplicated BUSCOs. As discussed above, BUSCOs are single-copy orthologs, and are assumed not to be duplicated. One group of reasons for this could deal with the assembly itself. Did my assembly align multiple copies of a gene that only exists once in the genome? Another reason for this result could be that genes chosen for the BUSCO lineage Viridiplantae (the kingdom synonymous with Plantae) were single-copy in the plants chosen to create that dataset, but were duplicated sometime afterwards, before the speciation of A. Thaliana. Therefore I might want to use a BUSCO dataset that is built on plants that are closer-relatives of A. Thaliana.
+Let's then look at the datasets within Viridiplantae:
+- viridiplantae_odb10
+         - chlorophyta_odb10
+         - embryophyta_odb10
+             - liliopsida_odb10
+                 - poales_odb10
+             - eudicots_odb10
+                 - brassicales_odb10
+                 - fabales_odb10
+                 - solanales_odb10
+
+Since A. Thaliana resides in the order Brassicales, we may also want to try it with the BUSCO lineages educiots and brassicales.
+There are a lot of factors that come into play on what BUSCO results mean. For example, different conclusions could be made by comparing the BUSCO results of a genome assembly done with the same data using two different assemblers than genome assemblies of two different plants. In the first case, a higher BUSCO score using the same data may represent a better assembly. Whereas in the second case a higher BUSCO score may just mean that organism was a closer relative of the BUSCO lineage that you used.
+Before jumping into the command, there is one note I have on the software dependency side. One of the programs used by BUSCO is called "Metaeuk." For some reason I cannot figure out how to keep metaeuk in the environment PATH. When you exit the EC2 instance, it deletes itself from PATH. The simple fix is to use the commands:
+ - $ cd
+  - $ export PATH=$(pwd)/metaeuk/bin/:$PATH
+
+each time you start up the BUSCO EC2 instance.
+If BUSCO fails at any point because it can't find metaeuk, you just have to do those above commands once and it will work fine afterwards.
+
+QUAST documentation: [http://quast.sourceforge.net/quast](http://quast.sourceforge.net/quast)
+
+***
+***
