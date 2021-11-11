@@ -1918,3 +1918,44 @@ Or at the GBI github page for ABySS: [https://github.com/Green-Biome-Institute/A
 
 ***
 ***
+
+### MOTHUR
+**Date:** 11/11/2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which mothur
+/usr/local/bin/mothur
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ mothur --version
+Linux 
+Mothur version=1.46.0
+Release Date=8/25/21
+```
+**Process for Installation:**
+Installation instructions are very clear - read the `INSTALL.md` file within the main `mothur` directory.
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/MOTHUR/mothur$ cat INSTALL.md 
+```
+For more help with installation, check here: https://mothur.org/wiki/installation/
+
+**Software Example of Use:**
+If you are going to use MOTHUR, I highly recommend reading the help page:
+```
+(base) ubuntu@ip-172-31-52-167:~$ mothur --help
+```
+
+**Description of Software:**
+
+From the main webpage:
+“This project seeks to develop a single piece of open-source, expandable software to fill the bioinformatics needs of the microbial ecology community.”
+
+Main webpage: [https://mothur.org/](https://mothur.org/)
+MOTHUR manual: [https://mothur.org/wiki/mothur_manual/](https://mothur.org/wiki/mothur_manual/)
+Github: [https://github.com/mothur/mothur](https://github.com/mothur/mothur)
+
+
+***
+***
