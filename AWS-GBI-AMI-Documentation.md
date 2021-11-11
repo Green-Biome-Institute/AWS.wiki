@@ -1657,3 +1657,79 @@ Paper: [https://www.nature.com/articles/s41587-020-0503-6](https://www.nature.co
 
 ***
 ***
+
+### NECAT
+**Date:** 11/11/2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which necat.pl 
+/usr/local/bin/necat.pl
+```
+**Version of the software on the AMI:**
+v0.0.1_update20200803Latest
+
+**Process for Installation:**
+
+Note: this software must be run on an x86 infrastructure. It will not work using ARM. Most of the following instructions are from the following link:
+
+[https://github.com/xiaochuanle/necat](https://github.com/xiaochuanle/necat)
+NECAT Documentation
+
+Make sure perl is newer than 5.24 
+perl -v
+
+Download NECAT, extract, unzip, add the /bin folder within NECAT to the PATH
+```
+$ wget https://github.com/xiaochuanle/NECAT/releases/download/v0.0.1_update20200803/necat_20200803_Linux-amd64.tar.gz
+$ tar xzvf necat_20200803_Linux-amd64.tar.gz
+$ cd NECAT/Linux-amd64/bin
+$ export PATH=$PATH:$(pwd)
+```
+**Software Example of Use:**
+
+Create a directory to contain the assembly
+```
+mkdir my-assembly
+```
+
+Create a config file template using the following command:
+```
+$ necat.pl config my-assembly-config.txt
+```
+Modifying the relative information:
+```
+vim my-assembly-config.txt
+```
+
+Press i to insert text
+```
+PROJECT= your assembly project name
+ONT_READ_LIST=read_list.txt
+GENOME_SIZE=
+THREADS=
+MIN_READ_LENGTH=
+```
+
+Press `escape` then type `-wq` and press `enter` to save the file and exit.
+
+Assembly time! Correct raw reads:
+
+`necat.pl correct ecoli_config.txt`
+
+Assemble the corrected raw reads:
+
+`necat.pl assemble ecoli_config.txt`
+
+Bridge the newly-created contigs:
+
+`necat.pl bridge ecoli_config.txt`
+
+**Description of Software:**
+
+NECAT is an error correction and de-novo assembly tool for Nanopore long noisy reads.
+
+Documentation at [https://github.com/xiaochuanle/necat](https://github.com/xiaochuanle/necat)
+
+For further information regarding this assembler, check out the GBI github page for it at: h[ttps://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-NECAT-on-EC2](ttps://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-NECAT-on-EC2)
+
