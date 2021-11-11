@@ -1807,3 +1807,60 @@ Flye manual: [https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#exampl
 Github: [https://github.com/fenderglass/Flye](https://github.com/fenderglass/Flye)
 
 For more information on running this assembler in the GBI github: [https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Flye-on-EC2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Flye-on-EC2)
+
+***
+***
+
+### Canu
+**Date:** 11/11/2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which canu
+/usr/bin/canu
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ canu --version
+Canu 1.9
+```
+**Process for Installation:**
+
+Install Canu dependencies
+```
+$ sudo apt update &&  sudo apt upgrade
+$ sudo apt install build-essential
+```
+Check that you have perl 5.12 or newer downloaded:
+```
+$ perl -v
+$ sudo apt install openjdk-8-jre-headless
+$ sudo apt install gnuplot
+```
+Download Canu
+```
+sudo apt install canu
+```
+**Software Example of Use:**
+
+Assemble your genome with Canu! Here's an example for oxford nanopore data of Lambda Phage:
+```
+$ canu -p lambda -d lambda-phage-ont genomesize=.485m -nanopore-raw lambda_26620_read_11_ch_126d.fast5
+```
+To get assistance, check the help pages:
+```
+$ canu --help
+```
+
+**Description of Software:**
+
+From the quick start page:
+
+“Canu specializes in assembling PacBio or Oxford Nanopore sequences. Canu operates in three phases: correction, trimming and assembly. The correction phase will improve the accuracy of bases in reads. The trimming phase will trim reads to the portion that appears to be high-quality sequence, removing suspicious regions such as remaining SMRTbell adapter. The assembly phase will order the reads into contigs, generate consensus sequences and create graphs of alternate paths.”
+
+Canu is extremely well documented. To find more information check:
+The github: [https://github.com/marbl/canu](https://github.com/marbl/canu)
+The documentation pages: [https://canu.readthedocs.io/en/latest/index.html](https://canu.readthedocs.io/en/latest/index.html)
+The GBI github wiki canu page: [https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Canu-on-EC2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Canu-on-EC2)
+
+
