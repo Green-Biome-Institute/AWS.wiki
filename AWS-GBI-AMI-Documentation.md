@@ -1633,11 +1633,10 @@ Process for Installation:
 
 **Software Example of Use:**
 
-Example command from manual:
-​​```
-# Run an assembly.
-./shasta-Linux-0.8.0 --input myinput.fasta --config myConfigFile_2021
-```
+Example command from manual to run an assembly:
+
+​​`./shasta-Linux-0.8.0 --input myinput.fasta --config myConfigFile_2021`
+
 **Description of Software:**
 
 De novo assembly from Oxford Nanopore reads.
