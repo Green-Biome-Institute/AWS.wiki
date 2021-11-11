@@ -1864,3 +1864,57 @@ The documentation pages: [https://canu.readthedocs.io/en/latest/index.html](http
 The GBI github wiki canu page: [https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Canu-on-EC2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Canu-on-EC2)
 
 
+***
+***
+
+### ABySS
+**Date:** 11/11/2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which abyss-pe
+AB/home/ubuntu/dependency-software/miniconda3/bin/abyss-pe
+```
+**Version of the software on the AMI:**
+```
+2.3.3 (updated 11/11/2021)
+```
+**Process for Installation:**
+```
+conda install -c bioconda abyss
+```
+Software Example of Use:
+
+A basic command for ABySS looks like:
+```
+abyss-pe name=[assembly-name] j=[num-threads] v=-v k=53 in="SRR1946554_1.fastq SRR1946554_2.fastq" | tee filename.log
+```
+
+First is the command itself. If you type abyss- and then press tab, you will see a variety of options. These seem to mostly be individual modules of the ABySS program, some of which can be used on their own for doing things like calculating statistics from the assembly. However the main program as shown above is abyss-pe.
+
+`name=[assembly-name]`, where you set the output name of the assembly. You might put some information about the assembly itself here to create a descriptive output filename, like 'apallida-k53' to signify the plant being assembled and the kmer value. Sometimes it create a bit more work by adding a longer filename, but the more descriptive you make it the easier it is when looking back on your data months later!
+
+`j=[num-threads]` sets the number of threads available you want to allocate from the EC2 instance to do the assembly. Some of the processes are multi-threaded, so make sure to set the maximum amount of threads you have to expedite the assembly process.
+
+`v=-v` makes the assembly give a verbose output. This can be helpful for understanding what went wrong (or right!) during the assembly afterwards.
+`k=[k-mer-value]` sets the k-mer value for the assembler.
+
+`in="filename1.filetype filename2.filetype"` gives the assembler the locationa nd name of the input sequencing read data. If you are in the folder where the data is location, you don't need to add the path to the data beforehands. If you are outside of the data folder, you would need the path to the data.
+
+`| tee filename.log` creates a file where all the assembly output information is stored. By using the `v=-v` flag above we can increase the amount of information saved into this log file.
+
+Putting this all together, an example assembly using the plant Arabidopsis Thaliana, 16 threads, a k-mer value of 53, and input files named SRR1946554_1.fastq and SRR1946554_2.fastq might look like:
+```
+abyss-pe name=athaliana-k53-FM060821 j=16 v=-v k=53 in="SRR1946554_1.fastq SRR1946554_2.fastq" | tee athaliana-k53-FM060821-stdout.log
+```
+**Description of Software:**
+
+Find more information about this at the github page: [https://github.com/bcgsc/abyss](https://github.com/bcgsc/abyss)
+
+[https://www.bcgsc.ca/resources/software/abyss](https://www.bcgsc.ca/resources/software/abyss)
+
+Or at the GBI github page for ABySS: [https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-ABySS-on-EC2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-ABySS-on-EC2)
+
+
+***
+***
