@@ -1797,9 +1797,13 @@ flye --nano-raw /home/ubuntu/lambda-ont-data/fastq_runid_5dd3f31631aaf8b094e6dfd
 **Description of Software:**
 
 De novo assembler for single molecule sequencing reads using repeat graphs
+
 From the github:
+
 “Flye is a de novo assembler for single molecule sequencing reads, such as those produced by PacBio and Oxford Nanopore Technologies. It is designed for a wide range of datasets, from small bacterial projects to large mammalian-scale assemblies. The package represents a complete pipeline: it takes raw PacBio / ONT reads as input and outputs polished contigs. Flye also has a special mode for metagenome assembly.”
 
 Flye manual: [https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#examples](https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#examples)
+
 Github: [https://github.com/fenderglass/Flye](https://github.com/fenderglass/Flye)
+
 For more information on running this assembler in the GBI github: [https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Flye-on-EC2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Flye-on-EC2)
