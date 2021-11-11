@@ -1419,4 +1419,91 @@ FASTQ Masker
 ***
 ***
 
+### WENGAN
+**Date:** 11/11/2021
+
+**Verification of installation:**
+/home/ubuntu/GBI-software/WENGAN/wengan
+I have this folder added to the PATH via the `.bashrc` file.
+
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan$ ./wengan.pl --version
+./wengan.pl version [unknown] calling Getopt::Std::getopts (version 1.12 [paranoid]),
+running under Perl version 5.30.0.
+  [Now continuing due to backward compatibility and excessive paranoia.
+   See 'perldoc Getopt::Std' about $Getopt::Std::STANDARD_HELP_VERSION.]
+```
+**Process for Installation:**
+```
+ubuntu@ip-172-31-59-188:~$ sudo apt-get update
+ubuntu@ip-172-31-59-188:~$ sudo apt-get upgrade
+ubuntu@ip-172-31-51-221:~$ sudo apt-get install build-essential
+ubuntu@ip-172-31-58-150:~$ sudo apt install cmake
+ubuntu@ip-172-31-58-150:~$ sudo apt install clang
+ubuntu@ip-172-31-58-150:~$ git clone --recursive https://github.com/adigenova/wengan.git wengan
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan$ cd components/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components$ cd minia/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components/minia$ sh INSTALL
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components/minia$ cd ..
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components$ cd fastmin-sg/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components/fastmin-sg$ make all
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components$ cd ..
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components$ cd liger
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components/liger$ sh install.sh
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components/liger$ cd ..
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components$ cd intervalmiss/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components/intervalmiss$ make all
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components/intervalmiss$ cd ..
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components$ cd seqtk/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components/seqtk$ make all
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components/seqtk$ cd ..
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components$ cd discovarexp-51885/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components/discovarexp-51885$ ./configure
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components/discovarexp-51885$ make all
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/WENGAN/wengan/components/discovarexp-51885$ sudo make install
+```
+
+**Software Example of Use:**
+Copied from the `synopsis` in the README:
+```
+# Assembling Oxford Nanopore and Illumina reads with WenganM
+ wengan.pl -x ontraw -a M -s lib1.fwd.fastq.gz,lib1.rev.fastq.gz -l ont.fastq.gz -p asm1 -t 20 -g 3000
+
+# Assembling PacBio reads and Illumina reads with WenganA
+ wengan.pl -x pacraw -a A -s lib1.fwd.fastq.gz,lib1.rev.fastq.gz -l pac.fastq.gz -p asm2 -t 20 -g 3000
+
+# Assembling ultra-long Nanopore reads and BGI reads with WenganM
+ wengan.pl -x ontlon -a M -s lib2.fwd.fastq.gz,lib2.rev.fastq.gz -l ont.fastq.gz -p asm3 -t 20 -g 3000
+
+# Hybrid long-read only assembly of PacBio Circular Consensus Sequence and Nanopore data with WenganM
+ wengan.pl -x ccsont -a M -l ont.fastq.gz -b ccs.fastq.gz -p asm4 -t 20 -g 3000
+
+# Assembling ultra-long Nanopore reads and Illumina reads with WenganD (need a high memory machine 600GB)
+ wengan.pl -x ontlon -a D -s lib2.fwd.fastq.gz,lib2.rev.fastq.gz -l ont.fastq.gz -p asm5 -t 20 -g 3000
+
+# Assembling pacraw reads with pre-assembled short-read contigs from Minia3
+ wengan.pl -x pacraw -a M -s lib1.fwd.fastq.gz,lib1.rev.fastq.gz -l pac.fastq.gz -p asm6 -t 20 -g 3000 -c contigs.minia.fa
+
+# Assembling pacraw reads with pre-assembled short-read contigs from Abyss
+ wengan.pl -x pacraw -a A -s lib1.fwd.fastq.gz,lib1.rev.fastq.gz -l pac.fastq.gz -p asm7 -t 20 -g 3000 -c contigs.abyss.fa
+
+# Assembling pacraw reads with pre-assembled short-read contigs from DiscovarDenovo
+ wengan.pl -x pacraw -a D -s lib1.fwd.fastq.gz,lib1.rev.fastq.gz -l pac.fastq.gz -p asm8 -t 20 -g 3000 -c contigs.disco.fa
+```
+
+**Description of Software:**
+
+From the README
+“Wengan is a new genome assembler that, unlike most of the current long-reads assemblers, avoids entirely the all-vs-all read comparison. The key idea behind Wengan is that long-read alignments can be inferred by building paths on a sequence graph. To achieve this, Wengan builds a new sequence graph called the Synthetic Scaffolding Graph (SSG). The SSG is built from a spectrum of synthetic mate-pair libraries extracted from raw long-reads. Longer alignments are then built by performing a transitive reduction of the edges. Another distinct feature of Wengan is that it performs self-validation by following the read information. Wengan identifies miss-assemblies at different steps of the assembly process. For more information about the algorithmic ideas behind Wengan, please read the preprint available in bioRxiv.”
+
+The last release of this was in 2020. Relevant information can be found here:
+The github: [https://github.com/adigenova/wengan](https://github.com/adigenova/wengan)
+The README: `wengan.pl -h`
+Their main published paper about WENGAN: [https://www.nature.com/articles/s41587-020-00747-w](https://www.nature.com/articles/s41587-020-00747-w)
+
+
+***
+***
+
 
