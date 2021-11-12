@@ -128,10 +128,10 @@ These three commands can give us quite a bit of information about our computer! 
 
 Next, let’s find out some more information about the files and directories on our system.
 
-First, we’ll navigate into the directory `ex3-folder` and list its contents:
+First, we’ll navigate into the directory `ex3-dir` and list its contents:
 
 ```
-$ cd ex3-folder
+$ cd ex3-dir
 $ ls
 ```
 
