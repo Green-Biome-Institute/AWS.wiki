@@ -11,7 +11,7 @@ Before we continue, it’s important to note that you all have been paired up in
 - `touch` creates empty files with whatever name you give them
 - `mv` both moves files to other locations and can rename them
 - `nano` opens up the nano editor, where you can make changes to files
-- `cat` is used to read files
+- `cat` is used to read and combine files
 - `cp` copies files (you can copy files in your working directory or make a copy in a different directory!)
 - `rm` deletes files and directories
 
@@ -146,7 +146,12 @@ To read a file without entering it using the nano command, we can use a command 
 
 _Ex for me: `$ cat flints-file.txt`_
 
-The CLI will output the text that is inside of your file!
+The CLI will output the text that is inside of your file! This command can also be used to combine several files when listed one after the other, like this:
+`$ cat file1.txt file2.txt file3.txt`
+
+which will print it to your screen. You can also save the combined file into a new txt file like this:
+
+`$ cat file1.txt file2.txt file3.txt > file_combined.txt`
 
 ## Copying and sharing files
 Now, let’s try sharing a copy of this file. In order to do this, we first have to copy it! The copy command is `cp`. Similar to the `mv` command, the `cp` command takes in two arguments like this:
