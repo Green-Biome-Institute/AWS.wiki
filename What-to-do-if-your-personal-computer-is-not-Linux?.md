@@ -16,15 +16,23 @@ Windows is a different story. While it did start as a Unix operating system, it 
 The CLI on windows is called "PowerShell" instead of "terminal". You can find it in your applications folder.
 
 Here are the name of commands that do the same actions as ones we've learned in Linux:
+1.	`dir`	        `ls -l`	                Directory listing
+2.	`ren`	        `mv`	                Rename a file
+3.	`copy`	        `cp`	                Copying a file
+4.	`move`	        `mv`	                Moving a file
+5.	`cls`	        `clear`	                Clear Screen
+6.	`del`	        `rm`	                Delete file
+7.	`fc`	        `diff`	                Compare contents of files
+8.	`find`	        `grep`	                Search for a string in a file
+9.	`command /?`	`man`           	Display the manual/help details of the command
+10.	`chdir`	        `pwd`	                Returns your current directory location
+11.	`time`	        `date`	                Displays the time
+12.	`cd`	        `cd`	                Change the current directory
+13.	`md`	        `mkdir`	                To create a new directory/folder
+14.	`echo`	        `echo`	                To print something on the screen
+15.	`edit`	        `vim`           	To write in to files.
+16.	`exit`	        `exit`	                To leave the terminal/command window.
 
-|--------- Command  ---------| Linux | Windows |
+(I found this list at [https://www.geeksforgeeks.org/linux-vs-windows-commands/](https://www.geeksforgeeks.org/linux-vs-windows-commands/))
 
-| Get help with a command: --| man   | 
-
-| Change directory ----------|
-
-| List ----------------------|
-
-| Get path ------------------| pwd --| chdir --|
-| 
-
+Therefore, in order to get your path in the windows powershell, you would use the `chdir` command instead of `pwd`
