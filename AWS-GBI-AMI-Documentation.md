@@ -2326,3 +2326,79 @@ For information relevant to running QIIME 2 (how data or plots are stored), chec
 
 ***
 ***
+
+### MaSuRCA
+**Date:** 11/11/2021
+
+**Verification of installation:**
+```
+(qiime2-2021.4) ubuntu@ip-172-31-52-167:~$ which masurca 
+/usr/local/bin/masurca
+```
+**Version of the software on the AMI:**
+```
+(qiime2-2021.4) ubuntu@ip-172-31-52-167:~$ masurca --version
+version 4.0.4
+```
+**Process for Installation:**
+On your personal or lab computer, download the most recent distribution from link above and then copy it to the EC2 instance
+```
+$ scp -i /path/to/keypairs/keypair.pem local/path/to/MaSuRCA-release.tar.gz ubuntu@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com
+```
+Then back on the EC2 instance, unzip and install it using the following commands:
+```
+$ tar -zxvf MaSuRCA-4.0.3.tar.gz 
+$ cd MaSuRCA-4.0.3/
+$ BOOST_ROOT=install ./install.sh
+```
+**Software Example of Use:**
+
+MaSuRCA is run by creating a config file and then using the command masurca [config-file]. After running this command, masurca will build a bash script called assemble.sh, which you can run by going into the directory you want to do the assembly in and using that script. In the following examples I use an old version of MaSuRCA (v3.4.2) because I was having issues with the newest release. In theory the newer release does not require the config file for simple assemblies, but it is probably best practice to use it because it requires a better understanding to the user of what parameters there are to change.
+
+An example of a masurca config file can be found here: https://github.com/Green-Biome-Institute/AWS/blob/master/masurca_config_ex
+
+Running MaSuRCA with a config file example:
+```
+# Navigate to your assembly directory
+$ cd
+$ cd athaliana-assembly
+
+# List what's in the directory athaliana-assembly
+athaliana-assembly$ ls
+athaliana-assembly
+
+# run the masurca command
+athaliana-assembly$ ../MaSuRCA-3.4.2/bin/masurca athaliana-config.txt
+
+# check to see if bash assembly.sh script was created
+athaliana-assembly$ ls
+ athaliana-assembly    assemble.sh
+
+# run the MaSuRCA assembler using the assemble.sh script
+athaliana-assembly$ ./assemble.sh
+```
+example command without a config file:
+```
+$ MaSuRCA-4.0.4/bin/masurca -t 16 -i athal-data/short-read/SRR1946554_1.fastq.gz,athal-data/short-read/SRR1946554_2.fastq.gz -r athal-data/long-read/SRR11968809.fastq.gz 
+```
+Because you aren't using a configuration file, which includes further information about the run, you must use some flags to provide further information:
+```
+t = threads
+i = no config file input, the following files will be the paired-end illumina reads
+r = the file after this indicates the path to a certain sequencing data
+```
+
+**Description of Software:**
+
+From the github: 
+
+“The MaSuRCA (Maryland Super Read Cabog Assembler) genome assembly and analysis toolkit contains of MaSuRCA genome assembler, QuORUM error corrector for Illumina data, POLCA genome polishing software, Chromosome scaffolder, jellyfish mer counter, and MUMmer aligner. The usage instructions for the additional tools that are exclusive to MaSuRCA, such as POLCA and Chromosome scaffolder are provided at the end of this Guide.
+
+The MaSuRCA assembler combines the benefits of deBruijn graph and Overlap-Layout-Consensus assembly approaches. Since version 3.2.1 it supports hybrid assembly with short Illumina reads and long high error PacBio/MinION data.“
+
+For more information check:
+The MaSuRCA github: [https://github.com/alekseyzimin/masurca ](https://github.com/alekseyzimin/masurca )
+The GBI wiki page for MaSuRCA: [https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-MaSuRCA-on-EC2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-MaSuRCA-on-EC2)
+
+***
+***
