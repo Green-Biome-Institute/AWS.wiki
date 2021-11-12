@@ -26,7 +26,7 @@ Bash is the program that is running in your command line window. It is what take
 
 ## Bash Scripts
 
-One main feature of bash that is so powerful is the fact that it doesn't have to just take one command at a time as you type it. It can follow what is known as a script. A script is a file that can simply be thought of as a series of instructions. Let’s look at a really simple one. Navigate into the `ex6` directory and read out the file multi-echo.sh using `cat`. This is the output:
+One main feature of bash that is so powerful is the fact that it doesn't have to just take one command at a time as you type it. It can follow what is known as a script. A script is a file that can simply be thought of as a series of instructions. Let’s look at a really simple one. Navigate into the `ex6-dir` directory and read out the file multi-echo.sh using `cat`. This is the output:
 ```
 #!/bin/bash
 
