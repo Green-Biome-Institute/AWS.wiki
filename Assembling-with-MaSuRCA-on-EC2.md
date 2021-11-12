@@ -82,9 +82,9 @@ athaliana-assembly
     - athaliana-assembly$ ./assemble.sh
 ```
 
+example command without a config file:
 
 ```
-example command without a config file:
     - $ MaSuRCA-4.0.4/bin/masurca -t 16 -i athal-data/short-read/SRR1946554_1.fastq.gz,athal-data/short-read/SRR1946554_2.fastq.gz -r athal-data/long-read/SRR11968809.fastq.gz 
 
 # Because you aren't using a configuration file, which includes further information about the run, 
