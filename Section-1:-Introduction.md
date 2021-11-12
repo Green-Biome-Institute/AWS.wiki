@@ -45,13 +45,13 @@ For the live teaching of this module, commands will be sent out at the beginning
 
 Comparing the terminal navigation to navigating your desktop folders. Do not worry about remembering these commands immediately, this example is simply to see how the terminal is similar to the computer you already use. Using the command: 
 
-`$ cd ex1-folder`
+`$ cd ex1-dir`
 
-You can see that the terminal enters the folder named “ex1-folder.” Then by using:
+You can see that the terminal enters the folder named “ex1-dir.” Then by using:
 
 `$ ls `
 
-You will list the contents of ex1-folder. The contents will be the files separated by spaces that show up under the command you just entered. This folder has two files named `count.sh` and `multi-variable-assembly.sh`. Doing these two actions is the same as double-clicking a folder on your desktop computer, opening that folder up, and seeing the contents. Within the folder is a file named count.sh. We will use the following command to read that file:
+You will list the contents of ex1-dir. The contents will be the files separated by spaces that show up under the command you just entered. This folder has two files named `count.sh` and `multi-variable-assembly.sh`. Doing these two actions is the same as double-clicking a folder on your desktop computer, opening that folder up, and seeing the contents. Within the folder is a file named count.sh. We will use the following command to read that file:
 
 `$ cat count.sh`
 
@@ -71,7 +71,7 @@ You can see that the output prints out the numbers 1 through 10! This is all thi
 
 You saw before that there is another file in this directory named `multi-variable-assembly.sh`. Instead of reading its contents, let’s just run it:
 
-`$ ./ex1-folder/multi-variable-assembly.sh`
+`$ ./ex1-dir/multi-variable-assembly.sh`
 
 You can see the output here is similar to that of the “count.sh” program, except instead of just counting to 10, it is showing a progress bar as it does a fake “assembly” using the ABySS genome assembler using a different “k-mer” value (a program and variable we will get to later). You can immediately see how if you need to run a program multiple times or customize the inputs to it, this can be set up at the very beginning and done once, without having to keep coming back to your computer and changing one small variable. For example, if you needed to run a program several times in a row and it takes 2 hours to run (instead of the 1 second in this example program), then you could set it up to run overnight, and when you come back to the lab in the morning, you will have all your results!
 
