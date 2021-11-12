@@ -2020,3 +2020,66 @@ Commands within the dad2 R package can then be found in the manual (listed below
 Github: [https://benjjneb.github.io/dada2/tutorial.html](https://benjjneb.github.io/dada2/tutorial.html)
 
 Dad2 manual: [https://www.bioconductor.org/packages/release/bioc/manuals/dada2/man/dada2.pdf](https://www.bioconductor.org/packages/release/bioc/manuals/dada2/man/dada2.pdf)
+
+
+***
+***
+
+### GATK
+**Date:** 11/11/2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which gatk
+/usr/local/bin/gatk
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ gatk --version
+Using GATK jar /home/ubuntu/GBI-software/GATK/gatk/build/libs/gatk-package-4.2.2.0-SNAPSHOT-local.jar
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -jar /home/ubuntu/GBI-software/GATK/gatk/build/libs/gatk-package-4.2.2.0-SNAPSHOT-local.jar --version
+The Genome Analysis Toolkit (GATK) v4.2.2.0-SNAPSHOT
+HTSJDK Version: 2.24.1
+Picard Version: 2.25.4
+```
+**Process for Installation:**
+Clone the GATK github to your computer
+Enter the GATK repo
+Use `./gradlew bundle`
+
+**Software Example of Use:**
+There are a lot of different tools within this toolkit. In order to check out the full list, look here:
+https://gatk.broadinstitute.org/hc/en-us/articles/4405443524763--Tool-Documentation-Index
+
+The basic syntax for using one of these commands is 
+```
+ gatk AnyTool toolArgs
+```
+You can get help with gatk itself using
+```
+gatk --help
+```
+Or with a specific tool within it using
+```
+gatk [tool] --help
+```
+To get the full list of tools from within the command line use:
+```
+gatk --list
+```
+**Description of Software:**
+
+The Genome Analysis Toolkit (GATK) from the Broad Institute:
+[https://gatk.broadinstitute.org/hc/en-us](https://gatk.broadinstitute.org/hc/en-us)
+
+From the website:
+“A genomic analysis toolkit focused on variant discovery.
+The GATK is the industry standard for identifying SNPs and indels in germline DNA and RNAseq data. Its scope is now expanding to include somatic short variant calling, and to tackle copy number (CNV) and structural variation (SV). In addition to the variant callers themselves, the GATK also includes many utilities to perform related tasks such as processing and quality control of high-throughput sequencing data, and bundles the popular Picard toolkit.
+
+These tools were primarily designed to process exomes and whole genomes generated with Illumina sequencing technology, but they can be adapted to handle a variety of other technologies and experimental designs. And although it was originally developed for human genetics, the GATK has since evolved to handle genome data from any organism, with any level of ploidy.”
+
+More information can be found on the github: [https://github.com/broadinstitute/gatk](https://github.com/broadinstitute/gatk)
+
+***
+***
