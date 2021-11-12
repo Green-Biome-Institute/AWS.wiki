@@ -2451,5 +2451,52 @@ Or the following links as well:
 [https://banana-slug.soe.ucsc.edu/_media/lecture_notes:soap_team2_report.pdf](https://banana-slug.soe.ucsc.edu/_media/lecture_notes:soap_team2_report.pdf)
 
 [https://home.cc.umanitoba.ca/~psgendb/doc/SOAP/SOAPdenovo-Trans-UsersGuide.html](https://home.cc.umanitoba.ca/~psgendb/doc/SOAP/SOAPdenovo-Trans-UsersGuide.html)
+
+***
+***
+
+### Genome Tools
+**Date:** 11/11/2021
+
+**Verification of installation:**
+```
+(qiime2-2021.4) ubuntu@ip-172-31-52-167:~$ which gt
+/usr/local/bin/gt
+```
+**Version of the software on the AMI:**
+```
+(qiime2-2021.4) ubuntu@ip-172-31-52-167:~$ gt --version
+gt (GenomeTools) 1.6.2
+Copyright (c) 2003-2016 G. Gremme, S. Steinbiss, S. Kurtz, and CONTRIBUTORS
+Copyright (c) 2003-2016 Center for Bioinformatics, University of Hamburg
+See LICENSE file or http://genometools.org/license.html for license details.
+
+Used compiler: cc (Ubuntu 9.3.0-17ubuntu1~20.04) 9.3.0
+Compile flags:  -g -Wall -Wunused-parameter -pipe -fPIC -Wpointer-arith -Wno-unknown-pragmas -O3 -Werror
+```
+**Process for Installation:**
+```
+(qiime2-2021.4) ubuntu@ip-172-31-52-167:~$ sudo apt-get install genometools
+(qiime2-2021.4) ubuntu@ip-172-31-52-167:~$ sudo apt-get install libgenometools0
+(qiime2-2021.4) ubuntu@ip-172-31-52-167:~$ sudo apt-get install libgenometools0-dev
+```
+**Software Example of Use:**
+
+Basic syntax:
+```
+gt [option ...] [tool | script] [argument ...]
+```
+This software contains numerous tools. In order to list them, use:
+```
+$ gt --help
+```
+**Description of Software:**
+
+Further information found in
+The website: [http://genometools.org/index.html](http://genometools.org/index.html)
+Within this, their is documentation for the tools: [http://genometools.org/tools.html](http://genometools.org/tools.html)
+The github: [https://github.com/genometools/genometools ](https://github.com/genometools/genometools )
+The development guide: [http://genometools.org/documents/devguide.pdf](http://genometools.org/documents/devguide.pdf)
+
 ***
 ***
