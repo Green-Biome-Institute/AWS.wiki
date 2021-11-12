@@ -2126,3 +2126,47 @@ For more information look at the github: [https://github.com/angsd/angsd](https:
 
 ***
 ***
+
+### SPAdes
+**Date:** 11/11/2021
+
+**Verification of installation:**
+
+Because this software packages a handful of different commands, I added the ni folder within the SPAdes installation directory to the PATH using the .bashrc file
+```
+(base) ubuntu@ip-172-31-52-167:~$ which spades.py
+/home/ubuntu/GBI-software/SPAdes/SPAdes-3.15.3/bin//spades.py
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ spades.py --version
+SPAdes genome assembler v3.15.3
+```
+**Process for Installation:**
+```
+$ wget http://cab.spbu.ru/files/release3.15.3/SPAdes-3.15.3-Linux.tar.gz
+$ tar -xzf SPAdes-3.15.3-Linux.tar.gz
+$ cd SPAdes-3.15.3-Linux/bin/
+```
+Then I added the bin folder within the SPAdes installation directory to the PATH using the `.bashrc` file
+
+**Software Example of Use:**
+
+Basic command syntax:
+```
+Usage: spades.py [options] -o <output_dir>
+```
+This assembler is extremely well documented. Go to the manual on the github (linked below), and select the blue link to [3. Running SPAdes]. 
+
+**Description of Software:**
+
+Github: [https://github.com/ablab/spades](https://github.com/ablab/spades)
+
+From the git summary: 
+
+“The current version of SPAdes works with Illumina or IonTorrent reads and is capable of providing hybrid assemblies using PacBio, Oxford Nanopore and Sanger reads. You can also provide additional contigs that will be used as long reads.
+
+Version 3.15.3 of SPAdes supports paired-end reads, mate-pairs and unpaired reads. SPAdes can take as input several paired-end and mate-pair libraries simultaneously. Note, that SPAdes was initially designed for small genomes. It was tested on bacterial (both single-cell MDA and standard isolates), fungal and other small genomes. SPAdes is not intended for larger genomes (e.g. mammalian size genomes). For such purposes you can use it at your own risk.“
+
+***
+***
