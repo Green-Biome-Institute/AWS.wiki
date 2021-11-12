@@ -2170,3 +2170,81 @@ Version 3.15.3 of SPAdes supports paired-end reads, mate-pairs and unpaired read
 
 ***
 ***
+
+### VEGAN
+**Date:** 11/11/2021
+
+**PATH of installation:**
+```
+/usr/local/lib/R/site-library
+```
+**Version of the software on the AMI:**
+
+2.5.7:
+```
+> library(vegan)
+Loading required package: permute
+Loading required package: lattice
+This is vegan 2.5-7
+```
+**Process for Installation:**
+
+Downloading R 
+```
+ubuntu@ip-172-31-58-54:~$ sudo apt update -qq
+ubuntu@ip-172-31-58-54:~$ sudo apt install --no-install-recommends software-properties-common dirmngr
+ubuntu@ip-172-31-58-54:~$ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E298A3A825C0D65DFD57CBB651716619E084DAB9
+ubuntu@ip-172-31-58-54:~$ sudo add-apt-repository "deb https://cloud.r-project.org/bin/linux/ubuntu focal-cran40/"
+ubuntu@ip-172-31-58-54:~$ sudo apt install --no-install-recommends r-base
+```
+Then to add the repository with VEGAN I:
+
+Go into the R prompt as root:
+```
+ubuntu@ip-172-31-52-167:~$ sudo R
+```
+And download the package:
+```
+install.packages("vegan")
+```
+**Software Example of Use:**
+
+It is installed within the folder:
+```
+/usr/local/lib/R/site-library
+```
+You can access/use its functions by either opening up an R session and using its functions within that session or by using Rscript to execute a script written in R that uses VEGAN functions.
+
+For the first method, in the command line, type:
+```
+$ R
+```
+This will create an R session within the command line. 
+
+The prompt will change from the bash prompt
+```
+$
+```
+to the R prompt:
+```
+>
+```
+ Now to use the VEGAN functions, use the syntax "package::package-module". For example, to use of the first modules in VEGAN, called "adipart":
+```
+> vegan::adipart(...)
+```
+where (...) represents the input variables for that function (which can be found in the documentation at [https://cran.r-project.org/web/packages/vegan/vegan.pdf](https://cran.r-project.org/web/packages/vegan/vegan.pdf))
+
+**Description of Software:**
+
+From the documentation:
+“The vegan package provides tools for descriptive community ecology. It has most basic functions of diversity analysis, community ordination and dissimilarity analysis. Most of its multivariate tools can be used for other data types as well.
+
+The functions in the vegan package contain tools for diversity analysis, ordination methods and tools for the analysis of dissimilarities. Together with the labdsv package, the vegan package provides most standard tools of descriptive community analysis. Package ade4 provides an alternative comprehensive package, and several other packages complement vegan and provide tools for deeper analysis in specific fields. Package BiodiversityR provides a GUI for a large subset of vegan functionality”
+
+For more information check
+The docs: [https://cran.r-project.org/web/packages/vegan/vegan.pdf](https://cran.r-project.org/web/packages/vegan/vegan.pdf)
+The github: [https://github.com/vegandevs/vegan/](https://github.com/vegandevs/vegan/)
+
+***
+***
