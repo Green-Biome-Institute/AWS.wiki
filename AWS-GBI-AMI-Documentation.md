@@ -2083,3 +2083,46 @@ More information can be found on the github: [https://github.com/broadinstitute/
 
 ***
 ***
+
+### ANGSD
+**Date:** 11/11/2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which angsd
+/usr/local/bin/angsd
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ angsd --version
+	-> angsd version: 0.935-51-g48e3d61 (htslib: 1.10.2-3) build(Aug 25 2021 04:04:31)
+```
+**Process for Installation:**
+```
+$ git clone https://github.com/angsd/angsd.git;
+$ cd angsd
+$ make
+```
+**Software Example of Use:**
+
+From [http://www.popgen.dk/angsd/index.php/ANGSD](http://www.popgen.dk/angsd/index.php/ANGSD)
+
+Basic syntax:
+```
+./angsd [OPTIONS]
+```
+Example of allele frequency estimated from genotype likelihoods with bam files as input using 10 threads
+```
+./angsd -out outFileName -bam bam.filelist -GL 1 -doMaf 1 -doMajorMinor 1 -nThreads 10
+```
+**Description of Software:**
+
+The title is quite concise as far as the function of this package: it is the Analysis of Next Gen Sequencing Data (ANGSD). 
+
+From their paper ([https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-014-0356-4](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-014-0356-4)):
+This program can calculate various summary statistics, and perform association mapping and population genetic analyses utilizing the full information in next generation sequencing data by working directly on the raw sequencing data or by using genotype likelihoods.
+
+For more information look at the github: [https://github.com/angsd/angsd](https://github.com/angsd/angsd)
+
+***
+***
