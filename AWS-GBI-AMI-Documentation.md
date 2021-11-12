@@ -2402,3 +2402,54 @@ The GBI wiki page for MaSuRCA: [https://github.com/Green-Biome-Institute/AWS/wik
 
 ***
 ***
+
+### SOAPDenovo2
+**Date:** 11/11/2021
+
+**Verification of installation:**
+```
+(qiime2-2021.4) ubuntu@ip-172-31-52-167:~$ which soapdenovo2-127mer 
+/usr/bin/soapdenovo2-127mer
+```
+**Version of the software on the AMI:**
+```
+(qiime2-2021.4) ubuntu@ip-172-31-52-167:~$ soapdenovo2-127mer --help
+
+Version 2.04: released on July 13th, 2012
+Compile Mar 22 2020	15:58:14
+```
+**Process for Installation:**
+```
+$ sudo apt install soapdenovo2
+```
+**Software Example of Use:**
+
+A basic command for SOAPdenovo2 looks like:
+```
+soapdenovo2-127mer all -s /path/to/config-file -K [k-mer-value] -p [num-threads] -o /path/to/assembly/directory/assembly-output-filename 1>assembly.log 2>assembly.err.
+```
+
+For lots more information, check out the GBI page dedicated to SOAPdenovo here!: 
+[https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-SOAPdenovo2-on-EC2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-SOAPdenovo2-on-EC2)
+
+**Description of Software:**
+
+There is lots of information about SOAPdenovo2. 
+
+A good entry point is the GBI soapdenovo2 github wiki: 
+
+[https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-SOAPdenovo2-on-EC2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-SOAPdenovo2-on-EC2)
+
+For more information, use the `--help` command and go to the SOAPdenovo2 github page:
+
+[https://github.com/aquaskyline/SOAPdenovo2](https://github.com/aquaskyline/SOAPdenovo2)
+
+Or the following links as well:
+
+[http://manpages.ubuntu.com/manpages/xenial/man1/soapdenovo-63mer.1.html](http://manpages.ubuntu.com/manpages/xenial/man1/soapdenovo-63mer.1.html)
+
+[https://banana-slug.soe.ucsc.edu/_media/lecture_notes:soap_team2_report.pdf](https://banana-slug.soe.ucsc.edu/_media/lecture_notes:soap_team2_report.pdf)
+
+[https://home.cc.umanitoba.ca/~psgendb/doc/SOAP/SOAPdenovo-Trans-UsersGuide.html](https://home.cc.umanitoba.ca/~psgendb/doc/SOAP/SOAPdenovo-Trans-UsersGuide.html)
+***
+***
