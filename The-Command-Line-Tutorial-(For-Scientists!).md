@@ -38,5 +38,5 @@ There are 9 sections in this Command Line Tutorial. They will be broken up into 
 [List of Vocabulary and Commands](https://github.com/Green-Biome-Institute/AWS/wiki/Vocabulary-and-Commands-Covered)
 
 ### MacOS _vs_ Linux _vs_ Windows
-What to do if your personal computer is _not_ Linux?
+[What to do if your personal computer is _not_ Linux?](https://github.com/Green-Biome-Institute/AWS/wiki/What-to-do-if-your-personal-computer-is-not-Linux%3F)
 
