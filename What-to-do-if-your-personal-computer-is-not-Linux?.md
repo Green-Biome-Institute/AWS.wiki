@@ -16,7 +16,10 @@ Windows is a different story. While it did start as a Unix operating system, it 
 The CLI on windows is called "PowerShell" instead of "terminal". You can find it in your applications folder.
 
 Here are the name of commands that do the same actions as ones we've learned in Linux:
+
 The first command is in Windows PowerShell, the second command is Linux/MacOS, and the third column is a description of what the command does.
+
+`Windows` `Linux` Description
 1.	`dir`	        `ls -l`	                Directory listing
 2.	`ren`	        `mv`	                Rename a file
 3.	`copy`	        `cp`	                Copying a file
