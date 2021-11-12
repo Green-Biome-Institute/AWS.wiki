@@ -2248,3 +2248,81 @@ The github: [https://github.com/vegandevs/vegan/](https://github.com/vegandevs/v
 
 ***
 ***
+
+### QIIME2
+**Date:** 11/11/2021
+
+**Verification of installation:**
+```
+(qiime2-2021.4) ubuntu@ip-172-31-52-167:~/GBI-software/QIIME2$ which qiime 
+/home/ubuntu/dependency-software/miniconda3/envs/qiime2-2021.4/bin/qiime
+```
+**Version of the software on the AMI:**
+```
+(qiime2-2021.4) ubuntu@ip-172-31-52-167:~/GBI-software/QIIME2$ qiime info
+System versions
+Python version: 3.8.8
+QIIME 2 release: 2021.4
+QIIME 2 version: 2021.4.0
+q2cli version: 2021.4.0
+
+Installed plugins
+alignment: 2021.4.0
+composition: 2021.4.0
+cutadapt: 2021.4.0
+dada2: 2021.4.0
+deblur: 2021.4.0
+demux: 2021.4.0
+diversity: 2021.4.0
+diversity-lib: 2021.4.0
+emperor: 2021.4.0
+feature-classifier: 2021.4.0
+feature-table: 2021.4.0
+fragment-insertion: 2021.4.0
+gneiss: 2021.4.0
+longitudinal: 2021.4.0
+metadata: 2021.4.0
+phylogeny: 2021.4.0
+quality-control: 2021.4.0
+quality-filter: 2021.4.0
+sample-classifier: 2021.4.0
+taxa: 2021.4.0
+types: 2021.4.0
+vsearch: 2021.4.0
+```
+**Process for Installation:**
+```
+$ conda update conda
+$ conda install wget
+$ wget https://data.qiime2.org/distro/core/qiime2-2021.8-py38-linux-conda.yml
+$ conda env create -n qiime2-2021.8 --file qiime2-2021.8-py38-linux-conda.yml
+# OPTIONAL CLEANUP
+$ rm qiime2-2021.8-py38-linux-conda.yml
+$ conda activate qiime2-2021.8
+```
+The website for qiime2 recommended to install this software within a virtual environment. All this means is that in order to use it, you must activate the conda environment that was created during installation with qiime2 in it!
+
+**Software Example of Use:**
+
+The syntax for running the software is:
+```
+qiime [OPTIONS] COMMAND [ARGS]...
+```
+To get a list of the associated tools and commands use
+```
+$ qiime --help
+```
+And
+```
+$ qiime tools
+```
+
+**Description of Software:**
+
+From the documentation ([https://docs.qiime2.org/2021.8/](https://docs.qiime2.org/2021.8/)):
+“QIIME 2 is a powerful, extensible, and decentralized microbiome analysis package with a focus on data and analysis transparency. QIIME 2 enables researchers to start an analysis with raw DNA sequence data and finish with publication-quality figures and statistical results.”
+
+For information relevant to running QIIME 2 (how data or plots are stored), check out the concepts page of the manual: [https://docs.qiime2.org/2021.8/concepts/](https://docs.qiime2.org/2021.8/concepts/)
+
+***
+***
