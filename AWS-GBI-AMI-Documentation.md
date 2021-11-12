@@ -2500,3 +2500,61 @@ The development guide: [http://genometools.org/documents/devguide.pdf](http://ge
 
 ***
 ***
+
+### NGS Tools
+**Date:** 11/11/2021
+
+**Verification of installation:**
+
+The PATH of the base directory for NGS tools is:
+```
+/home/ubuntu/GBI-software/ngsTools
+ ```
+However, the PATH for each of the tools within it is in their respective directories.
+
+**Version of the software on the AMI:**
+
+There isn’t a release version for this because it is a series of different tools within the name “NGS tools”
+
+**Process for Installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ mkdir ngsTools
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ cd ngsTools/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/ngsTools$ git clone --recursive https://github.com/mfumagalli/ngsTools.git
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/ngsTools$ cd ngsTools/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/ngsTools/ngsTools$ make
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/ngsTools/ngsTools$ make test
+```
+**Software Example of Use:**
+
+In order to use the tools within NGS tools, you will need to go into the NGS tools directory at the following path:
+```
+$ cd /home/ubuntu/GBI-software/ngsTools
+```
+Then from there you can enter into the specific tool you want to use. For example, to use `ngsPopGen`, you would use
+```
+$ cd ngsPopGen
+```
+Then list the contents of this directory and you will find a couple different commands (they will be in green lettering):
+```
+$ ls
+```
+In order to use a specific tool here, you will use the command with a period and forward slash before it like so with the command `ngsCovar`:
+```
+$ ./ngsCovar 
+```
+In order to get help with each of these commands, simply enter the command like that with no options and it will return an output with all the possible options and input values necessary to run it!
+
+**Description of Software:**
+
+From the git:
+
+“NGS (Next-Generation Sequencing) technologies have revolutionised population genetic research by enabling unparalleled data collection from the genomes or subsets of genomes from many individuals. Current technologies produce short fragments of sequenced DNA called reads that are either de novo assembled or mapped to a pre-existing reference genome. This leads to chromosomal positions being sequenced a variable number of times across the genome. This parameter is usually referred to as the sequencing depth. Individual genotypes are then inferred from the proportion of nucleotide bases covering each site after the reads have been aligned.”
+
+For further information, check out the github here:
+[https://github.com/mfumagalli/ngsTools](https://github.com/mfumagalli/ngsTools)
+
+Links to all the tools within `ngsTools` are on that github above, so if you have questions regarding the individual tools, go to that github and click on the link that will take you to the documentation/repository of that specific tool!
+​​
+***
+***
