@@ -2603,3 +2603,36 @@ Further documentation can be found on the github here: [https://github.com/usade
 Or in the manual here: [http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf](http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf)
 
 
+***
+***
+
+### MEGAN
+**Date:** 11/11/2021
+
+**Verification of installation:**
+```
+/home/ubuntu/GBI-software/MEGAN
+```
+**Version of the software on the AMI:**
+
+Megan6
+
+**Process for Installation:**
+
+[https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/megan6](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/megan6)
+
+**Software Example of Use:**
+
+This software will be available via the command line interface, however it will actually be far easier to use with its dedicated GUI. If there are specific commands within MEGAN you would like to use to automate an analysis (maybe by having it run directly after something else), that can be done. However if you can it would be better to use the GUI. To do this you would click the link in the installation section above, download and install MEGAN on your or your lab computer, and then open it up (you can do this by using `./MEGAN` in the directory where you have installed it.
+
+**Description of Software:**
+
+The MEGAN6 manual: [https://software-ab.informatik.uni-tuebingen.de/download/megan6/manual.pdf](https://software-ab.informatik.uni-tuebingen.de/download/megan6/manual.pdf)
+
+Introductory video to MEGAN6: [https://www.youtube.com/watch?v=2-4th7O0rOU&feature=youtu.be](https://www.youtube.com/watch?v=2-4th7O0rOU&feature=youtu.be)
+
+From the manual:
+“Typically, after generating a RMA file (read-match archive) from a BLAST file, the user will then interact with the program, using the Find toolbar to determine the presence of key species, collapsing or un-collapsing nodes to produce summary statistics and using the Inspector window to look at the details of the matches that are the basis of the assignment of reads to taxa. The assignment of reads to taxa is computed using the LCA-assignment algorithm, see [10] for details. In addition to taxonomic binning, MEGAN also allows functional analysis. Another main feature is the comparison of samples. There are a number of tools for graphing data, and for import and export of data. The Community Edition of MEGAN provides a graphical user interface to allow the interactively explore and analyze their samples.”
+
+
+***
