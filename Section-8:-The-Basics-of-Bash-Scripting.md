@@ -64,7 +64,7 @@ outputs:
 1. #!/bin/bash
 2. 
 3. for (( i=1; i<100001; i=i+1)); do
-4.     echo $i
+4.     echo $i >> mydata.txt
 5. done
 ```
 
