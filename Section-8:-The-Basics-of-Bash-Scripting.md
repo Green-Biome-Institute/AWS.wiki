@@ -68,7 +68,7 @@ outputs:
 5. done
 ```
 
-Starting with line number (1), this is called a “bash shebang” and it tells the system (your computer) how it should interpret the rest of the file. Basically, it is telling your computer what language to use when executing the instructions that will follow (in this case, it is telling it to execute the following instructions in “bash”). You will need this at the top of any bash script.
+Starting with line number (1), this is called a “bash shebang” and it tells the system (your computer) how it should interpret the rest of the file. Basically, it is telling your computer what language to use when executing the instructions that will follow (in this case, it is telling it to execute the following instructions in “bash”). You should use this at the top of any bash script.
 
 ## For Loops
 
