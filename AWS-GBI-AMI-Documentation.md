@@ -1959,3 +1959,64 @@ Github: [https://github.com/mothur/mothur](https://github.com/mothur/mothur)
 
 ***
 ***
+
+### Dada2
+**Date:** 11/11/2021
+
+**Verification of installation:**
+```
+/usr/local/lib/R/site-library
+```
+**Version of the software on the AMI:**
+```
+> library(dada2); packageVersion("dada2")
+Loading required package: Rcpp
+[1] ‘1.20.0’
+```
+**Process for Installation:**
+
+In order to install you need
+
+R 3.6.1 or newer (√)
+
+Bioconductor v3.10 
+https://www.bioconductor.org/install/
+
+To install core packages, type the following in an R command window:
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+BiocManager::install()
+I said ‘a’ for updating all the old packages (which looks like just refers to one called ‘tibble’)
+
+The downloaded source packages are in
+	‘/tmp/Rtmpy74zIP/downloaded_packages’
+
+For rcurl
+In bash
+$ sudo apt-get install libcurl4-gnutls-dev
+Then 
+$ sudo R
+> install.packages(“RCurl”)
+> BiocManager::install("GenomeInfoDb")
+> BiocManager::install("Biostrings")
+> BiocManager::install("Rhtslib")
+Lastly
+> BiocManager::install("dada2")
+Success!
+
+**Software Use:**
+This software is an R package, so in order to use it you either go through an R session using the command 'R' and then importing the package:
+```
+$ R
+# then
+> library(dada2)
+```
+or use Rscript.
+
+Commands within the dad2 R package can then be found in the manual (listed below)
+
+**Description of Software:**
+
+Github: [https://benjjneb.github.io/dada2/tutorial.html](https://benjjneb.github.io/dada2/tutorial.html)
+
+Dad2 manual: [https://www.bioconductor.org/packages/release/bioc/manuals/dada2/man/dada2.pdf](https://www.bioconductor.org/packages/release/bioc/manuals/dada2/man/dada2.pdf)
