@@ -2788,3 +2788,95 @@ _Nicolas Dierckxsens, Patrick Mardulyn, Guillaume Smits, NOVOPlasty: de novo ass
 
 ***
 ***
+
+### ChloroExtractor
+**Date:** 11/13/2021
+
+**Verification of installation:**
+
+Since there is a GNU core utility also called ptx, I am unable to install this system wide. The path to the executable command to use Chloro Extractor is:
+```
+(base) ubuntu@ip-172-31-52-167:~$ ./GBI-software/chloroExtractor/bin/ptx
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ ./GBI-software/chloroExtractor/bin/ptx --version
+v1.0.9
+```
+**Process for Installation:**
+
+There are quite a few dependencies for this software. These include:
+* Jellyfish (2.2.4)
+* Spades (v3.10.1)
+* bowtie2 (2.2.6)
+* NCBI-Blast+ (2.2.31+)
+* Samtools (0.1.19-96b5f2294a)
+* Bedtools (v2.25.0)
+* GNU R (3.2.3)
+* Ghostscript (9.18)
+* Python (2.7.12)
+* Perl (v5.22.1)
+
+Most of these have their own dedicated page / respective REAME on the AMI (or in the folder with all of these software-validation documents for the GBI AMI). For the ones not included in those documents:
+
+Ghostcript ([https://ghostscript.com/doc/9.55.0/Readme.htm](https://ghostscript.com/doc/9.55.0/Readme.htm)):
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/chloroExtractor$ sudo apt install ghostscript
+```
+The perl packages:
+* Moose (2.1604)
+* Log::Log4Perl (1.44)
+* Term::ProgressBar (2.17)
+* Graph (0.96)
+* IPC::Run (0.94)
+* File::Which (1.19)
+
+Which can be downloaded by doing:
+```
+(base) ubuntu@ip-172-31-52-167:~$ sudo cpanm Moose
+(base) ubuntu@ip-172-31-52-167:~$ sudo cpanm Log::Log4perl
+(base) ubuntu@ip-172-31-52-167:~$ sudo cpanm Term::ProgressBar
+(base) ubuntu@ip-172-31-52-167:~$ sudo cpanm Graph
+(base) ubuntu@ip-172-31-52-167:~$ sudo cpanm IPC::Run
+(base) ubuntu@ip-172-31-52-167:~$ sudo cpanm File::Which
+```
+Then, clone the git repository:
+```
+git clone --recursive https://github.com/chloroExtractorTeam/chloroExtractor
+```
+For some reason when I installed several of the perl packages they installed into the root perl folder (`/usr/local/share/perl/5.30.0`). I added this to the environment variable `PERL5LIB` and everything seems to work fine. So if you’re getting issues with perl modules not being installed or found, this would be something to check.
+
+**Software Example of Use:**
+
+The command to use ChloroExtractor is called `ptx`. As I mention in the verification of installation, there is a GNU core utility also called ptx, so I am unable to install this executable system wide. The path to the executable command to use Chloro Extractor is:
+```
+(base) ubuntu@ip-172-31-52-167:~$ ./GBI-software/chloroExtractor/bin/ptx --help
+```
+If, in the future, you think it would be helpful to have it system wide, you can use the following command:
+```
+sudo ln -s "/home/ubuntu/GBI-software/chloroExtractor/bin/ptx" ~/../../usr/local/bin/ptx-gbi
+```
+This will simulink the ptx command into a directory on the PATH, that will instead be named `ptx-gbi`. Therefore if you use this command, chloroextractor will be executable system wide by using the command `ptx-gbi <OPTIONS>`.
+
+This software requires a configuration file. To create a custom config file use
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/chloroExtractor/bin$ ./ptx --create-config
+```
+This config file is rather long so it may take some time to parse through and decide what you want to change, but if you are going to use this software, it is likely important that you do so.
+
+An example from the github of a command passing in the configuration file `ownptx.cfg` and the fastq files `FQ_1` and `FQ_2` looks like:
+```
+$ ./ptx -c ownptx.cfg -1 FQ_1 -2 FQ_2
+```
+Where the `-c` option signifies the next file with be the config file and `-1` and `-2` signify the files following will be your fastq_1 and fastq_2 files, respectively.
+
+I
+Description of Software:
+
+[https://github.com/chloroExtractorTeam/chloroExtractor](https://github.com/chloroExtractorTeam/chloroExtractor)
+
+From the github:
+“The chloroExtractor is a perl based program which provides a pipeline for DNA extraction of chloroplast DNA from whole genome plant data. Too huge amounts of chloroplast DNA can cast problems for the assembly of whole genome data. One solution for this problem can be a core extraction before sequencing, but this can be expensive. The chloroExtractor takes your whole genome data and extracts the chloroplast DNA, so you can have your different DNA separated easily by the chloroExractor. Furthermore the chloroExtractor takes the chloroplast DNA and tries to assemble it. This is possible because of the preserved nature of the chloroplasts primary and secondary structure. Through k-mer filtering the k-mers which contain the chloroplast sequences get extracted and can then be used to assemble the chloroplast on a guided assembly with several other chloroplasts."
+
+***
+***
