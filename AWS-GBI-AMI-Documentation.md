@@ -2635,5 +2635,156 @@ Introductory video to MEGAN6: [https://www.youtube.com/watch?v=2-4th7O0rOU&featu
 From the manual:
 “Typically, after generating a RMA file (read-match archive) from a BLAST file, the user will then interact with the program, using the Find toolbar to determine the presence of key species, collapsing or un-collapsing nodes to produce summary statistics and using the Inspector window to look at the details of the matches that are the basis of the assignment of reads to taxa. The assignment of reads to taxa is computed using the LCA-assignment algorithm, see [10] for details. In addition to taxonomic binning, MEGAN also allows functional analysis. Another main feature is the comparison of samples. There are a number of tools for graphing data, and for import and export of data. The Community Edition of MEGAN provides a graphical user interface to allow the interactively explore and analyze their samples.”
 
+***
+***
 
+### NovoPlasty
+**Date:** 11/17/2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which NOVOPlasty.pl 
+/home/ubuntu/dependency-software/miniconda3/bin/NOVOPlasty.pl
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ NOVOPlasty.pl 
+
+
+-----------------------------------------------
+NOVOPlasty: The Organelle Assembler
+Version 4.3.1
+Author: Nicolas Dierckxsens, (c) 2015-2020
+-----------------------------------------------
+```
+**Process for Installation:**
+
+Installed using conda, but I show how you can install it using git clone as well if that’s desirable in a future application:
+```
+(base) ubuntu@ip-172-31-52-167:~$ conda install novoplasty
+```
+or
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ git clone https://github.com/ndierckx/NOVOPlasty.git
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ cd NOVOPlasty/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/NOVOPlasty$ chmod +x NOVOPlasty4.3.1.pl 
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/NOVOPlasty$ chmod +x filter_reads.pl 
+```
+**Software Example of Use:**
+
+The command is accessible system wide. Example command (requires you to fill out the config file or make a copy of it, fill out the copy, and then pass that copy into the program using the `c` option):
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/NOVOPlasty$ NOVOPlasty.pl -c config.txt 
+```
+The example config file that is given can be found at `/home/ubuntu/GBI-software/NOVOPlasty/config.txt` or at the github (linked below). And for good measure, here is a copy of it:
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/NOVOPlasty$ cat config.txt 
+Project:
+-----------------------
+Project name          = Test
+Type                  = mito
+Genome Range          = 12000-22000
+K-mer                 = 33
+Max memory            = 
+Extended log          = 0
+Save assembled reads  = no
+Seed Input            = /path/to/seed_file/Seed.fasta
+Extend seed directly  = no
+Reference sequence    = /path/to/reference_file/reference.fasta (optional)
+Variance detection    = 
+Chloroplast sequence  = /path/to/chloroplast_file/chloroplast.fasta (only for "mito_plant" option)
+
+Dataset 1:
+-----------------------
+Read Length           = 151
+Insert size           = 300
+Platform              = illumina
+Single/Paired         = PE
+Combined reads        = 
+Forward reads         = /path/to/reads/reads_1.fastq
+Reverse reads         = /path/to/reads/reads_2.fastq
+Store Hash            =
+
+Heteroplasmy:
+-----------------------
+MAF                   = 
+HP exclude list       = 
+PCR-free              = 
+
+Optional:
+-----------------------
+Insert size auto      = yes
+Use Quality Scores    = no
+Output path           = 
+
+
+
+
+Project:
+-----------------------
+Project name         = Choose a name for your project, it will be used for the output files.
+Type                 = (chloro/mito/mito_plant) "chloro" for chloroplast assembly, "mito" for mitochondrial assembly and 
+                       "mito_plant" for mitochondrial assembly in plants.
+Genome Range         = (minimum genome size-maximum genome size) The expected genome size range of the genome.
+                       Default value for mito: 12000-20000 / Default value for chloro: 120000-200000
+                       If the expected size is know, you can lower the range, this can be useful when there is a repetitive
+                       region, what could lead to a premature circularization of the genome.
+K-mer                = (integer) This is the length of the overlap between matching reads (Default: 33). 
+                       If reads are shorter then 90 bp or you have low coverage data, this value should be decreased down to 23. 
+                       For reads longer then 101 bp, this value can be increased, but this is not necessary.
+Max memory           = You can choose a max memory usage, suitable to automatically subsample the data or when you have limited                      
+                       memory capacity. If you have sufficient memory, leave it blank, else write your available memory in GB
+                       (if you have for example a 8 GB RAM laptop, put down 7 or 7.5 (don't add the unit in the config file))
+Extended log         = Prints out a very extensive log, could be useful to send me when there is a problem  (0/1).
+Save assembled reads = All the reads used for the assembly will be stored in separate files (yes/no)
+Seed Input           = The path to the file that contains the seed sequence.
+Extend seed directly = This gives the option to extend the seed directly, instead of finding matching reads. Only use this when your seed 
+                       originates from the same sample and there are no possible mismatches (yes/no)
+Reference (optional) = If a reference is available, you can give here the path to the fasta file.
+                       The assembly will still be de novo, but references of the same genus can be used as a guide to resolve 
+                       duplicated regions in the plant mitochondria or the inverted repeat in the chloroplast. 
+                       References from different genus haven't been tested yet.
+Variance detection   = If you select yes, you should also have a reference sequence (previous line). It will create a vcf file                
+                       with all the variances compared to the give reference (yes/no)
+Chloroplast sequence = The path to the file that contains the chloroplast sequence (Only for mito_plant mode).
+                       You have to assemble the chloroplast before you assemble the mitochondria of plants!
+
+Dataset 1:
+-----------------------
+Read Length          = The read length of your reads.
+Insert size          = Total insert size of your paired end reads, it doesn't have to be accurate but should be close enough.
+Platform             = illumina/ion - The performance on Ion Torrent data is significantly lower
+Single/Paired        = For the moment only paired end reads are supported.
+Combined reads       = The path to the file that contains the combined reads (forward and reverse in 1 file)
+Forward reads        = The path to the file that contains the forward reads (not necessary when there is a merged file)
+Reverse reads        = The path to the file that contains the reverse reads (not necessary when there is a merged file)
+Store Hash           = If you want several runs on one dataset, you can store the hash locally to speed up the process (put "yes" to store the hashes locally)
+                       To run local saved files, goto te wiki section of the github page
+
+Heteroplasmy:
+-----------------------
+MAF                  = (0.007-0.49) Minor Allele Frequency: If you want to detect heteroplasmy, first assemble the genome without this option. Then give the resulting                         
+                       sequence as a reference and as a seed input. And give the minimum minor allele frequency for this option 
+                       (0.01 will detect heteroplasmy of >1%)
+HP exclude list      = Option not yet available  
+PCR-free             = (yes/no) If you have a PCR-free library write yes
+
+Optional:
+-----------------------
+Insert size auto     = (yes/no) This will finetune your insert size automatically (Default: yes)                               
+Use Quality Scores   = It will take in account the quality scores, only use this when reads have low quality, like with the    
+                       300 bp reads of Illumina (yes/no)
+Output path          = You can change the directory where all the output files will be stored.
+```
+**Description of Software:**
+
+Github: [https://github.com/ndierckx/NOVOPlasty](https://github.com/ndierckx/NOVOPlasty)
+“NOVOPlasty is a de novo assembler and heteroplasmy/variance caller for short circular genomes.”
+
+Abstract from the main NOVOplasty article:
+“The evolution in next-generation sequencing (NGS) technology has led to the development of many different assembly algorithms, but few of them focus on assembling the organelle genomes. These genomes are used in phylogenetic studies, food identification and are the most deposited eukaryotic genomes in GenBank. Producing organelle genome assembly from whole genome sequencing (WGS) data would be the most accurate and least laborious approach, but a tool specifically designed for this task is lacking. We developed a seed-and-extend algorithm that assembles organelle genomes from whole genome sequencing (WGS) data, starting from a related or distant single seed sequence. The algorithm has been tested on several new (Gonioctena intermedia and Avicennia marina) and public (Arabidopsis thaliana and Oryza sativa) whole genome Illumina data sets where it outperforms known assemblers in assembly accuracy and coverage. In our benchmark, NOVOPlasty assembled all tested circular genomes in less than 30 min with a maximum memory requirement of 16 GB and an accuracy over 99.99%. In conclusion, NOVOPlasty is the sole de novo assembler that provides a fast and straightforward extraction of the extranuclear genomes from WGS data in one circular high quality contig.”
+
+_Nicolas Dierckxsens, Patrick Mardulyn, Guillaume Smits, NOVOPlasty: de novo assembly of organelle genomes from whole genome data, Nucleic Acids Research, Volume 45, Issue 4, 28 February 2017, Page e18,_ [https://doi.org/10.1093/nar/gkw955](https://doi.org/10.1093/nar/gkw955)
+
+***
 ***
