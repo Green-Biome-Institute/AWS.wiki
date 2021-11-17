@@ -2880,3 +2880,49 @@ From the github:
 
 ***
 ***
+
+### GetOrganelle
+**Date:** 11/17/2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which get_organelle_from_reads.py
+/home/ubuntu/dependency-software/miniconda3/bin/get_organelle_from_reads.py
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ get_organelle_from_reads.py --version
+GetOrganelle v1.7.5
+```
+**Process for Installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ conda install -c bioconda getorganelle
+(base) ubuntu@ip-172-31-52-167:~$ get_organelle_config.py --add embplant_pt,embplant_mt
+```
+**Software Example of Use:**
+
+For a full example of use, check out this wiki page on the github: [https://github.com/Kinggerm/GetOrganelle/wiki/Example-1](https://github.com/Kinggerm/GetOrganelle/wiki/Example-1)
+
+Also, here are two example commands from the README that show the basic syntax of the command:
+```
+###  Embryophyta plant plastome, 2*(1G raw data, 150 bp) reads
+$ get_organelle_from_reads.py -1 sample_1.fq -2 sample_2.fq -s cp_seed.fasta -o plastome_output  -R 15 -k 21,45,65,85,105 -F embplant_pt
+```
+And
+```
+###  Embryophyta plant mitogenome
+$ get_organelle_from_reads.py -1 sample_1.fq -2 sample_2.fq -s mt_seed.fasta -o mitogenome_output  -R 30 -k 21,45,65,85,105 -F embplant_mt
+```
+
+**Description of Software:**
+
+The github can be found here: [https://github.com/Kinggerm/GetOrganelle](https://github.com/Kinggerm/GetOrganelle)
+
+It appears to be still actively updated, the last release was on May 13, 2021. The issues page is also fairly active so it shouldn’t be a problem to ask a question. 
+
+From the paper Jin, JJ., Yu, WB., Yang, JB. et al. GetOrganelle: a fast and versatile toolkit for accurate de novo assembly of organelle genomes. Genome Biol 21, 241 (2020). [https://doi.org/10.1186/s13059-020-02154-5](https://doi.org/10.1186/s13059-020-02154-5) :
+
+“GetOrganelle is a state-of-the-art toolkit to accurately assemble organelle genomes from whole genome sequencing data. It recruits organelle-associated reads using a modified “baiting and iterative mapping” approach, conducts de novo assembly, filters and disentangles the assembly graph, and produces all possible configurations of circular organelle genomes. For 50 published plant datasets, we are able to reassemble the circular plastomes from 47 datasets using GetOrganelle. GetOrganelle assemblies are more accurate than published and/or NOVOPlasty-reassembled plastomes as assessed by mapping. We also assemble complete mitochondrial genomes using GetOrganelle.”
+
+***
+***
