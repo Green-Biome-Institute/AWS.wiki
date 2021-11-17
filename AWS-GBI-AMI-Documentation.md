@@ -2926,3 +2926,88 @@ From the paper Jin, JJ., Yu, WB., Yang, JB. et al. GetOrganelle: a fast and vers
 
 ***
 ***
+
+### IOGA
+**Date:** 11/17/2021
+
+**Verification of installation:**
+
+This software requires Python2. In order to use this version of Pyhton I set up a virtual environment explained in the Process for Installation below. What this means is that in order to use this software (IOGA), you need to go into the following folder:
+```
+/home/ubuntu/GBI-software/IOGA
+```
+And use the following command:
+```
+$ conda activate IOGA-env-py2
+```
+This will load the environment with all the dependencies required for IOGA. Since this is the case, I am not making this software available system wide. Instead, in order to use it, you will need to go into the IOGA directory `/home/ubuntu/GBI-software/IOGA` and use it from there.
+
+Version of the software on the AMI:
+No release date or version listed in any of the documentation related to this software. The project is also no longer maintained, so the software currently installed is the latest release, which appears to have been updated in 2020. (Though this looks like a small update and the software itself is likely from 2017.)
+
+**Process for Installation:**
+
+This requires python2 so I am setting up a virtual environment called `IOGA-env-py2` that will have all the dependencies required within it to run IOGA.
+
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ conda create --name IOGA-env-py2 python=2.7
+```
+To activate this environment use:
+```
+$ conda activate IOGA-env-py2
+```
+Then within the environment I install the dependencies:
+```
+(IOGA-env-py2) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ conda install biopython
+(IOGA-env-py2) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ conda install bbmap
+(IOGA-env-py2) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ conda install soapdenovo2
+(IOGA-env-py2) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ conda install seqtk
+(IOGA-env-py2) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ conda install spades
+(IOGA-env-py2) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ conda install samtools # already installed from above dependency but making sure to update if necessary
+(IOGA-env-py2) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ sudo apt install ale
+(IOGA-env-py2) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ conda install picard
+(IOGA-env-py2) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ pip install wget
+(IOGA-env-py2) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ pip install matplotlib
+(IOGA-env-py2) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ sudo apt-get install -y libncurses5-dev
+```
+And then set up IOGA using:
+```
+(IOGA-env-py2) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ python setup_IOGA.py 
+```
+
+**Software Example of Use:**
+
+As previously mentioned, in order to use this software you will need to use the executable within the IOGA directory at:
+```
+/home/ubuntu/GBI-software/IOGA
+```
+Once here and after you have activated the conda environment `IOGA-env-py2` as shown how to do above, you can execute the IOGA command by using:
+```
+(IOGA-env-py2) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ python IOGA.py
+```
+For example, to get more information using the help option do:
+```
+(IOGA-env-py2) ubuntu@ip-172-31-52-167:~/GBI-software/IOGA$ python IOGA.py -h
+```
+This shows that the basic command syntax looks like:
+```
+usage: IOGA.py [-h] [--reference REFERENCE] [--name NAME] [--forward FORWARD]
+               [--reverse REVERSE] [--insertsize INSERTSIZE]
+               [--threads THREADS] [--maxrounds MAXROUNDS] [--verbose]
+```
+Where options within `[ ]` brackets represent optional files or methods.
+
+**Description of Software:**
+
+The Github: [https://github.com/holmrenser/IOGA](https://github.com/holmrenser/IOGA)
+
+From the Github:
+IOGA was used to assemble chloroplast genomes for a range of herbarium samples, and was published in The Biological Journal of the Linnean Society on 07/08/2015. 
+
+From the paper ([https://onlinelibrary.wiley.com/doi/abs/10.1111/bij.12642](https://onlinelibrary.wiley.com/doi/abs/10.1111/bij.12642), Herbarium genomics: plastome sequence assembly from a range of herbarium specimens using an Iterative Organelle Genome Assembly pipeline, Biol. J. Linnean Soc.):
+Herbarium genomics is proving promising as next-generation sequencing approaches are well suited to deal with the usually fragmented nature of archival DNA. We show that routine assembly of partial plastome sequences from herbarium specimens is feasible, from total DNA extracts and with specimens up to 146 years old. We use genome skimming and an automated assembly pipeline, Iterative Organelle Genome Assembly, that assembles paired-end reads into a series of candidate assemblies, the best one of which is selected based on likelihood estimation. 
+
+Once again it is important to note that this software is no longer being updated. If you find it is useful, and want it to include further functionality, that will only be possible via personal effort to program that functionality in. 
+
+***
+***
