@@ -8,7 +8,7 @@ After completing the CLI tutorial, you should have a good foundation with naviga
 - [Section 3: Simple Storage Service (S3) and the AWS CLI](https://github.com/Green-Biome-Institute/AWS/wiki/Section-3:-Simple-Storage-Service-(S3)-and-the-AWS-CLI)
 - [Section 4: Amazon Machine Images (AMI), the GBI AMI, and the GBI AWS Github as a Resource](https://github.com/Green-Biome-Institute/AWS/wiki/Section-4:-Amazon-Machine-Images-(AMI),-the-GBI-AMI,-and-the-GBI-AWS-Github-as-a-Resource)
 
-### Module 2 - Genome Assembly Walkthrough:
+### Module 2 - Genome Analysis and Assembly Walkthrough:
 - Section 5: Setting up our EC2 instance and Uploading Data
 - Section 6: Pre-assembly softwares
 - Section 7: Genome assembly with ABySS and SOAPdenovo2
