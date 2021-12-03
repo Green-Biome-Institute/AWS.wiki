@@ -3011,3 +3011,97 @@ Once again it is important to note that this software is no longer being updated
 
 ***
 ***
+
+### Chloroplast Assembly Protocol
+**Date:** 12/01/2021
+
+**PATH of installation:**
+~/GBI-software/Chloroplast_Assembly_Protocol_CAP/chloroplast_assembly_protocol
+
+**Version of the software on the AMI:**
+
+No info, using whatever release was available 12/01/2021
+
+**Process for Installation:**
+
+DUK
+
+Download from [https://sourceforge.net/projects/duk/files/README/download](https://sourceforge.net/projects/duk/files/README/download)
+```
+SCP to the ex2 instance from my computer
+Flints-MacBook-Pro:Desktop flintmitchell$ scp -i ~/Desktop/GBI/AWS/AWS_keypairs/r5large-gbi-keypair.pem ../Downloads/duk.tar ubuntu@44.226.207.191:/home/ubuntu/GBI-software/Chloroplast_Assembly_Protocol_CAP/DUK/
+then
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/DUK$ cd duk
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/DUK/duk$ make
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/DUK/duk$ ./duk --help
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/DUK/duk$ sudo ln -s "$(pwd)/duk" ~/../../usr/local/bin/duk
+```
+Musket
+
+Download from [http://musket.sourceforge.net/homepage.htm](http://musket.sourceforge.net/homepage.htm)
+```
+SCP to the ec2 instance from my computer
+Flints-MacBook-Pro:Desktop flintmitchell$ scp -i ~/Desktop/GBI/AWS/AWS_keypairs/r5large-gbi-keypair.pem  musket-1.1.tar.gz ubuntu@44.226.207.191:/home/ubuntu/GBI-software/Chloroplast_Assembly_Protocol_CAP/Musket/
+then
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/Musket$ tar xvf musket-1.1.tar.gz 
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/Musket$ rm musket-1.1.tar.gz 
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/Musket$ cd musket-1.1/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/Musket$ make
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/Musket$ ./musket --version
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/Musket$ sudo ln -s "$(pwd)/musket" ~/../../usr/local/bin/musket
+```
+Velvet
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/velvet/velvet$ git clone https://github.com/dzerbino/velvet.git
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/velvet$ cd velvet/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/velvet/velvet$ make
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/velvet/velvet$ sudo ln -s "$(pwd)/velvetg" ~/../../usr/local/bin/velvetg
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/velvet/velvet$ sudo ln -s "$(pwd)/velveth" ~/../../usr/local/bin/velveth
+```
+SSPACE
+```
+(base) ubuntu@ip-172-31-52-167:~$ sudo apt install sspace
+```
+GapFiller, no longer supported by the original company BaseClear, just FYI
+```
+(base) ubuntu@ip-172-31-52-167:~$ conda install gapfiller
+
+```
+Seqtk
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP$ git clone https://github.com/lh3/seqtk.git
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP$ cd seqtk/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/seqtk$ make
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/seqtk$ ./seqtk
+```
+
+CAP itself:
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP$ git clone https://github.com/eead-csic-compbio/chloroplast_assembly_protocol.git
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP$ cd chloroplast_assembly_protocol/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/chloroplast_assembly_protocol$ cat README.txt
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Chloroplast_Assembly_Protocol_CAP/chloroplast_assembly_protocol$ perl ./install.pl
+```
+
+**Software Example of Use:**
+
+There is a well laid out example for using this software with the test data provided (within the `test` directory inside of the man directory `chloroplast_assembly_protocol`.
+
+It appears that there are three main commands:
+```
+./0_get_cp_reads.pl INPUT_DIR WORKING_DIR FASTA_CP_GENOMES
+./1_cleanreads.pl -folder WORKING_DIR [-ref FASTA_REF_GENOME] [-skip] [-regex REGEX]
+./2_assemble_reads.pl WORKING_DIR ASSEMBLY_NAME [-ref FASTA_REF_GENOME] [-threads FLOAT] [-sample INTEGER] [-kmer INTEGER] [-outdir OUTPUT_DIR]
+```
+To understand how to use these commands use read the README.txt file:
+```
+cat README.txt
+```
+**Description of Software:**
+
+CAP Github: [https://github.com/eead-csic-compbio/chloroplast_assembly_protocol](https://github.com/eead-csic-compbio/chloroplast_assembly_protocol)
+
+This is the Chloroplast Assembly Software, from the github bio: “A set of scripts for the assembly of chloroplast genomes out of whole-genome sequencing reads.” In order to use this you’ll have to read the REAM available on the front page of the github or within the main directory `chloroplast_assembly_protocol`.
+
+***
+***
