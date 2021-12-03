@@ -1,7 +1,10 @@
+## Learning Points for Section 5: Setting up our EC2 instance and Uploading Data
+1. You'll know how to create an EC2 instance from the GBI AMI
+2. You'll be able to find further information to the softwares available on the GBI AMI
+3. You'll be able to add and extend more EBS storage to your EC2 instances
+4. You'll be able to upload data to your EC2 instance in preparation for analyzing it.
 
-Okay! First and foremost we each need to build ourselves an EC2 instance with the software required to analyze our data.
-
-### Setting up the Instance
+## Setting up the Instance
 
 Let’s follow the same steps that we applied in the first module to create another EC2 instance, but this time we will build it using the GBI AMI. 
 
@@ -24,7 +27,7 @@ Let’s follow the same steps that we applied in the first module to create anot
 
 Great job! We’ll wait for a moment while our instances initialize and get ready for us to work with.
 
-### SSH into the Instance 
+## SSH into the Instance 
 
 Let’s open up our command line interface (or powershell for windows) and ssh into these instances. Remember from the CLI workshop that the SSH command looks like:
 
@@ -37,7 +40,7 @@ Or using the Public IPv4 address:
 $ ssh -i ~/PATH/TO/KEYPAIRS/keypair.pem ubuntu@xx.xx.xx.xx
 ```
 
-### README information for softwares on the GBI AMI
+## README information for softwares on the GBI AMI
 
 Now that we are logged onto our instance we can look around and see all the software that is available for us to use here. It is all within the `GBI-software` directory, however most of the software is actually available anywhere on the instance. For example if you type:
 
@@ -80,7 +83,7 @@ sudo resize2fs /dev/nvme0n1p1
 ```
 13. Now, using `df -h`, we can see that the available storage has increased to 100GB!
 
-### Uploading Data
+## Uploading Data
 
 Now we have enough room on our EC2 instance to upload data and work with it!
 
