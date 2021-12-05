@@ -3105,3 +3105,82 @@ This is the Chloroplast Assembly Software, from the github bio: “A set of scri
 
 ***
 ***
+
+### Org.Asm
+**Date:** 11/19/2021
+
+**Verification of installation:**
+
+(Remember, this is from within the `orgasm` environment activated by using the `./orgasm` command within the directory `~/GBI-software/org-asm/get_orgasm`:
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/org-asm/get_orgasm/ORG.asm-1.0.3/bin$ which oa
+/home/ubuntu/GBI-software/org-asm/get_orgasm/ORG.asm-1.0.3/export/bin/oa
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/org-asm/get_orgasm/ORG.asm-1.0.3/bin$ oa --version
+The Organelle Assembler - Version b'2.2'
+```
+**Process for Installation:**
+
+https://docs.metabarcoding.org/asm/install.html
+
+This program only runs on Python 3.7, so first I’m going to create a conda environment for this software:
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ conda create -n organellegassembler python=3.7
+```
+This means that in order to run this software, you must activate the specific conda environment using:
+```
+$ conda activate organellegassembler
+```
+Then,
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ conda activate organellegassembler
+(organellegassembler) ubuntu@ip-172-31-52-167:~/GBI-software$ sudo apt update && sudo apt -y upgrade
+(organellegassembler) ubuntu@ip-172-31-52-167:~/GBI-software$ sudo apt-get install python-dev
+(organellegassembler) ubuntu@ip-172-31-52-167:~/GBI-software$ git clone https://git.metabarcoding.org/org-asm/org-asm
+(organellegassembler) ubuntu@ip-172-31-52-167:~/GBI-software$ cd org-asm/
+(organellegassembler) ubuntu@ip-172-31-52-167:~/GBI-software/org-asm$ python get-orgasm.py 
+```
+The Org.Asm program requires you to actually activate another environment with the software available. In order to do this, from within the `org-asm` directory, you use the command:
+```
+(organellegassembler) ubuntu@ip-172-31-52-167:~/GBI-software/org-asm/get_orgasm$ ./orgasm
+
+You can now use ORG.asm
+```
+Now, you will see that the environment changes to `(base)`:
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/org-asm/get_orgasm$ 
+```
+You will now have access to the Org.Asm software.
+
+**Software Example of Use:**
+
+[https://docs.metabarcoding.org/asm/index.html](https://docs.metabarcoding.org/asm/index.html)
+
+Once you have entered the software environment by following the above commands, reprinted here:
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ cd org-asm/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/org-asm$ cd get_orgasm/
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/org-asm/get_orgasm$ ./orgasm 
+```
+Then you can use the command as follows:
+```
+oa [-h] [--version] [--log ORGASM:LOG] [--no-progress]
+```
+
+For example, to get further information about the options for the subcommand “index” use
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/org-asm$ oa index --help
+```
+**Description of Software:**
+
+A de novo assembler dedicated to organelle genome assembling.
+
+Manual: 
+[https://docs.metabarcoding.org/asm/index.html](https://docs.metabarcoding.org/asm/index.html)
+Look at the principles here in order to find further information about the theory behind the software:
+[https://docs.metabarcoding.org/asm/oa.html#oa](https://docs.metabarcoding.org/asm/oa.html#oa)
+
+***
+***
