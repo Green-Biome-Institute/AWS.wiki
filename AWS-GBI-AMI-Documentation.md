@@ -3184,3 +3184,47 @@ Look at the principles here in order to find further information about the theor
 
 ***
 ***
+
+### Unicycler
+**Date:** 12/05/2021
+
+**Verification of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which unicycler
+/home/ubuntu/dependency-software/miniconda3/bin/unicycler
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ unicycler --version
+Unicycler v0.4.9
+```
+**Process for Installation:**
+```
+$ git clone https://github.com/rrwick/Unicycler.git
+$ cd Unicycler
+Unicycler/$ python3 setup.py install
+```
+
+**Software Example of Use:**
+
+Command syntax from README:
+```
+unicycler [-h] [--help_all] [--version] [-1 SHORT1] [-2 SHORT2]
+                 [-s UNPAIRED] [-l LONG] -o OUT [--verbosity VERBOSITY]
+                 [--min_fasta_length MIN_FASTA_LENGTH] [--keep KEEP]
+                 [-t THREADS] [--mode {conservative,normal,bold}]
+                 [--linear_seqs LINEAR_SEQS] [--vcf]
+```
+For example, to get the help page and more information on all the above options use:
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software/Unicycler$ unicycler --help
+```
+
+**Description of Software:**
+
+From the github: “Unicycler is an assembly pipeline for bacterial genomes. It can assemble Illumina-only read sets where it functions as a SPAdes-optimiser. It can also assembly long-read-only sets (PacBio or Nanopore) where it runs a miniasm+Racon pipeline. For the best possible assemblies, give it both Illumina reads and long reads, and it will conduct a hybrid assembly.”
+
+Github: [https://github.com/rrwick/Unicycler](https://github.com/rrwick/Unicycler)
+
+***
+***
