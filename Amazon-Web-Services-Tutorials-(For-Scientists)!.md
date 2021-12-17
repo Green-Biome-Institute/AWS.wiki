@@ -11,7 +11,7 @@ After completing the CLI tutorial, you should have a good foundation with naviga
 ### Module 2 - Genome Analysis and Assembly Walkthrough:
 - [Section 5: Setting up EC2 instance and uploading data](https://github.com/Green-Biome-Institute/AWS/wiki/Section-5--:-Setting-up-EC2-instance-and-Uploading-Data)
 - [Section 6: Pre-assembly softwares](https://github.com/Green-Biome-Institute/AWS/wiki/Section-6:--Pre-assembly-software)
-- Section 7: Genome assembly with ABySS and SOAPdenovo2
+- [Section 7: Genome assembly with ABySS and SOAPdenovo2](https://github.com/Green-Biome-Institute/AWS/wiki/Section-7:-Genome-assembly-with-ABySS-and-SOAPdenovo2)
 - Section 8: Checking our assembly quality and understanding our results
 - Section 9: Downloading data, terminating the EC2 instance, and wrapping up.
 
