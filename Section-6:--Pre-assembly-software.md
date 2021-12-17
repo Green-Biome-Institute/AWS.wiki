@@ -1,3 +1,4 @@
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
 ## Jellyfish k-mer counting
 
@@ -81,3 +82,12 @@ $ open *.html
 ```
 
 Clearly in this example, the reads have been trimmed and have a higher overall quality score now. This is still just test data, however, so bear in mind that it will not be perfect.
+
+
+Sources:
+
+(1) [https://bioinfologics.github.io/post/2018/09/17/k-mer-counting-part-i-introduction/](https://bioinfologics.github.io/post/2018/09/17/k-mer-counting-part-i-introduction/)
+
+(2) [https://rtsf.natsci.msu.edu/genomics/tech-notes/fastqc-tutorial-and-faq/](https://rtsf.natsci.msu.edu/genomics/tech-notes/fastqc-tutorial-and-faq/)
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
