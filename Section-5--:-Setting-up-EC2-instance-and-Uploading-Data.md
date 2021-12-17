@@ -1,3 +1,5 @@
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
+
 ## Learning Points for Section 5: Setting up our EC2 instance and Uploading Data
 1. You'll know how to create an EC2 instance from the GBI AMI
 2. You'll be able to find further information to the softwares available on the GBI AMI
@@ -88,4 +90,7 @@ sudo resize2fs /dev/nvme0n1p1
 Now we have enough room on our EC2 instance to upload data and work with it!
 
 QUESTION - should i have the data uploaded to S3 and have us download it from there or should I have it in a github `demo` repo that people clone into their instance?
+
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
