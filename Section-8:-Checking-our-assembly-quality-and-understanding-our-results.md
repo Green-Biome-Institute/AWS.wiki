@@ -1,3 +1,5 @@
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
+
 ## QUAST with reference genome
 
 Now that we have arabidopsis thaliana genome assemblies from our two assemblers using our test arabidopsis thaliana sequencing data, let’s get some information about how those runs went. First we’ll use a program called QUAST. QUAST stands for QUality ASsessment Tool. It evaluates genome/metagenome assemblies by computing various metrics.
@@ -106,3 +108,9 @@ scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubunt
 Great! Now you have uploaded a genome assembly to your AWS EC2 instance, run BUSCO to assess its "completeness", and downloaded the results.
 
 Now, we can terminate the instance by going to the EC2 dashboard on the AWS web browser, selecting the blue box next to our desired EC2 instance, selecting EC2 actions, and terminating it.
+
+Sources:
+
+(3) [https://doi.org/10.1093/bioinformatics/btv351](https://doi.org/10.1093/bioinformatics/btv351)
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
