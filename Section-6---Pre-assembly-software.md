@@ -1,0 +1,83 @@
+
+## Jellyfish k-mer counting
+
+“Decomposing a sequence into its k-mers for analysis allows this set of fixed-size chunks to be analysed rather than the sequence, and this can be more efficient. K-mers are very useful in sequence matching (string matching with n-grams has a rich history), and set operations are faster, easier, and there are a lot of readily-available algorithms and techniques to work with them. 
+
+A simple example: to check if a sequence S comes from organism A or from organism B, assuming the genomes of A and B are known and sufficiently different, we can check if S contains more k-mers present in A or in B.” (1)
+
+Using the software Jellyfish, let’s count the k-mer content of our sequencing data, create a histogram of the result, and create some statistics about it.
+```
+$ jellyfish count -m 21 -s 100M -C SRR1946554_1.fastq 
+$ jellyfish histo -i athaltest.histo mer_counts.jf 
+$ jellyfish stats mer_counts.jf 
+```
+
+Manual for jellyfish can be found here: [https://www.cbcb.umd.edu/software/jellyfish/jellyfish-manual-1.1.pdf](https://www.cbcb.umd.edu/software/jellyfish/jellyfish-manual-1.1.pdf)
+
+## FastQC analysis
+
+Now, using FastQC, let’s get a better perspective on the quality of our sequencing reads. FastQC, written by Simon Andrews of Babraham Bioinformatics, is a very popular tool used to provide an overview of basic quality control metrics for raw next generation sequencing data (2). The results from this command will be output in an html file that we can scp off of the instance and look at on our personal computer.
+
+First, let’s use the fastqc command and input both of our fastq files:
+``` 
+$ fastqc SRR1946554_1_.fastq SRR1946554_2.fastq 
+```
+
+This will output several files, two of which are .html (one for each of the .fastq files). Let’s output those from our EC2 instance to our computer and look at them. We can use the wildcard `*` to scp all of the .html files at once.
+
+```
+$ scp -i /PATH/to/keypair.pem ubuntu@IP-address:/PATH/to/results/*.html .
+```
+Then, we can just click on these files in the directory we copied them to on your personal computers, or we can use the `open` command from within the terminal:
+
+```
+$ open *.html
+```
+
+As you can see, there are a fair amount of reads with bad quality scores, let’s fix that with trimming.
+
+## Trimming the reads
+
+This data appears to have some low-quality reads in it. In order to make sure we get rid of those, and any illumina adapter sequences still in the reads, we will use the software TrimGalore to help clean up our sequencing data.
+
+Here, we will trim the files with both quality scores of 21 and 25 to see the difference:
+
+Use:
+```
+$ trim_galore --quality 21 --basename SRR1946554_1_phred21 --cores 2 SRR1946554_1.fastq 
+$ trim_galore --quality 21 --basename SRR1946554_2_phred21 -cores 2 SRR1946554_2.fastq 
+```
+
+And:
+```
+$ trim_galore --quality 25 --basename SRR1946554_1_phred25 --cores 2 SRR1946554_1.fastq 
+$ trim_galore --quality 25 --basename SRR1946554_2_phred25 --cores 2 SRR1946554_2.fastq 
+```
+
+## Re-analyzing the trimmed data with FastQC
+
+Since we’ve just modified our sequencing reads, it’s best if we give it another look to make sure we’ve done what we wanted before moving on to the assembly step.
+
+For the reads trimmed with a quality score of 21
+```
+$ fastqc SRR1946554_1_phred21_trimmed.fq SRR1946554_2_phred21_trimmed.fq 
+```
+
+And for the reads trimmed with a quality score of 25
+```
+$ fastqc SRR1946554_1_phred25_trimmed.fq SRR1946554_2_phred25_trimmed.fq 
+```
+
+Once again, we need to copy the results to our personal computer to look at them.
+
+```
+$ scp -i /PATH/to/keypair.pem ubuntu@IP-address:/PATH/to/results/*.html .
+```
+
+Then, we can just click on these files in the directory we copied them to on your personal computers, or we can use the `open` command from within the terminal:
+
+```
+$ open *.html
+```
+
+Clearly in this example, the reads have been trimmed and have a higher overall quality score now. This is still just test data, however, so bear in mind that it will not be perfect.
