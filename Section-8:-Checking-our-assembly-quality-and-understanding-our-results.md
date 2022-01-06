@@ -1,5 +1,13 @@
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
+## Learning Points for Section 8: Pre assembly software
+1. You will know how how to run QUAST.
+2. You will be able to look at QUAST result files and know what they mean.
+3. You will know what a BUSCO is and
+4. You will be able to list the BUSCO datasets and
+4. You will know how to use the BUSCO program.
+5. You will be able to download the result files to your local computer.
+
 ## QUAST with reference genome
 
 Now that we have arabidopsis thaliana genome assemblies from our two assemblers using our test arabidopsis thaliana sequencing data, let’s get some information about how those runs went. First we’ll use a program called QUAST. QUAST stands for QUality ASsessment Tool. It evaluates genome/metagenome assemblies by computing various metrics.
@@ -108,6 +116,26 @@ scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubunt
 Great! Now you have uploaded a genome assembly to your AWS EC2 instance, run BUSCO to assess its "completeness", and downloaded the results.
 
 Now, we can terminate the instance by going to the EC2 dashboard on the AWS web browser, selecting the blue box next to our desired EC2 instance, selecting EC2 actions, and terminating it.
+
+## Review Questions:
+What is the command for running QUAST?
+- `quast.py -o [output-name] -e -k --k-mer-size [k-mer-size-input] [input-data]`
+
+Where are the QUAST result files and how do you read them?
+- They are inside of the output folder that was generated with the name you gave `[output-name]` and to read them, you use the `cat` command on the report.txt files.
+
+What is a BUSCO?
+- A Benchmarking Universal Single-Copy Ortholog is a highly conserved gene that is expected to be in a specific clade.
+
+How do you list all of the current BUSCO lineages?
+- `busco --list-datasets`
+
+How do you use the BUSCO program?
+- Using the BUSCO command: `busco -i [input-sequence.file] -l [busco-lineage] -o [output-prefix] -m [busco-analysis-mode] -c [num-cores]`
+
+How do you download the result files to your local computer?
+- Using the SCP command: `scp -ri /path/to/keypairs/keypair.pem 
+ubuntu@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/path/to/results_folder_name local/path/to/results_folder`
 
 Sources:
 
