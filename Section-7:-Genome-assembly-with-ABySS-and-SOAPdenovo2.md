@@ -1,5 +1,11 @@
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
+## Learning Points for Section 7: Genome assembly with ABySS and SOAPdenovo2
+1. You will understand how to use the ABySS genome assembler.
+2. You will have a refresher on how to create virtual terminals for running software behind the scenes in your EC2 instance.
+2. You will know how to generate a SOAPdenovo2 configuration file.
+3. You will understand how to use the SOAPdenovo2 genome assembler.
+
 ## ABySS assembly
 
 Okay! We now have the test data we want to assemble our test arabidopsis thaliana genome with. We will get experience here with two separate genome assemblers. First, we will use ABySS. ABySS stands for “Assembly By Short Sequences”, and substantially more information can be found on it here: 
@@ -119,7 +125,7 @@ Save and exit.
 
 Now, the basic command for SOAPdenovo2 looks like:
 ```
-soapdenovo2-127mer all -s /path/to/config-file -K [k-mer-value] -p [num-threads] -o /path/to/assembly/directory/assembly-output-filename 1>assembly.log 2>assembly.err.
+soapdenovo2-127mer all -s /path/to/config-file -K [k-mer-value] -p [num-threads] -o /path/to/assembly/directory/assembly-output-filename 1>assembly.log 2>assembly.err
 ```
 To fill out this information use the following:
 a k-mer value of 31. 
@@ -130,5 +136,20 @@ So putting that together, we get:
 ```
 $ soapdenovo2-127mer all -s PATH/to/config-file -p 1 -K 31 -R -o soap-athal 1>assembly.log 2>assembly.err
 ```
+
+## Review Questions:
+What command do you use to create a new virtual terminal and how do you log out of it?
+- `tmux new -s [session-name]`. To log out of that terminal you press the 'control' button and then the letter 'B' button at the same time, and then release them. After releasing those buttons, press the letter 'D' button.
+
+What is the command used to run the ABySS assembly program?
+- `abyss-pe name=[assembly-name] j=[num-threads] v=-v k=53 in="fastq_1.fastq fastq_2.fastq" | tee filename.log`
+
+What does SOAPdenovo2 require to run, which ABySS does not?
+
+- a configuration file
+
+How do you run a SOAPdenovo2 assembly?
+
+- `soapdenovo2-127mer all -s /path/to/config-file -K [k-mer-value] -p [num-threads] -o /path/to/assembly/directory/assembly-output-filename 1>assembly.log 2>assembly.err`
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
