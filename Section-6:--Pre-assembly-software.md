@@ -1,5 +1,12 @@
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
+## Learning Points for Section 5: Setting up our EC2 instance and Uploading Data
+1. You'll be able to use Jellyfish for k-mer counting
+2. You'll be able to use the BLAST tool in the terminal
+3. You'll be able to use MEGAN 
+4. You'll be able to use FastQC for checking read quality
+5. You'll be able to trim sequencing data with specific quality parameters
+
 ## Jellyfish k-mer counting
 
 “Decomposing a sequence into its k-mers for analysis allows this set of fixed-size chunks to be analysed rather than the sequence, and this can be more efficient. K-mers are very useful in sequence matching (string matching with n-grams has a rich history), and set operations are faster, easier, and there are a lot of readily-available algorithms and techniques to work with them. 
@@ -83,6 +90,28 @@ $ open *.html
 
 Clearly in this example, the reads have been trimmed and have a higher overall quality score now. This is still just test data, however, so bear in mind that it will not be perfect.
 
+## Review Questions:
+What do you use Jellyfish for?
+
+- Fast, memory-efficient counting of k-mers in DNA
+
+What is the BLAST command and what do you use BLAST for?
+
+- `blastn`, it is used to compare nucleotide or protein sequences to a sequence database.
+
+What is MEGAN used for?
+
+- MEGAN is used to analyze the taxonomic and functional content of large microbiome datasets.
+
+What is FastQC used for?
+
+provide an overview of basic quality control metrics for raw next generation sequencing data
+
+- FastQC is used to look at NGS data and get quality control metrics.
+
+What does it mean to "trim" sequencing data?
+
+- Sequence trimming is used to remove contaminating sequences from your data, for example adapter sequences on the end of NGS data.
 
 Sources:
 
