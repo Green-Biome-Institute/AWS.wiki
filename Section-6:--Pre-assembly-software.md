@@ -1,6 +1,6 @@
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
-## Learning Points for Section 5: Setting up our EC2 instance and Uploading Data
+## Learning Points for Section 6: Pre assembly software
 1. You'll be able to use Jellyfish for k-mer counting
 2. You'll be able to use the BLAST tool in the terminal
 3. You'll be able to use MEGAN 
