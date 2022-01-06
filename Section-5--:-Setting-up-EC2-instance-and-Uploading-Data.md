@@ -92,5 +92,27 @@ Now we have enough room on our EC2 instance to upload data and work with it!
 QUESTION - should i have the data uploaded to S3 and have us download it from there or should I have it in a github `demo` repo that people clone into their instance?
 
 
+## Review Questions:
+What is an Amazon Machine Image?
+
+- A snapshot of an EC2 instance that can be loaded with pre-installed software.
+
+Where do you find the pre-made Amazon Machine Images?
+
+- In the AMI tab on the left side of the EC2 dashboard.
+
+Where can you find further information about the softwares available on the GBI AMI?
+
+- In the README pages within the GBI AMI or at the [GBI documentation page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-GBI-AMI-Documentation) in this github.
+
+What commands will you need to use to add and extend more EBS storage to your existing EC2 instance?
+
+- `lsblk` and `df -h` for checking the current storage capacity, `growpart` and `resize2fs` for extending the EBS volume size.
+
+What command can you use to upload data from your local computer to your EC2 instance?
+
+- the `scp` command.
+
+
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
