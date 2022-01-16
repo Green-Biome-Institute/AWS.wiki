@@ -1,6 +1,6 @@
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
 
-Command vocabulary sheet:
+### Commands covered in this tutorial:
 
 - `whoami` : Output the user currently logged into and executing commands at the command line window
 - `date` : Output the current date and time
