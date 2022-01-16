@@ -1,31 +1,5 @@
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
 
-
-
-Building this out as I go
-
-Vocabulary sheet:
-- Command Line Interface (CLI)
-- Graphical User Interface (GUI)
-- Bash
-- Hostname
-- Username
-- Directory
-- Subdirectory
-- Shell scripting
-- Command line environment
-- Environment variable
-- Executables
-- Terminal
-- Shell
-- Console
-- Bash
-- Flags
-- PATH
-- PWD
-- Administrator / root privileges (sudo)
-- Data analysis pipeline
-
 Command vocabulary sheet:
 
 - `whoami` : Output the user currently logged into and executing commands at the command line window
