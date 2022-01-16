@@ -3340,3 +3340,45 @@ You can read more in their Nature Protocols paper: [https://www.nature.com/artic
 
 ***
 ***
+### SOAPdenovo-Trans
+**Date:** 01/15/2022
+
+**Location of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which SOAPdenovo-Trans-127mer
+/home/ubuntu/dependency-software/miniconda3/bin/SOAPdenovo-Trans-127mer
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ SOAPdenovo-Trans-127mer --version
+
+The version 1.03: released on July 19th, 2013
+With bug fixes by Chris Boursnell January 23rd, 2014
+```
+**Process for Installation:**
+
+Software Example of Use:
+There are two different softwares, for use with different k-mer values. This is similar to the regular SOAPdenovo de novo assembler:
+```
+(base) ubuntu@ip-172-31-52-167:~$ SOAPdenovo-Trans-
+SOAPdenovo-Trans-127mer  SOAPdenovo-Trans-31mer   
+```
+These just allocate different amounts of memory and therefore probably have different run speeds.
+
+The general command syntax is:
+```
+SOAPdenovo-Trans-127mer [OPTIONS]
+```
+For example, to get help regarding the options, use:
+```
+(base) ubuntu@ip-172-31-52-167:~$ SOAPdenovo-Trans-127mer --help
+```
+
+**Description of Software:**
+
+“SOAPdenovo-Trans is a de novo transcriptome assembler basing on the SOAPdenovo framework, adapt to alternative splicing and different expression level among transcripts.The assembler provides a more accurate, complete and faster way to construct the full-length transcript sets.” Read more in their github: [https://github.com/aquaskyline/SOAPdenovo-Trans](https://github.com/aquaskyline/SOAPdenovo-Trans)
+
+Or in their paper: [https://pubmed.ncbi.nlm.nih.gov/24532719/](https://pubmed.ncbi.nlm.nih.gov/24532719/)
+
+***
+***
