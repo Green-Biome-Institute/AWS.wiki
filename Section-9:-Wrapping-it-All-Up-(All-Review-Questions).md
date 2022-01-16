@@ -118,7 +118,7 @@ You've finished the Amazon Web Services Module for Scientists! Nice work! Let's 
 
 10. _EC2 instances are virtual computers that you can create in the AWS cloud with different sizes, efficiencies, and computational power._
 
-11 _vCPUs are the virtual computer cores of an EC2 instance._
+11. _vCPUs are the virtual computer cores of an EC2 instance._
 
 12. _Memory is the RAM of an EC2 instance and large amounts of it are required for certain assembly softwares._
 
@@ -138,7 +138,7 @@ You've finished the Amazon Web Services Module for Scientists! Nice work! Let's 
 
 20. _It allows us to interact with AWS services like our S3 buckets and EC2 instances from the command line._
 
-21 _Both!_
+21. _Both!_
 
 22. _`aws`_
 
@@ -154,7 +154,7 @@ You've finished the Amazon Web Services Module for Scientists! Nice work! Let's 
 
 28. _In the AMI tab on the left side of the EC2 dashboard._
 
-29. _ In the README pages within the GBI AMI or at the [GBI documentation page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-GBI-AMI-Documentation) in this github._
+29. _In the README pages within the GBI AMI or at the [GBI documentation page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-GBI-AMI-Documentation) in this github._
 
 30. _`lsblk` and `df -h` for checking the current storage capacity, `growpart` and `resize2fs` for extending the EBS volume size._
 
