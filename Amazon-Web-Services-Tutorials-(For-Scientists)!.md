@@ -15,7 +15,7 @@ After completing the CLI tutorial, you should have a good foundation with naviga
 - [Section 8: Checking our assembly quality, understanding our results, downloading data, and shutting down our instance](https://github.com/Green-Biome-Institute/AWS/wiki/Section-8:-Checking-our-assembly-quality-and-understanding-our-results)
 
 ### Conclusion:
-- Section 9: Wrapping it all up (all review questions)
+- [Section 9: Wrapping it all up (all review questions)](https://github.com/Green-Biome-Institute/AWS/wiki/Section-9:-Wrapping-it-All-Up-(All-Review-Questions))
 
 ### Vocabulary and Commands Covered:
 List of Vocabulary and Commands
