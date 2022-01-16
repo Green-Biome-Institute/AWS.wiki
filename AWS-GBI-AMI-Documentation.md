@@ -3228,3 +3228,77 @@ Github: [https://github.com/rrwick/Unicycler](https://github.com/rrwick/Unicycle
 
 ***
 ***
+
+### TransABySS (and transabyss-merge)
+**Date:** 01/15/2022
+
+In order to use this software, you must use the environment created for it:
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ conda activate transabyss
+```
+You will have to point to the software in order to use it because it is only installed within this environment:
+```
+./GBI-software/transabyss/transabyss [OPTIONS]
+```
+Once you are done, you can leave the environment with:
+```
+$ conda deactivate
+```
+**Location of installation:**
+```
+(transabyss) ubuntu@ip-172-31-52-167:~/GBI-software/transabyss$ pwd
+/home/ubuntu/GBI-software/transabyss
+(transabyss) ubuntu@ip-172-31-52-167:~/GBI-software/transabyss$ ls
+LICENSE  README.md  TUTORIAL.md  bin  prereqs  sample_dataset  transabyss  transabyss-merge  utilities
+```
+**Version of the software on the AMI:**
+```
+(transabyss) ubuntu@ip-172-31-52-167:~/GBI-software/transabyss$ ./transabyss --version
+2.0.1
+```
+**Process for Installation:**
+This software requires python 3.6.0, so I am creating a conda environment with that version of python and installing the dependencies within it:
+
+Create environment and enter into it
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ conda create -n transabyss python=3.6.0
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ conda activate transabyss
+```
+blat
+```
+(base) ubuntu@ip-172-31-52-167:~/dependency-software$ wget --quiet --no-check-certificate -N -P ./bin http://hgdownload.cse.ucsc.edu/admin/exe/linux.x86_64/blat/blat
+(base) ubuntu@ip-172-31-52-167:~/dependency-software$ mv bin blat 
+(base) ubuntu@ip-172-31-52-167:~/dependency-software$ cd blat
+(base) ubuntu@ip-172-31-52-167:~/dependency-software/bin$ chmod +x blat 
+(base) ubuntu@ip-172-31-52-167:~/dependency-software/blat$ sudo ln -s "/home/ubuntu/dependency-software/blat/blat" ~/../../usr/local/bin/blat
+```
+Python-igraph
+```
+pip install python-igraph
+```
+Then transabyss
+```
+(base) ubuntu@ip-172-31-52-167:~/GBI-software$ conda install -c bioconda transabyss
+```
+**Software Example of Use:**
+For information regarding using transabyss, check out the tutorial here:
+https://github.com/bcgsc/transabyss/blob/master/TUTORIAL.md
+
+A basic command for TransABySS looks like:
+```
+transabyss [OPTIONS]
+```
+For example to get help regarding all the options transabyss has, use:
+```
+transabyss -h
+```
+
+**Description of Software:**
+
+Find more information about this at the github page: [https://github.com/bcgsc/transabyss](https://github.com/bcgsc/transabyss)
+
+There is also a discussion group where emails are answered that looks helpful:
+[https://groups.google.com/g/trans-abyss](https://groups.google.com/g/trans-abyss)
+
+***
+***
