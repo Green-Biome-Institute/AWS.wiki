@@ -3302,3 +3302,41 @@ There is also a discussion group where emails are answered that looks helpful:
 
 ***
 ***
+### Cufflinks
+**Date:** 01/15/2022
+
+**Location of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which cufflinks
+/home/ubuntu/GBI-software/cufflinks/cufflinks
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ cufflinks --version
+cufflinks: unrecognized option '--version'
+cufflinks v2.2.1
+```
+**Process for Installation:**
+Pretty simple, download the precompiled tar file from 
+[http://cole-trapnell-lab.github.io/cufflinks/install/](http://cole-trapnell-lab.github.io/cufflinks/install/)
+And then add the location of cufflinks,cuffdiff and cuffcompare (the root directory of cufflinks) is accessible via your PATH.
+
+**Software Example of Use:**
+For information regarding using cufflinks, check out the tutorial here:
+
+The general command usage is:
+```
+$ cufflinks [options] <hits.sam>
+```
+For information regarding all the options, use:
+```
+$ cufflinks --help
+```
+**Description of Software:**
+
+“Cufflinks assembles transcripts, estimates their abundances, and tests for differential expression and regulation in RNA-Seq samples. It accepts aligned RNA-Seq reads and assembles the alignments into a parsimonious set of transcripts. Cufflinks then estimates the relative abundances of these transcripts based on how many reads support each one, taking into account biases in library preparation protocols.” Find more information about this at the github page: [https://github.com/cole-trapnell-lab/cufflinks](https://github.com/cole-trapnell-lab/cufflinks)
+
+You can read more in their Nature Protocols paper: [https://www.nature.com/articles/nprot.2012.016](https://www.nature.com/articles/nprot.2012.016)
+
+***
+***
