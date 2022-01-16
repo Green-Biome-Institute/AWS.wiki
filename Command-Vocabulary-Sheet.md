@@ -33,6 +33,8 @@
 - `wget`: Download files from web servers
 - `curl`: Download files from web servers
 - `tar`: Compress/uncompress files with the .tar or .tar.gz file extension
+- `head` : read out the first lines of a file
+- `tail` : read out the last lines of a file
 - `gunzip`: Compress/uncompress files with the .gz file extension
 - `unzip`: Compress/uncompress files with the .zip file extension
 - `env` : show all the environment variables in the current CLI session
