@@ -1,3 +1,5 @@
+[Go back to to Section 4: Amazon Machine Images (AMI), the GBI AMI, and the GBI AWS Github as a Resource](https://github.com/Green-Biome-Institute/AWS/wiki/Section-4:-Amazon-Machine-Images-(AMI),-the-GBI-AMI,-and-the-GBI-AWS-Github-as-a-Resource)
+
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
 ## Learning Points for Section 5: Setting up our EC2 instance and Uploading Data
@@ -114,6 +116,8 @@ What command can you use to upload data from your local computer to your EC2 ins
 
 - _the `scp` command._
 
+
+[Move on to Section 6: Pre assembly software](https://github.com/Green-Biome-Institute/AWS/wiki/Section-6:--Pre-assembly-software)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
