@@ -1,3 +1,5 @@
+[Go back to to Section 3: Simple Storage Service (S3) and the AWS CLI](https://github.com/Green-Biome-Institute/AWS/wiki/Section-3:-Simple-Storage-Service-(S3)-and-the-AWS-CLI)
+
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
 ## Learning Points for Section 4: Amazon Machine Images (AMI), the GBI AMI, and the GBI AWS Github as a Resource
@@ -172,6 +174,6 @@ Onwards!
 
 
 
-
+[Move on to Section 5 : Setting up EC2 instance and Uploading Data](https://github.com/Green-Biome-Institute/AWS/wiki/Section-5--:-Setting-up-EC2-instance-and-Uploading-Data)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
