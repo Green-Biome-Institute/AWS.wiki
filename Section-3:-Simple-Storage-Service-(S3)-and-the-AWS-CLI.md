@@ -1,3 +1,6 @@
+[Go back to to Section 2 Elastic Cloud Computing (EC2) and Elastic Block Store (EBS)
+](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2---Elastic-Cloud-Computing-(EC2)-and-Elastic-Block-Store-(EBS))
+
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
 
@@ -136,6 +139,8 @@ Which can you upload data to S3 buckets from, the command line or the S3 dashboa
 What command do you use to interact with AWS from the CLI?
 
 - _`aws`_
+
+[Move on to Section 4: Amazon Machine Images (AMI), the GBI AMI, and the GBI AWS Github as a Resource](https://github.com/Green-Biome-Institute/AWS/wiki/Section-4:-Amazon-Machine-Images-(AMI),-the-GBI-AMI,-and-the-GBI-AWS-Github-as-a-Resource)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
