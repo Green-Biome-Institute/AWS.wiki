@@ -133,6 +133,25 @@ There are also a series of softwares relevant to transposable elements that will
 
 Each of these softwares will be documented here on the Github and on the AMI itself with a brief description of the software, links to find more information about it, the command you can use to find further information about the software, and an example command usage to operate the software!
 
+## Review Questions
+
+What is an Amazon Machine Image?
+
+- _A snapshot of an EC2 instance that contains an operating system and pre-installed software/data._
+
+How do you build EC2 instances from an AMI?
+
+- _When selecting the type of operating system for your EC2 instance during the first step of the normal "Launch EC2 Instance" process, instead of choosing an OS, you select the correct AMI you want from the "AMI" tab._
+
+What is on the GBI AMI?
+
+- _Over 60 bioinformatics softwares related to managing and analyzing sequencing data!_
+
+What is on the GBI Github wiki?
+
+- _Information regarding the GBI AMI and documentation regarding the important softwares most relevant to our work as well as for AWS itself!_
+
+
 ## Conclusion
 
 Okay! Let’s look at a high-level review of what you now know how to do (or at least are aware of how to review and implement):
