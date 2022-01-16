@@ -122,5 +122,6 @@ What is resource tagging?
 Where can you find information regarding the costs of any resource before you use it?
 - _You can find the costs associated with any given resource through links on the GBI AWS Github page. (You can also google to find this information as well.)_
 
+[Move on to Section 2 Elastic Cloud Computing (EC2) and Elastic Block Store (EBS)](https://github.com/Green-Biome-Institute/AWS/wiki/Section-2---Elastic-Cloud-Computing-(EC2)-and-Elastic-Block-Store-(EBS))
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
