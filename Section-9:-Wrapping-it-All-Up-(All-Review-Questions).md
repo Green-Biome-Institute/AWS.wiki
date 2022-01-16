@@ -1,3 +1,9 @@
+[Section 8: Checking our assembly quality and understanding our results](https://github.com/Green-Biome-Institute/AWS/wiki/Section-8:-Checking-our-assembly-quality-and-understanding-our-results)
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
+
+
+
 # Conclusion
 
 You've finished the Amazon Web Services Module for Scientists! Nice work! Let's see if you can answer all of the review questions without going back to the wiki pages related to them... This time the questions don't have the answers immediately underneath. They are at the bottom of this page, so refrain from scrolling down to test yourself. Copy and paste the questions into a text document (like word) and try answering them!
@@ -190,3 +196,5 @@ You've finished the Amazon Web Services Module for Scientists! Nice work! Let's 
 
 46. Using the SCP command: `scp -ri /path/to/keypairs/keypair.pem 
 ubuntu@ecx-xx-xxx-xxx-xxx.us-west-1.compute.amazonaws.com:~/path/to/results_folder_name local/path/to/results_folder`
+
+[Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
