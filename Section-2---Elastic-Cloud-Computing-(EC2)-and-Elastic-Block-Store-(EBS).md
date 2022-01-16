@@ -1,3 +1,5 @@
+[Go back to to Section 1: Section 1: Intro to Amazon Web Services, Identity & Access Management (IAM), and Billing](https://github.com/Green-Biome-Institute/AWS/wiki/Section-1:-Intro-to-Amazon-Web-Services,-Identity-&-Access-Management-(IAM),-and-Billing)
+
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
 
@@ -160,7 +162,8 @@ Where do you find the information about your EC2 instance that is used to SSH in
 
 
 
-
+[Move on to Section 3: Simple Storage Service (S3) and the AWS CLI
+](https://github.com/Green-Biome-Institute/AWS/wiki/Section-3:-Simple-Storage-Service-(S3)-and-the-AWS-CLI)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
