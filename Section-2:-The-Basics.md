@@ -108,7 +108,11 @@ And then
 
 `$ cat hello.txt `
 
-What you have just done is downloaded a file from the GBI Github page on the internet and read it! From these couple commands you can appreciate that through the CLI you have access to a variety of information regarding the computer and the internet, you can give the CLI information (like the text _“hello”_), and tell the computer to do things! Hopefully you can now see that you are able to do the same things that you can do by clicking with your mouse on the graphical interface of your computer as you can on the CLI. Now that we have cluttered up our CLI with all of this stuff, use the command:
+What you have just done is downloaded a file from the GBI Github page on the internet and read it! From these couple commands you can appreciate that through the CLI you have access to a variety of information regarding the computer and the internet, you can give the CLI information (like the text _“hello”_), and tell the computer to do things! Hopefully you can now see that you are able to do the same things that you can do by clicking with your mouse on the graphical interface of your computer as you can on the CLI. 
+
+Another way to read out important information from a file is to look at just the top couple lines or bottom couple lines of a file. For these purposes we can use the commands `head` and `tail`. Using `head -n 10 [FILE]` will read the _first_ 10 lines of [FILE]. Similarly, `tail -n 10 [FILE]` will read the _last_ 10 lines of [FILE]!
+
+Now that we have cluttered up our CLI with all of this stuff, use the command:
 
 `$ clear`
 
