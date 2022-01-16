@@ -93,25 +93,26 @@ QUESTION - should i have the data uploaded to S3 and have us download it from th
 
 
 ## Review Questions:
+
 What is an Amazon Machine Image?
 
-- A snapshot of an EC2 instance that can be loaded with pre-installed software.
+- _A snapshot of an EC2 instance that can be loaded with pre-installed software._
 
 Where do you find the pre-made Amazon Machine Images?
 
-- In the AMI tab on the left side of the EC2 dashboard.
+- _In the AMI tab on the left side of the EC2 dashboard._
 
 Where can you find further information about the softwares available on the GBI AMI?
 
-- In the README pages within the GBI AMI or at the [GBI documentation page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-GBI-AMI-Documentation) in this github.
+-_ In the README pages within the GBI AMI or at the [GBI documentation page](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-GBI-AMI-Documentation) in this github._
 
 What commands will you need to use to add and extend more EBS storage to your existing EC2 instance?
 
-- `lsblk` and `df -h` for checking the current storage capacity, `growpart` and `resize2fs` for extending the EBS volume size.
+- _`lsblk` and `df -h` for checking the current storage capacity, `growpart` and `resize2fs` for extending the EBS volume size._
 
 What command can you use to upload data from your local computer to your EC2 instance?
 
-- the `scp` command.
+- _the `scp` command._
 
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
