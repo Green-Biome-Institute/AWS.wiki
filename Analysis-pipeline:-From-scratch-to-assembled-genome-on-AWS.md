@@ -1,4 +1,4 @@
-This page will attempt to draw out the map of resources and softwares to take you from just having raw data to having an assembled genome.
+This page is a quick map of procedure for taking you from raw data to having an assembled genome.
 
 To start, we have our raw data on our local computer. First things first, we need to set up AWS.
 
