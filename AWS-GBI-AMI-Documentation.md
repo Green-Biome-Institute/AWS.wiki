@@ -3357,6 +3357,10 @@ With bug fixes by Chris Boursnell January 23rd, 2014
 ```
 **Process for Installation:**
 
+Install using bioconda:
+```
+$ conda install -c bioconda soapdenovo-trans
+```
 Software Example of Use:
 There are two different softwares, for use with different k-mer values. This is similar to the regular SOAPdenovo de novo assembler:
 ```
