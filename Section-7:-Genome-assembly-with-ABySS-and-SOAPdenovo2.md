@@ -1,3 +1,5 @@
+[Go back to Section 6: Pre assembly software](https://github.com/Green-Biome-Institute/AWS/wiki/Section-6:--Pre-assembly-software)
+
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
 ## Learning Points for Section 7: Genome assembly with ABySS and SOAPdenovo2
@@ -151,5 +153,7 @@ What does SOAPdenovo2 require to run, which ABySS does not?
 How do you run a SOAPdenovo2 assembly?
 
 - `soapdenovo2-127mer all -s /path/to/config-file -K [k-mer-value] -p [num-threads] -o /path/to/assembly/directory/assembly-output-filename 1>assembly.log 2>assembly.err`
+
+[Move on to Section 8: Checking our assembly quality and understanding our results](https://github.com/Green-Biome-Institute/AWS/wiki/Section-8:-Checking-our-assembly-quality-and-understanding-our-results)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
