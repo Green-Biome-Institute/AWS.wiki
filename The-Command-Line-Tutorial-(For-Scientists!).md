@@ -35,7 +35,7 @@ There are 9 sections in this Command Line Tutorial. They will be broken up into 
 - [Section 9: Wrapping it all up (all review questions!)](https://github.com/Green-Biome-Institute/AWS/wiki/Wrapping-it-All-Up-(All-Review-Questions))
 
 ### Vocabulary and Commands Covered:
-[List of Vocabulary and Commands](https://github.com/Green-Biome-Institute/AWS/wiki/Vocabulary-and-Commands-Covered)
+[List of Vocabulary and Commands](https://github.com/Green-Biome-Institute/AWS/wiki/Command-Vocabulary-Sheet)
 
 ### MacOS _vs_ Linux _vs_ Windows
 [What to do if your personal computer is _not_ Linux?](https://github.com/Green-Biome-Institute/AWS/wiki/What-to-do-if-your-personal-computer-is-not-Linux%3F)
