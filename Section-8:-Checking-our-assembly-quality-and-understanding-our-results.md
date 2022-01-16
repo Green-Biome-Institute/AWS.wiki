@@ -150,4 +150,7 @@ Sources:
 
 (3) [https://doi.org/10.1093/bioinformatics/btv351](https://doi.org/10.1093/bioinformatics/btv351)
 
+[Move on to Section 9: Wrapping it All Up (All Review Questions)
+](https://github.com/Green-Biome-Institute/AWS/wiki/Section-9:-Wrapping-it-All-Up-(All-Review-Questions))
+
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
