@@ -1,3 +1,5 @@
+[Go back to Section 7: Genome assembly with ABySS and SOAPdenovo2](https://github.com/Green-Biome-Institute/AWS/wiki/Section-7:-Genome-assembly-with-ABySS-and-SOAPdenovo2)
+
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
 ## Learning Points for Section 8: Pre assembly software
