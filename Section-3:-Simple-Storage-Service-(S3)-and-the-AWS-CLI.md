@@ -115,7 +115,27 @@ Lastly, let’s go in and delete that bucket so that it doesn’t accrue anymore
 
 Good work!
 
+## Review Questions
 
+Which type of storage do we attach to EC2 instances?
+
+- _EBS volumes._
+
+Which types of storage is good for long-term storage?
+
+- _S3 and S3 Glacier_
+
+What does the AWS CLI do?
+
+- _It allows us to interact with AWS services like our S3 buckets and EC2 instances from the command line._
+
+Which can you upload data to S3 buckets from, the command line or the S3 dashboard on the AWS website?
+
+- _Both!_
+
+What command do you use to interact with AWS from the CLI?
+
+- _`aws`_
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
