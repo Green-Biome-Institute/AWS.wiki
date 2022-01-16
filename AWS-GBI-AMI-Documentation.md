@@ -3382,3 +3382,56 @@ Or in their paper: [https://pubmed.ncbi.nlm.nih.gov/24532719/](https://pubmed.nc
 
 ***
 ***
+
+### SPAdes and rnaSPAdes
+**Date:** 01/15/2022
+
+The SPAdes repository contains both SPAdes and rnaSPAdes.
+
+**Location of installation:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ which spades.py && which rnaspades.py 
+/home/ubuntu/dependency-software/miniconda3/bin/spades.py
+/home/ubuntu/dependency-software/miniconda3/bin/rnaspades.py
+```
+**Version of the software on the AMI:**
+```
+(base) ubuntu@ip-172-31-52-167:~$ spades.py --version && rnaspades.py --version
+SPAdes v3.13.0
+SPAdes v3.13.0 [rnaSPAdes mode]
+```
+**Process for Installation:**
+
+Download the binaries:
+```
+$ wget http://cab.spbu.ru/files/release3.15.3/SPAdes-3.15.3-Linux.tar.gz
+$ tar -xzf SPAdes-3.15.3-Linux.tar.gz
+$ cd SPAdes-3.15.3-Linux/bin/
+```
+Then add SPAdes and its affiliated softwares to the PATH by exporting the root directory’s path (pwd) onto the PATH.
+
+**Software Example of Use:**
+The syntax for both of these softwares is similar.
+
+Use either 
+```
+spades.py [OPTIONS]
+```
+Or
+```
+rnaspades.py [OPTIONS]
+```
+For example to get more information about the options available with rnaspades, use:
+```
+(base) ubuntu@ip-172-31-52-167:~$ rnaspades.py --help
+```
+
+**Description of Software:**
+
+For more information regarding SPAdes, check out the github at:
+[https://github.com/ablab/spades](https://github.com/ablab/spades)
+
+Or their most recent paper: [https://currentprotocols.onlinelibrary.wiley.com/doi/abs/10.1002/cpbi.102](https://currentprotocols.onlinelibrary.wiley.com/doi/abs/10.1002/cpbi.102)
+
+***
+***
