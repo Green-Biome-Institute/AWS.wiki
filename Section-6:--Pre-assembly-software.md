@@ -1,3 +1,5 @@
+[Go back to Section 5 : Setting up EC2 instance and Uploading Data](https://github.com/Green-Biome-Institute/AWS/wiki/Section-5--:-Setting-up-EC2-instance-and-Uploading-Data)
+
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
 ## Learning Points for Section 6: Pre assembly software
@@ -119,4 +121,7 @@ Sources:
 
 (2) [https://rtsf.natsci.msu.edu/genomics/tech-notes/fastqc-tutorial-and-faq/](https://rtsf.natsci.msu.edu/genomics/tech-notes/fastqc-tutorial-and-faq/)
 
+[Move on to Section 7: Genome assembly with ABySS and SOAPdenovo2](https://github.com/Green-Biome-Institute/AWS/wiki/Section-7:-Genome-assembly-with-ABySS-and-SOAPdenovo2)
+
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
+
