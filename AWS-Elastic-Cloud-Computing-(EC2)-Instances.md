@@ -27,7 +27,42 @@ Sign into the AWS website using your IAM role and search EC2 in the search bar a
 9. This will open up a window to select key pairs. There is a public and a private keypair. The public keypair is stored by AWS  and the private keypair is stored by the user. Key pairs are used as credentials to log into your account. There are two ways to go about doing this, and we haven't yet decided on the best path. Either there will be a series of keypairs created for the purpose of genome assembly that all students will have access to (so that people don't get locked out) or each student will create a new keypair for that instance when creating it. For right now, we will go with the second option, so before starting the instance, give the keypair a unique name, download it, and store it in a folder **you will remember**.
 10. Your instance will now start up and you can go back to the EC2 Instances dashboard to check its status. It may take a few minutes to load. 
 
+## EC2 Instance Families and Generations
 
+There are pre-made instances that are combinations of these customizations, which fall into 1 of 5 categories: General Purpose, Compute Optimized, Memory Optimized, Accelerated Computing, or Storage Optimized. General Purpose has a balanced number of vCPUs (virtual computer cores), amount of RAM, harddrive storage, and network performance. Whereas Memory Optimized will have more memory compared to the others.
+
+Within these categories, there are then different families of instances. The general-purpose instance is called “t2.micro”. In this name, “t” stands for the family of the instance, which in this case, just means general purpose. The “2” corresponds to the generation of that instance, the higher the number means the newer the generation (which can also mean increased cost if it is “better” than the older generations). Next the “micro” stands for the size of the instance. The link below is very helpful and shows all the different groups available in the us-west-2 region:
+
+
+After this decision comes the decision of what size of the instance to use. 
+
+The following shows the different sizes (and costs) for the family “r5” as of January 20, 2021:
+
+Instance name On-Demand hourly rate vCPU Memory Storage Network performance
+
+r5.large	$0.126	2	16 GiB	EBS Only	Up to 10 Gigabit
+
+r5.xlarge	$0.252	4	32 GiB	EBS Only	Up to 10 Gigabit
+
+r5.2xlarge	$0.504	8	64 GiB	EBS Only	Up to 10 Gigabit
+
+r5.4xlarge	$1.008	16	128 GiB	EBS Only	Up to 10 Gigabit
+
+r5.8xlarge	$2.016	32	256 GiB	EBS Only	10 Gigabit
+
+r5.12xlarge	$3.024	48	384 GiB	EBS Only	10 Gigabit
+
+r5.16xlarge	$4.032	64	512 GiB	EBS Only	20 Gigabit
+
+r5.24xlarge	$6.048	96	768 GiB	EBS Only	25 Gigabit
+
+r5.metal	$6.048	96	768 GiB	EBS Only	25 Gigabit
+
+I have personally chosen and been using the r5 family for assembly computations because it is a Memory Optimized instance, meaning it has more memory allocated to the instance than other families. This is because the assemblers typically require a substantial amount of RAM to use. For assemblers that are able to thread processes on multiple cores, looking at the number of vCPUS is also important. Each vCPU on most instance types is equal to 2 physical processor cores (meaning 2 threads). 
+
+For cost savings, one could use older generations of the `r` family (r3, r4) if they are still available, because the older generations are slightly less expensive. It does seem that they are starting to phase these out (if they haven't already) as they have also introduced r6. Another note is that the `P` family may be of use for future assemblies or analyses if the softwares you are using can multi-thread a large amount of their processes. Right now however, it seems like memory is the main point of failure for the softwares we have been using.
+
+The last note regarding EC2 instance choice is the idea of "spot" instances. These are basically Amazon's way of dealing with unused hardware - Amazon offers "spot" instances that are EC2 instances with a large discount with one main drawback: they can be turned off with a 2 minute notice at anytime. This does have the opportunity to create very large savings for long computational problems, but it would require a very legitimate effort toward making the assembly or analysis software compatible with being stopped at anytime.
 
 ## To create an EC2 Instance from an existing AMI
 
