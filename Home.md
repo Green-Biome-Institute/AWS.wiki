@@ -45,20 +45,12 @@
 
 ### Genome Assembly! 
 
-Per Assemblathon 2(1), _"An assembler may produce an excellent assembly when judged by one approach, but a much poorer assembly when judged by another... Even when an assembler performs well across a range of metrics in one species, it is no guarantee that this assembler will work as well with a different genome... Comparisons between the performance of the same assembler in different species are confounded by the different nature of the input sequence data that was provided for each species."_ Therefore it is important that we gain experience with multiple different assemblers and find areas they work and benefit each other - this being especially true in plant genomics where there is substantially less information to go off of than other fields of genomics. Here are pages for implementing a variety of different _de novo_ genome assemblers in AWS:
+Per Assemblathon 2(1), _"An assembler may produce an excellent assembly when judged by one approach, but a much poorer assembly when judged by another... Even when an assembler performs well across a range of metrics in one species, it is no guarantee that this assembler will work as well with a different genome... Comparisons between the performance of the same assembler in different species are confounded by the different nature of the input sequence data that was provided for each species."_ Therefore it is important that we gain experience with multiple different assemblers and find areas they work and benefit each other - this being especially true in plant genomics where there is substantially less information to go off of than other fields of genomics. Here are pages for implementing a variety of different _de novo_ genome assemblers in AWS (Note, there are many more assemblers on the GBI AMI and documentation for them on this github, but to make it simpler, these appear to me the ones we are most likely going to use):
 - Short read:
   - [SOAPdenovo](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-SOAPdenovo2-on-EC2)
   - [ABySS](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-ABySS-on-EC2)
-  - ALLPATHS-LG
-  - SPAdes
-  - [SGA](https://github.com/Green-Biome-Institute/AWS/wiki/Assembly-with-String-Graph-Assembler-(SGA))
-  - [SparseAssembler](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-SparseAssembler-on-EC2)
 - Long read:
   - [Canu](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Canu-on-EC2)
-  - [Shasta](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Shasta-on-EC2)
-  - [NECAT](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-NECAT-on-EC2)
-  - [Raven](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Raven-on-EC2)
-  - [wtdbg2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-wtdbg2-on-EC2)
   - [Flye](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Flye-on-EC2)
 - Mixed short/long read
   - [MaSuRCA](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-MaSuRCA-on-EC2)
