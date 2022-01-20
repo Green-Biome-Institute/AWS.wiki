@@ -2,6 +2,35 @@
 
 [Documentation for the AWS GBI AMI](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-GBI-AMI-Documentation)
 
+Full assembly-related software documentation:
+- Short read:
+  - [SOAPdenovo](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-SOAPdenovo2-on-EC2)
+  - [ABySS](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-ABySS-on-EC2)
+  - ALLPATHS-LG
+  - SPAdes
+  - [SGA](https://github.com/Green-Biome-Institute/AWS/wiki/Assembly-with-String-Graph-Assembler-(SGA))
+  - [SparseAssembler](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-SparseAssembler-on-EC2)
+- Long read:
+  - [Canu](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Canu-on-EC2)
+  - [Shasta](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Shasta-on-EC2)
+  - [NECAT](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-NECAT-on-EC2)
+  - [Raven](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Raven-on-EC2)
+  - [wtdbg2](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-wtdbg2-on-EC2)
+  - [Flye](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-Flye-on-EC2)
+- Mixed short/long read
+  - [MaSuRCA](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-MaSuRCA-on-EC2)
+  - [WENGAN](https://github.com/Green-Biome-Institute/AWS/wiki/Assembling-with-WENGAN-on-EC2)
+- Assembly Polishing
+  - Racon
+  - Medaka
+- Assembly QC tools
+  - [BUSCO](https://github.com/Green-Biome-Institute/AWS/wiki/Assembly-QC-with-BUSCO)
+  - [QUAST](https://github.com/Green-Biome-Institute/AWS/wiki/Assembly-QC-with-Quast)
+- [Final Checks](https://github.com/Green-Biome-Institute/AWS/wiki/Finishing-up-after-an-assembly)
+  - Stopping instances and unmounting storage
+  - Deleting S3 buckets
+  - Making sure nothing is running/being paid for
+
 ## Here is a list of resources that I've found useful or relevant for genome assembly tools and plant genetics:
 
 This has a good collection of many free and open source softwares related to genome assembly:
