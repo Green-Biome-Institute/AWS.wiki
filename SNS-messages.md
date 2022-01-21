@@ -1,3 +1,6 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
+
 There is a script in the code segment of this github that sends what are called "Simple Notification Service" Messages (link: [https://github.com/Green-Biome-Institute/AWS/blob/master/runprogram_endinstance_withnotice.sh](https://github.com/Green-Biome-Institute/AWS/blob/master/runprogram_endinstance_withnotice.sh). 
 
 These can be used for a variety of purposes, but for us it would be most applicable in the context of sending SMS mesages (texts) to our phones when our analyses are done to prevent overspending. In order for this script to work, the GBI AWS account needs to be set up with a number to send the messages from. 
@@ -13,3 +16,5 @@ documentation for aws `publish`: [https://awscli.amazonaws.com/v2/documentation/
 
 helpful stackoverflow question:
 [https://stackoverflow.com/questions/50143315/using-aws-sns-to-send-sms](https://stackoverflow.com/questions/50143315/using-aws-sns-to-send-sms)
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
