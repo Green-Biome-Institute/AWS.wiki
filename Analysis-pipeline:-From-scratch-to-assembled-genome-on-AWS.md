@@ -1,3 +1,6 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
+
+
 This page is a quick map of procedure for taking you from raw data to having an assembled genome.
 
 To start, we have our raw data on our local computer. First things first, we need to set up AWS.
@@ -21,3 +24,6 @@ To start, we have our raw data on our local computer. First things first, we nee
 9. If necessary run further polishing/scaffolding steps of the assembled genome and re-run QC checks.
 
 10. If trying to annotate, follow the procedure of masking non-coding regions and doing sequence / functional annotation.
+
+
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
