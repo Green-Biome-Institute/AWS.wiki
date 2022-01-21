@@ -2,6 +2,7 @@
 
 ## AWS Keys
 
+Before we go further, I want to make a note for any administrators reading.. this is really important! Good tagging of resources is going to give you the best oversight over what your students are doing and how they are allocating resources. It is very easy to do, but if students do not tag their resources, it will make the process of understanding your costs much more difficult.
 
 AWS resources all have the ability to be "tagged." Tagging is a type of resource metadata, which just means it is information that describes other information, in this case, it describes the resource you are giving information about. For example, we will create metadata that describes what our EC2 instances are doing, who made them, how much they cost while running, etc.
 
