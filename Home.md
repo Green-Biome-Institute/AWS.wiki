@@ -61,7 +61,7 @@ Per Assemblathon 2(1), _"An assembler may produce an excellent assembly when jud
 - Assembly QC tools
   - [BUSCO](https://github.com/Green-Biome-Institute/AWS/wiki/Assembly-QC-with-BUSCO)
   - [QUAST](https://github.com/Green-Biome-Institute/AWS/wiki/Assembly-QC-with-Quast)
-- Annotation tools
+- [Annotation tools](https://github.com/Green-Biome-Institute/AWS/wiki/Genome-Annotation-Tools)
   - RepeatMasker
   - Augustus
   - MAKER
