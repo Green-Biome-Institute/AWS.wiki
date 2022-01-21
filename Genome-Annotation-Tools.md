@@ -6,7 +6,7 @@ Genome annotation is another nontrivial problem within the realm of bioinformati
 2. Structural Annotation
   - Ab initio or evidence-driven gene predictors
   - Post-processing of gene prediction (further analysis of exons, introns, consensus sequences, etc.)
-3. Functional Annotation
+3. Functional Annotation (attaching biological information to the gene or protein sequences previously predicted)
   - Homology Search
   - Protein sequences analysis
   - Post-processing of homology search (gene-products and their interactions, statistics, etc.)
@@ -84,8 +84,13 @@ For more, use the help option:
 braker.pl --help
 ```
 
-### Homology Search with BLAST
+### Homology Search
+
+"To investigate gene function or predict evolutionary associations between related sequences, newly assembled sequences are compared with gene sequences with known functions to find sequences with high homology. Tools" (1). There are several tools that can be used here, the most common one being BLAST to query the predicted genes from our newly assembled genomes.
+
 ***
+
+
 
 Resources:
 
