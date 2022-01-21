@@ -61,6 +61,11 @@ Per Assemblathon 2(1), _"An assembler may produce an excellent assembly when jud
 - Assembly QC tools
   - [BUSCO](https://github.com/Green-Biome-Institute/AWS/wiki/Assembly-QC-with-BUSCO)
   - [QUAST](https://github.com/Green-Biome-Institute/AWS/wiki/Assembly-QC-with-Quast)
+- Assembly Annotation tools
+  - RepeatMasker
+  - Augustus
+  - MAKER
+  - BLAST
 - [Final Checks](https://github.com/Green-Biome-Institute/AWS/wiki/Finishing-up-after-an-assembly)
   - Stopping instances and unmounting storage
   - Deleting S3 buckets
