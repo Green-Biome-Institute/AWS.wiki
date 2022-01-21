@@ -34,12 +34,41 @@ or
 RepeatMasker --lib [filename] your-assembly.fasta
 ```
 
+### Ab Initio Gene-Prediciton with AUGUSTUS
+
+AUGUSTUS
+
+From the website: 
+
+"AUGUSTUS is a program that predicts genes in eukaryotic genomic sequences... It can be used as an ab initio program, which means it bases its prediction purely on the sequence. AUGUSTUS may also incorporate hints on the gene structure coming from extrinsic sources such as EST, MS/MS, protein alignments and syntenic genomic alignments. Since version 3.0 AUGUSTUS can also predict the genes simultaneously in several aligned genomes (see README-cgp.md)."
+
+AUGUSTUS is already installed on the GBI AMI, but to install it yourself, follow the instructions on their Github here: [https://github.com/Gaius-Augustus/Augustus](https://github.com/Gaius-Augustus/Augustus).
+
+The basic command is:
+```
+augustus [parameters] --species=SPECIES queryfilename
+```
+
+If you want to see the current list of gene species, use
+```
+augustus [parameters] --species=help
+```
+
+Another example, to output the results of augustus to an output file (from (1)):
+```
+augustus --species=species.name --gff3=on genome.fasta > output.file
+```
+
+### Evidence-Driven Gene Prediction with MAKER
 
 
+
+
+### Homology Search with BLAST
 ***
 
 Resources:
 
-Kong, J., Huh, S., Won, J. I., Yoon, J., Kim, B., & Kim, K. (2019). GAAP: A Genome Assembly + Annotation Pipeline. BioMed Research International, 2019. https://doi.org/10.1155/2019/4767354
+(1) Kong, J., Huh, S., Won, J. I., Yoon, J., Kim, B., & Kim, K. (2019). GAAP: A Genome Assembly + Annotation Pipeline. BioMed Research International, 2019. https://doi.org/10.1155/2019/4767354
 
-Jung, H., Ventura, T., Sook Chung, J., Kim, W. J., Nam, B. H., Kong, H. J., Kim, Y. O., Jeon, M. S., & Eyun, S. Il. (2020). Twelve quick steps for genome assembly and annotation in the classroom. PLoS Computational Biology, 16(11), 1–25. https://doi.org/10.1371/journal.pcbi.1008325
+(2) Jung, H., Ventura, T., Sook Chung, J., Kim, W. J., Nam, B. H., Kong, H. J., Kim, Y. O., Jeon, M. S., & Eyun, S. Il. (2020). Twelve quick steps for genome assembly and annotation in the classroom. PLoS Computational Biology, 16(11), 1–25. https://doi.org/10.1371/journal.pcbi.1008325
