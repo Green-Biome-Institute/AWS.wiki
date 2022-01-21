@@ -36,6 +36,7 @@ RepeatMasker --lib [filename] your-assembly.fasta
 
 ### Ab Initio Gene-Prediciton with AUGUSTUS
 
+One note before mentioning AUGUSTUS.. "While Augustus and SNAP are the most popular tools for ab initio predic- tion, they still necessitate the information of the closely related gene and genome model for screening against the newly sequenced genome." (2). So while this is a commonly used practice, it may not work for many of our de novo assemblies. More on evidence-based gene prediction after AUGUSTUS..
 AUGUSTUS
 
 From the website: 
@@ -59,10 +60,29 @@ Another example, to output the results of augustus to an output file (from (1)):
 augustus --species=species.name --gff3=on genome.fasta > output.file
 ```
 
-### Evidence-Driven Gene Prediction with MAKER
+### Evidence-Driven Gene Prediction with BRAKER
 
+From the github:
 
+"BRAKER is a pipeline for fully automated prediction of protein coding gene structures with GeneMark-ES/ET and AUGUSTUS in novel eukaryotic genomes."
 
+Braker is already operational on the GBI AMI. in order to download it for yourself, follow the instructions either at [https://github.com/Gaius-Augustus/BRAKER#installation](https://github.com/Gaius-Augustus/BRAKER#installation) or in the GBI AMI documentation at [https://github.com/Green-Biome-Institute/AWS/wiki/AWS-GBI-AMI-Documentation](https://github.com/Green-Biome-Institute/AWS/wiki/AWS-GBI-AMI-Documentation). 
+
+The command looks like:
+```
+braker.pl [OPTIONS] --genome=genome.fa {--bam=rnaseq.bam | --prot_seq=prot.fa}
+```
+where genome.fa is your assembly file and the second two options are for RNA or protein sequence data that you may have.
+
+Some other relevant options that are said to be frequently used, 
+- `--species=sname` for creating output files relevant to a specific species, 
+- `--softmasking` for when your input file is soft-masked (this is a possible result of the masking software where instead of replacing the masked nucleotides with Ns, it replaces them with a lowercase letter for the given nucleotides [A->a, G->g, etc.]), 
+- `--cores` for signifying the maximum cores of your computer you would like to allocate for this analysis.
+
+For more, use the help option:
+```
+braker.pl --help
+```
 
 ### Homology Search with BLAST
 ***
