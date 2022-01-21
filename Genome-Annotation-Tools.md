@@ -86,7 +86,11 @@ braker.pl --help
 
 ### Homology Search
 
-"To investigate gene function or predict evolutionary associations between related sequences, newly assembled sequences are compared with gene sequences with known functions to find sequences with high homology. Tools" (1). There are several tools that can be used here, the most common one being BLAST to query the predicted genes from our newly assembled genomes.
+"To investigate gene function or predict evolutionary associations between related sequences, newly assembled sequences are compared with gene sequences with known functions to find sequences with high homology. Tools" (1). 
+
+There are several tools that can be used here, the most common one being BLAST to query the predicted genes from our newly assembled genomes.
+
+In order to do this for nucleotide sequences, we will use the `blastn` command, which is already set up on the GBI AMI. If you want to install this yourself either go to the NCBI website and follow their instructions: [https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download](https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=Download)
 
 ***
 
