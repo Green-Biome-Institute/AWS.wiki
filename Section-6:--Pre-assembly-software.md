@@ -107,8 +107,6 @@ What is MEGAN used for?
 
 What is FastQC used for?
 
-provide an overview of basic quality control metrics for raw next generation sequencing data
-
 - FastQC is used to look at NGS data and get quality control metrics.
 
 What does it mean to "trim" sequencing data?
