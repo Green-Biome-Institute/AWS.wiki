@@ -80,7 +80,7 @@ scp -ri /Users/flintmitchell/Desktop/GBI/AWS_keypairs/flints-keypair-1.pem ubunt
 ```
 
 
-Just like with the other assemblers, I will be updating this page with more information on how Flye actually works and the parameters that we can change to optimize our assemblies. For now, if you would like more information, check out the Flye github: [https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#examples](https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#examples)
+If you would like more information, check out the Flye github: [https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#examples](https://github.com/fenderglass/Flye/blob/flye/docs/USAGE.md#examples)
 
 ______
 Resources for the above steps that may help you:
