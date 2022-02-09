@@ -113,12 +113,14 @@ What does it mean to "trim" sequencing data?
 
 - Sequence trimming is used to remove contaminating sequences from your data, for example adapter sequences on the end of NGS data.
 
-Sources:
+Resources:
 
 (1) [https://bioinfologics.github.io/post/2018/09/17/k-mer-counting-part-i-introduction/](https://bioinfologics.github.io/post/2018/09/17/k-mer-counting-part-i-introduction/)
 
 (2) [https://rtsf.natsci.msu.edu/genomics/tech-notes/fastqc-tutorial-and-faq/](https://rtsf.natsci.msu.edu/genomics/tech-notes/fastqc-tutorial-and-faq/)
 
+Good basic information on BLAST:
+[https://open.oregonstate.education/computationalbiology/chapter/command-line-blast/](https://open.oregonstate.education/computationalbiology/chapter/command-line-blast/)
 [Move on to Section 7: Genome assembly with ABySS and SOAPdenovo2](https://github.com/Green-Biome-Institute/AWS/wiki/Section-7:-Genome-assembly-with-ABySS-and-SOAPdenovo2)
 
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
