@@ -3439,3 +3439,307 @@ Or their most recent paper: [https://currentprotocols.onlinelibrary.wiley.com/do
 
 ***
 ***
+
+## Transposable element softwares
+
+- McClintock
+  - TrimGalore
+  - NGS TE Mapper (1 and 2)
+  - RelocaTE (1 and 2)
+  - TEMP (1 and 2)
+  - RetroSeq
+  - PoPoolation TE (1 and 2)
+  - TE-Locate
+  - TEFLON
+- RetroSeq
+- Tangram
+- TARDIS
+- MELT
+
+Some papers to look through reviewing softwares for analyze transposable elements:
+
+- Vendrell-Mir, P., Barteri, F., Merenciano, M., González, J., Casacuberta, J. M., & Castanera, R. (2019). A benchmark of transposon insertion detection tools using real data. Mobile DNA, 10(1), 1–19. [https://doi.org/10.1186/s13100-019-0197-9](https://doi.org/10.1186/s13100-019-0197-9)
+- Lanciano, S., & Cristofari, G. (2020). Measuring and interpreting transposable element expression. Nature Reviews Genetics, 21(12), 721–736. [https://doi.org/10.1038/s41576-020-0251-y](https://doi.org/10.1038/s41576-020-0251-y)
+- Ewing, A. D. (2015). Transposable element detection from whole genome sequence data. Mobile DNA, 6(1). [https://doi.org/10.1186/s13100-015-0055-3](https://doi.org/10.1186/s13100-015-0055-3)
+- Chu, C., Borges-Monroy, R., Viswanadham, V. V., Lee, S., Li, H., Lee, E. A., & Park, P. J. (2021). Comprehensive identification of transposable element insertions using multiple sequencing technologies. Nature Communications, 12(1). [https://doi.org/10.1038/s41467-021-24041-8](https://doi.org/10.1038/s41467-021-24041-8)
+
+***
+
+### McClintock
+**Date:** 02/14/2022
+
+Before using this software, you must use the following command to enter the conda environment with all of McClintock’s dependencies:
+```
+$ conda activate mcclintock
+```
+**Verification of installation:**
+```
+$ which mcclintock.py 
+/home/ubuntu/GBI-software/mcclintock-2.0.0/mcclintock.py
+```
+**Version of the software on the AMI:**
+
+McClintock v.2.0.0 from September 17, 2021
+
+**Process for Installation:**
+```
+$ # INSTALL (Requires Conda)
+$ git clone git@github.com:bergmanlab/mcclintock.git
+$ cd mcclintock
+$ conda env create -f install/envs/mcclintock.yml --name mcclintock
+$ conda activate mcclintock
+$ python3 mcclintock.py --install
+$ python3 test/download_test_data.py
+```
+For me, the `env create` command was not working. Instead, I build a conda environment with the dependency softwares:
+```
+  - mamba
+  - python=3.7.8
+  - snakemake=5.32.0
+  - biopython=1.77
+  - git=2.23.0
+```
+After doing this I again proceeded to follow the instructions as listed above.
+
+**Software Example of Use:**
+
+Before using the command you must activate the mcclintock conda environment as mentioned above. To do this, use:
+```
+$ conda activate mcclintock
+```
+Now, once in the conda environment you can use the mcclintock command like so:
+```
+(mcclintock) ubuntu@ip-172-31-52-167:~$ mcclintock.py --help
+usage: McClintock [-h] -r REFERENCE -c CONSENSUS -1 FIRST [-2 SECOND]
+                  [-p PROC] [-o OUT] [-m METHODS] [-g LOCATIONS] [-t TAXONOMY]
+                  [-s COVERAGE_FASTA] [-T] [-a AUGMENT]
+                  [--sample_name SAMPLE_NAME] [--resume] [--install] [--debug]
+                  [--slow] [--make_annotations] [-k KEEP_INTERMEDIATE]
+                  [--config CONFIG]
+
+Meta-pipeline to identify transposable element insertions using next
+generation sequencing data
+```
+
+Within McClintock, there are a variety of other softwares available related to Transposable Element detection and analysis. These other softwares can be used with the `-m` option. For example, to use the RetroSeq component method, you would add `-m retroseq` into the mcclintock command. 
+
+**Description of Software:**
+
+Github link: [https://github.com/bergmanlab/mcclintock](https://github.com/bergmanlab/mcclintock)
+
+From the Github: 
+“Many methods have been developed to detect transposable element (TE) insertions from whole genome shotgun next-generation sequencing (NGS) data, each of which has different dependencies, run interfaces, and output formats. Here, we have developed a meta-pipeline to install and run multiple methods for detecting TE insertions in NGS data, which generates output in the UCSC Browser extensible data (BED) format. A detailed description of the original McClintock pipeline and evaluation of the original six McClintock component methods on the yeast genome can be found in Nelson, Linheiro and Bergman (2017) G3 7:2763-2778.
+The complete pipeline requires a fasta reference genome, a fasta consensus set of TE sequences present in the organism and fastq paired-end sequencing reads. Optionally if a detailed annotation of TE sequences in the reference genome has been performed, a GFF file with the locations of reference genome TE annotations and a tab delimited taxonomy file linking individual insertions to the TE family they belong to can be supplied (an example of this file is included in the test directory as sac_cer_te_families.tsv). If only single-end fastq sequencing data are available, then this can be supplied as option -1, however only ngs_te_mapper and RelocaTE will run as these are the only methods that handle single-ended data.”
+
+The full list of available methods within McClintock using the -m/--methods option (including links to their githubs) is:
+- trimgalore : Runs Trim Galore to QC the fastq file(s) and trim the adaptors prior to running the component methods
+  - [https://github.com/FelixKrueger/TrimGalore](https://github.com/FelixKrueger/TrimGalore)
+- coverage : Estimates copy number based on normalized coverage and creates coverage plots for each TE in the fasta provided by -c/--consensus or -s/coverage_fasta if provided
+- map_reads : Maps the reads to the reference genome. This is useful to ensure the BAM alignment file is produced regardless if another method requires it as input
+- ngs_te_mapper : Runs the ngs_te_mapper component method
+  - [https://github.com/bergmanlab/ngs_te_mapper ](https://github.com/bergmanlab/ngs_te_mapper )
+- ngs_te_mapper2: Runs the ngs_te_mapper2 component method
+  - [https://github.com/bergmanlab/ngs_te_mapper2 ](https://github.com/bergmanlab/ngs_te_mapper2 )
+- relocate : Runs the RelocaTE component method
+  - [https://github.com/srobb1/RelocaTE ](https://github.com/srobb1/RelocaTE )
+- relocate2 : Runs the RelocaTE2 component method
+  - [https://github.com/stajichlab/RelocaTE2 ](https://github.com/stajichlab/RelocaTE2 )
+- temp : Runs the TEMP component method (Paired-End Only)
+  - [https://github.com/JialiUMassWengLab/TEMP ](https://github.com/JialiUMassWengLab/TEMP )
+- temp2 : Runs the TEMP2 component method (Paired-End Only)
+  - [https://github.com/weng-lab/TEMP2 ](https://github.com/weng-lab/TEMP2 )
+- retroseq : Runs the RetroSeq component method (Paired-End Only)
+  - [https://github.com/tk2/RetroSeq ](https://github.com/tk2/RetroSeq )
+- popoolationte : Runs the PoPoolation TE component method (Paired-End Only)
+  - [https://sourceforge.net/p/popoolationte/wiki/Main ](https://sourceforge.net/p/popoolationte/wiki/Main )
+- popoolationte2 : Runs the PoPoolation TE2 component method (Paired-End Only)
+  - [https://sourceforge.net/p/popoolation-te2/wiki/Home ](https://sourceforge.net/p/popoolation-te2/wiki/Home )
+- te-locate : Runs the TE-locate component method (Paired-End Only)
+  - [https://sourceforge.net/projects/te-locate](https://sourceforge.net/projects/te-locate) 
+- teflon : Runs the TEFLoN component method (Paired-End Only)
+  - [https://github.com/jradrion/TEFLoN ](https://github.com/jradrion/TEFLoN )
+
+For further information regarding these methods, check out both the mcclintock github and the methods own link from above!
+
+***
+
+### RetroSeq
+**Date:** 02/14/2022
+
+**Verification of installation:**
+```
+$ which retroseq.pl 
+/home/ubuntu/GBI-software/RetroSeq/bin/retroseq.pl
+```
+**Version of the software on the AMI:**
+
+RetroSeq Version: 1.5
+
+**Process for Installation:**
+
+Dependency: Exonerate
+
+Download exonerate and uncompress using:
+```
+$  wget http://ftp.ebi.ac.uk/pub/software/vertebrategenomics/exonerate/exonerate-2.2.0-x86_64.tar.gz
+$ tar -zxvf exonerate-2.2.0-x86_64.tar.gz
+$ rm exonerate-2.2.0-x86_64.tar.gz
+```
+Then add the PATH of the /bin folder in your .bashrc file.
+
+For RetroSeq, download from github and add the bin directory to your path:
+```
+$ git clone https://github.com/tk2/RetroSeq.git
+$ cd RetroSeq/bin
+$ pwd
+```
+**Software Example of Use:**
+
+The command for RetroSeq is:
+```
+$ retroseq.pl [OPTIONS]
+```
+There are two options for this software:
+```
+            -discover       Takes a BAM and a set of reference TE (fasta) and calls candidate supporting read pairs (BED output)
+            -call           Takes multiple output of discovery stage and a BAM and outputs a VCF of TE calls            
+```
+**Description of Software:**
+
+The Github is: [https://github.com/tk2/RetroSeq](https://github.com/tk2/RetroSeq)
+
+According to the Github: “RetroSeq is a tool for discovery and genotyping of transposable element variants (TEVs) (also known as mobile element insertions) from next-gen sequencing reads aligned to a reference genome in BAM format. The goal is to call TEVs that are not present in the reference genome but present in the sample that has been sequenced. It should be noted that RetroSeq can be used to locate any class of viral insertion in any species where whole-genome sequencing data with a suitable reference genome is available.”
+
+***
+
+### Tangram
+**Date:** 02/14/2022
+
+**Verification of installation:**
+```
+$ which tangram_filter.pl 
+/home/ubuntu/GBI-software/Tangram/bin/tangram_filter.pl
+```
+**Version of the software on the AMI:**
+Tangram 0.3.1
+
+**Process for Installation:**
+```
+$ git clone git://github.com/jiantao/Tangram.git
+$ cd Tangram/src
+$ make
+```
+Then export the location of the bin directory within Tangram to the PATH on your .bashrc file.
+
+**Software Example of Use:**
+
+The command for the software looks like:
+```
+./tangram_filter [options] --vcf <input_vcf> --msk <mask_input_list>
+```
+And the mandatory arguments are
+```
+      --vcf  FILE   input vcf file for filtering
+      --msk  FILE   input list of mask files with window size information
+```
+Within this command there are a series of submodules, which can be found on the github (link below)
+
+**Description of Software:**
+
+Paper discussing it: [https://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-15-795](https://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-15-795)
+
+Github: [https://github.com/jiantao/Tangram](https://github.com/jiantao/Tangram)
+
+From the paper above:
+“Here we report Tangram, a computationally efficient MEI detection program that integrates read-pair (RP) and split-read (SR) mapping signals to detect MEI events. By utilizing SR mapping in its primary detection module, a feature unique to this software, Tangram is able to pinpoint MEI breakpoints with single-nucleotide precision. To understand the role of MEI events in disease, it is essential to produce accurate individual genotypes in clinical samples. Tangram is able to determine sample genotypes with very high accuracy. Using simulations and experimental datasets, we demonstrate that Tangram has superior sensitivity, specificity, breakpoint resolution and genotyping accuracy, when compared to other, recently developed MEI detection methods.”
+
+***
+
+### TARDIS (Variation Hunter)
+**Date:** 02/14/2022
+
+**Verification of installation:**
+```
+$ which tardis
+/usr/local/bin/tardis
+```
+**Version of the software on the AMI:**
+```
+Version 1.0.8
+	Last update: September 10, 2020, build date: Tue Feb  1 01:08:42 UTC 2022
+```
+**Process for Installation:**
+Dependencies:
+```
+$ sudo apt-get install zlib1g-dev liblzma-dev libbz2-dev
+```
+Install:
+```
+$ git clone https://github.com/BilkentCompGen/tardis.git --recursive
+$ cd tardis/
+$ make libs
+$ make
+$ sudo ln -s "$(pwd)/tardis" ~/../../usr/local/bin/tardis
+```
+**Software Example of Use:**
+To use the program, use the command:
+```
+$ tardis [OPTIONS]
+```
+For example to get the list of all the options, use
+```
+$ tardis --help
+```
+The basic parameters here are:
+```
+    --bamlist   [bamlist file] : A text file that lists input BAM files one file per line.
+    --input/-i [BAM files]     : Input files in sorted and indexed BAM format. You can pass multiple BAMs using multiple --input parameters.
+    --out   [output prefix]    : Prefix for the output file names.
+    --ref   [reference genome] : Reference genome in FASTA format.
+    --sonic [sonic file]       : SONIC file that contains assembly annotations.
+    --hist-only                : Generate fragment size histograms only, then quit.
+```
+**Description of Software:**
+
+From the Github: Tardis is a Toolkit for automated and rapid discovery of structural variants”
+
+Paper discussing this software: [https://linkinghub.elsevier.com/retrieve/pii/S1046202317300762](https://linkinghub.elsevier.com/retrieve/pii/S1046202317300762)
+
+Github: [https://github.com/BilkentCompGen/tardis](https://github.com/BilkentCompGen/tardis)
+
+***
+
+### MELT
+**Date:** 02/14/2022
+
+**Verification of installation:**
+~/GBI-software/MELTv2.2.2/MELT.jar
+
+**Version of the software on the AMI:**
+MELTv2.2.2
+
+**Process for Installation:**
+Download from:
+[https://melt.igs.umaryland.edu/downloads.php](https://melt.igs.umaryland.edu/downloads.php)
+
+Copy to your EC2 instance:
+```
+$ scp -i ~/Desktop/GBI/AWS/AWS_keypairs/r5large-gbi-keypair.pem ~/Desktop/MELTv2.2.2.tar.gz ubuntu@34.223.40.201:/home/ubuntu/GBI-software
+```
+
+**Software Example of Use:**
+To use the program:
+```
+$ java -jar GBI-software/MELTv2.2.2/MELT.jar --help
+```
+
+There is a help forum for this software found at [https://groups.google.com/g/melt-help](https://groups.google.com/g/melt-help)
+
+**Description of Software:**
+
+This software is developed by the University of Maryland School of Medicine. For more information regarding this software check out their website: [https://melt.igs.umaryland.edu/](https://melt.igs.umaryland.edu/)
+
+From this website: “The Mobile Element Locator Tool (MELT) is a software package, written in Java, that discovers, annotates, and genotypes non-reference Mobile Element Insertions (MEIs) in Illumina DNA paired-end whole genome sequencing (WGS) data. MELT was first conceived as a tool to identify non-reference MEIs in large genome sequencing projects, specifically as part of the 1000 Genomes Project, and has been further optimized to run on a wide range of data types. MELT is optimized for performing discovery in a large number of individual sequencing samples using the Sun Grid Engine (SGE). MELT also has two additional workflows: analysis without SGE (for adaptability to other parallel computing platforms) and single genome analysis. MELT is highly scalable for many different types of data, and the different workflows are outlined and detailed in this documentation.”
+
+It is free to use for academic purposes but requires a license for commercial ones. Please cite them in any literature created using their software.
+
