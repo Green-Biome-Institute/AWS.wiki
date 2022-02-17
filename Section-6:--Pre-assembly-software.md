@@ -3,11 +3,36 @@
 [Go back to tutorial overview](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 
 ## Learning Points for Section 6: Pre assembly software
-1. You'll be able to use Jellyfish for k-mer counting
-2. You'll be able to use the BLAST tool in the terminal
-3. You'll be able to use MEGAN 
-4. You'll be able to use FastQC for checking read quality
-5. You'll be able to trim sequencing data with specific quality parameters
+1. You'll be able to take just a subset of a data file
+2. You'll be able to use Jellyfish for k-mer counting
+3. You'll be able to use the BLAST tool in the terminal
+4. You'll be able to use MEGAN 
+5. You'll be able to use FastQC for checking read quality
+6. You'll be able to trim sequencing data with specific quality parameters
+
+## Subsampling our Data
+In order to save on time while doing this workshop, we will not need to use the entire data file. In order to just take the first 50,000 reads from the original file without unzipping it, we'll use the following three commands, `zcat`, `head`, and `>`. Before doing this, it's important to remember the format of a fastq file. Each entry in a fastq file looks like this:
+
+```
+@SEQ_ID
+GATCGATCGATCGATGATCGATCGATCGATCGATCGATCATCGATCGATCGATCGATCGATCGATCGATCGATCGATCGATC
++
+!!''**(())++%%!!''**(())++%%!!''**(()++FCC556%%!!''**(())++%!!''**(()++FCC556%%!!'
+```
+
+These 4 lines represent
+1. A sequence identifier preceded by `@`
+2. The raw sequence
+3. Optional further notes / description
+4. Quality values for the raw sequencing data
+
+Since there are 4 lines for each of the sequence entries, in order to just subsample 50,000 reads, we need to take 50,000 x 4 = 200,000 lines.
+
+This looks like:
+```
+zcat SRR1946537_1.fastq.gz | head -n 200000 > SRR1946537_50K_1.fastq 
+```
+`zcat` will output the contents of the subsequent file to stdout (to the command line). We take this output and pipe it into the command `head -n 200000`, which will just output the first 200,000 new lines of the input file (in this case, the output of `zcat`), and then we use the redirect operator `>` to save those 200,000 new lines into a new file that we name ourselves. In this case, we add `_50k` to the filename in order to make it obvious which file was created with the subsampled reads.
 
 ## Jellyfish k-mer counting
 
@@ -17,7 +42,7 @@ A simple example: to check if a sequence S comes from organism A or from organis
 
 Using the software Jellyfish, let’s count the k-mer content of our sequencing data, create a histogram of the result, and create some statistics about it.
 ```
-$ jellyfish count -m 21 -s 100M -C SRR1946554_1.fastq 
+$ jellyfish count -m 21 -s 100M -C SRR1946537_50K_1.fastq 
 $ jellyfish histo -i athaltest.histo mer_counts.jf 
 $ jellyfish stats mer_counts.jf 
 ```
@@ -54,14 +79,14 @@ Here, we will trim the files with both quality scores of 21 and 25 to see the di
 
 Use:
 ```
-$ trim_galore --quality 21 --basename SRR1946554_1_phred21 --cores 2 SRR1946554_1.fastq 
-$ trim_galore --quality 21 --basename SRR1946554_2_phred21 -cores 2 SRR1946554_2.fastq 
+$ trim_galore --quality 21 --basename SRR1946537_50K_1_phred21 --cores 2 SRR1946537_50K_1.fastq 
+$ trim_galore --quality 21 --basename SRR1946537_50K_2_phred21 --cores 2 SRR1946537_50K_2.fastq 
 ```
 
 And:
 ```
-$ trim_galore --quality 25 --basename SRR1946554_1_phred25 --cores 2 SRR1946554_1.fastq 
-$ trim_galore --quality 25 --basename SRR1946554_2_phred25 --cores 2 SRR1946554_2.fastq 
+$ trim_galore --quality 25 --basename SRR1946537_50K_1_phred25 --cores 2 SRR1946537_50K_1.fastq 
+$ trim_galore --quality 25 --basename SRR1946537_50K_2_phred25 --cores 2 SRR1946537_50K_2.fastq 
 ```
 
 ## Re-analyzing the trimmed data with FastQC
@@ -70,12 +95,12 @@ Since we’ve just modified our sequencing reads, it’s best if we give it anot
 
 For the reads trimmed with a quality score of 21
 ```
-$ fastqc SRR1946554_1_phred21_trimmed.fq SRR1946554_2_phred21_trimmed.fq 
+$ fastqc SRR1946537_50K_1_phred21_trimmed.fq SRR1946537_50K_2_phred21_trimmed.fq 
 ```
 
 And for the reads trimmed with a quality score of 25
 ```
-$ fastqc SRR1946554_1_phred25_trimmed.fq SRR1946554_2_phred25_trimmed.fq 
+$ fastqc SRR1946537_50K_1_phred25_trimmed.fq SRR1946537_50K_2_phred25_trimmed.fq 
 ```
 
 Once again, we need to copy the results to our personal computer to look at them.
@@ -92,7 +117,31 @@ $ open *.html
 
 Clearly in this example, the reads have been trimmed and have a higher overall quality score now. This is still just test data, however, so bear in mind that it will not be perfect.
 
+## BLAST and MEGAN
+############
+## have BLAST/2.9.0 installed
+## transform your fastq format to fasta format below
+
+sed -n '1~4s/^@/>/p;2~4p' GBI_Adensiflora_S3_L001_R1_001_50K.fastq > GBI_Adensiflora_S3_L001_R1_001_50K.fasta
+
+## you should have blast nt databases downloaded too for -db below, and enter the directory accordingly 
+
+blastn -task blastn -num_descriptions 1 -num_alignments 1 -num_threads 64 -query rawdata_50K.fasta -db /location_to_blast_databases/nt -out rawdata_50K_blast.out
+
+## This output file can directly be used in MEGAN, which has an ok GUI
+
+############
+In order to use blast, we will first need to transform our fastq datafile into fast format. To do this we will use the following `sed` command:
+```
+sed -n '1~4s/^@/>/p;2~4p' SRR1946537_50K_1_phred25_trimmed.fq > SRR1946537_50K_1_phred25_trimmed.fasta
+```
+This 
+
+
 ## Review Questions:
+Which commands would you combine to take the 50,000 reads of a compressed sequencing file and save them into a new fastq file?
+- `zcat`, `head`, and `>`.
+
 What do you use Jellyfish for?
 
 - Fast, memory-efficient counting of k-mers in DNA
