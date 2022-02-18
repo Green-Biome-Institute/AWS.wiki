@@ -93,12 +93,26 @@ Now we have enough room on our EC2 instance to upload data and work with it!
 
 The test data for this tutorial is held within the directory "athal_data". It is already a subsampled version of an entire dataset collected by the 1001 Genomes project, which can be found here: [https://www.ncbi.nlm.nih.gov/sra/?term=SRR1946537](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1946537). This data is stored within the S3 bucket `s3://gbi-batch1-data/athal_workshop_data/`.
 
-In order to download it, we will first need to configure the AWS cli in our terminal. To do this use the following command:
+In order to download it, we will first need to configure the AWS cli in our terminal. In order to do this, we first need the following information:
+
+1) AWS Access Key ID (this is in the .csv file you have downloaded with your user account)
+2) AWS Secret Access Key (this is the keypair you used to log into the EC2 instance. You will need to SCP this from your local computer to the EC2 instance)
+3) Default region name (this will most likely be us-west-2, but if it is not you can find it in the top right-hand corner of the aws webpage when you are logged into your account)
+
+With this information handy, use
+```
+aws configure
 ```
 
-```
+Enter in the information above as it is requested (in the case of the AWS Secret Access Key, enter the PATH to where you copied it to, including the name of the key. Ex: path/to/keypair.pem)
 
-Then, we can download the data from our S3 bucket using the following command:
+Now you will be able to use commands like
+```
+aws s3 ls
+```
+To list the S3 objects you have stored on your account and copy to and from those S3 objects and your EC2 instance.
+
+With this configured, we can download the data from our S3 bucket using the following command:
 ```
 aws s3 cp s3://gbi-batch1-data/athal_workshop_data/* .
 ```
