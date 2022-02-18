@@ -6,7 +6,7 @@ As its title suggests, Amazon Simple Storage Service (S3) is a straightforward, 
 
 There are two main methods for creating buckets, uploading data into them, and deleting them. First is from the AWS online interface and the second is from the command line.
 
-## Creating a bucket from the AWS online interface_]
+## Creating a bucket from the AWS online interface
 
 1. Type S3 in the search bar and navigate to the S3 dashboard, which should list all the S3 buckets in the account that you have permission to see. 
 2. Click the orange button that says “_Create bucket._” You should see the Create bucket interface now. 
