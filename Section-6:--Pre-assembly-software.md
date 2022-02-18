@@ -118,24 +118,17 @@ $ open *.html
 Clearly in this example, the reads have been trimmed and have a higher overall quality score now. This is still just test data, however, so bear in mind that it will not be perfect.
 
 ## BLAST and MEGAN
-############
-## have BLAST/2.9.0 installed
-## transform your fastq format to fasta format below
 
-sed -n '1~4s/^@/>/p;2~4p' GBI_Adensiflora_S3_L001_R1_001_50K.fastq > GBI_Adensiflora_S3_L001_R1_001_50K.fasta
-
-## you should have blast nt databases downloaded too for -db below, and enter the directory accordingly 
-
-blastn -task blastn -num_descriptions 1 -num_alignments 1 -num_threads 64 -query rawdata_50K.fasta -db /location_to_blast_databases/nt -out rawdata_50K_blast.out
-
-## This output file can directly be used in MEGAN, which has an ok GUI
-
-############
 In order to use blast, we will first need to transform our fastq datafile into fast format. To do this we will use the following `sed` command:
 ```
 sed -n '1~4s/^@/>/p;2~4p' SRR1946537_50K_1_phred25_trimmed.fq > SRR1946537_50K_1_phred25_trimmed.fasta
 ```
-This 
+####
+blastn -task blastn -num_descriptions 1 -num_alignments 1 -num_threads 64 -query rawdata_50K.fasta -db /location_to_blast_databases/nt -out rawdata_50K_blast.out
+
+## This output file can directly be used in MEGAN, which has an ok GUI
+
+####
 
 
 ## Review Questions:
