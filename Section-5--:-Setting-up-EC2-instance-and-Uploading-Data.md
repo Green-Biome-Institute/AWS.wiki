@@ -91,7 +91,12 @@ sudo resize2fs /dev/nvme0n1p1
 
 Now we have enough room on our EC2 instance to upload data and work with it!
 
-QUESTION - should i have the data uploaded to S3 and have us download it from there or should I have it in a github `demo` repo that people clone into their instance?
+The test data for this tutorial is held within the directory "athal_data". It is already a subsampled version of an entire dataset collected by the 1001 Genomes project, which can be found here: [https://www.ncbi.nlm.nih.gov/sra/?term=SRR1946537](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1946537).
+
+In order to download it, use the following command:
+```
+
+```
 
 
 ## Review Questions:
