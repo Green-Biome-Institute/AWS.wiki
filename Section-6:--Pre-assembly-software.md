@@ -124,9 +124,9 @@ In order to use blast, we will first need to transform our fastq datafile into f
 sed -n '1~4s/^@/>/p;2~4p' SRR1946537_50K_1_phred25_trimmed.fq > SRR1946537_50K_1_phred25_trimmed.fasta
 ```
 ####
-blastn -task blastn -num_descriptions 1 -num_alignments 1 -num_threads 64 -query rawdata_50K.fasta -db /location_to_blast_databases/nt -out rawdata_50K_blast.out
+`blastn -task blastn -num_descriptions 1 -num_alignments 1 -num_threads 64 -query rawdata_50K.fasta -db /location_to_blast_databases/nt -out rawdata_50K_blast.out`
 
-## This output file can directly be used in MEGAN, which has an ok GUI
+This output file can directly be used in MEGAN, which has an ok GUI
 
 ####
 
