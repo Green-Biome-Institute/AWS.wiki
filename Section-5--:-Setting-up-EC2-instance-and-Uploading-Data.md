@@ -91,7 +91,7 @@ sudo resize2fs /dev/nvme0n1p1
 
 Now we have enough room on our EC2 instance to upload data and work with it!
 
-The test data for this tutorial is held within the directory "athal_data". It is already a subsampled version of an entire dataset collected by the 1001 Genomes project, which can be found here: [https://www.ncbi.nlm.nih.gov/sra/?term=SRR1946537](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1946537). This data is stored within the S3 bucket `s3://gbi-batch1-data/athal_workshop_data/`.
+The test data for this tutorial is held within an S3 bucket "gbi-batch1-data/athal_workshop_data". It is already a subsampled version of an entire dataset collected by the 1001 Genomes project, which can be found here: [https://www.ncbi.nlm.nih.gov/sra/?term=SRR1946537](https://www.ncbi.nlm.nih.gov/sra/?term=SRR1946537).
 
 In order to download it, we will first need to configure the AWS cli in our terminal. In order to do this, we first need the following information:
 
