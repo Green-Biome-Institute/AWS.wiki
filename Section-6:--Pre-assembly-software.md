@@ -30,9 +30,10 @@ Since there are 4 lines for each of the sequence entries, in order to just subsa
 
 This looks like:
 ```
-zcat SRR1946537_1.fastq.gz | head -n 200000 > SRR1946537_50K_1.fastq 
+zcat SRR1946554_1_100k.fastq.gz | head -n 200000 | gzip > SRR1946554_1_50k.fastq.gz
 ```
-`zcat` will output the contents of the subsequent file to stdout (to the command line). We take this output and pipe it into the command `head -n 200000`, which will just output the first 200,000 new lines of the input file (in this case, the output of `zcat`), and then we use the redirect operator `>` to save those 200,000 new lines into a new file that we name ourselves. In this case, we add `_50k` to the filename in order to make it obvious which file was created with the subsampled reads.
+
+`zcat` will output the contents of the subsequent file to stdout (to the command line). We take this output and pipe it into the command `head -n 200000`, which will just output the first 200,000 new lines of the input file (in this case, the output of `zcat`). This is then piped into `gzip` to compress the those 200,000 lines. Lastly, we use the redirect operator `>` to save this compressed file with 50k entries into a new file that we name ourselves. In this case, we add `_50k` to the filename in order to make it obvious which file was created with the subsampled reads.
 
 ## Jellyfish k-mer counting
 
