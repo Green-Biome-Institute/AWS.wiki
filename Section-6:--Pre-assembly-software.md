@@ -120,12 +120,21 @@ Clearly in this example, the reads have been trimmed and have a higher overall q
 
 ## BLAST and MEGAN
 
-In order to use blast, we will first need to transform our fastq datafile into fast format. To do this we will use the following `sed` command:
+In order to use BLAST, we will first need to transform our fastq datafile into fasta format. To do this we will use a command from the `seqtk` toolkit. From their [github](https://github.com/lh3/seqtk), we see that the syntax for this command looks like:
 ```
-sed -n '1~4s/^@/>/p;2~4p' SRR1946537_50K_1_phred25_trimmed.fq > SRR1946537_50K_1_phred25_trimmed.fasta
+seqtk seq -a in.fq.gz > out.fa
 ```
-####
-`blastn -task blastn -num_descriptions 1 -num_alignments 1 -num_threads 64 -query rawdata_50K.fasta -db /location_to_blast_databases/nt -out rawdata_50K_blast.out`
+So for us, this will be:
+```
+seqtk seq -a SRR1946554_1_50k.fastq.gz > SRR1946554_1_50k.fa
+```
+
+Now that we have the reads in fasta format we can use them with BLAST.
+
+The BLAST command syntax for a nucleotide search that we will use is:
+```
+blastn -task blastn -num_descriptions 1 -num_alignments 1 -num_threads 2 -query SRR1946554_1_50k.fa -db /home/ubuntu/GBI-Bioinformatics-Softwares/BLAST/db/nt -out SRR1946554_1_50k_blast.out
+```
 
 This output file can directly be used in MEGAN, which has an ok GUI
 
