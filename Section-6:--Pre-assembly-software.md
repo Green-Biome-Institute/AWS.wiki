@@ -11,7 +11,7 @@
 6. You'll be able to trim sequencing data with specific quality parameters
 
 ## Subsampling our Data
-In order to save on time while doing this workshop, we will not need to use the entire data file. In order to just take the first 50,000 reads from the original file without unzipping it, we'll use the following three commands, `zcat`, `head`, and `>`. Before doing this, it's important to remember the format of a fastq file. Each entry in a fastq file looks like this:
+In order to save on time while doing this workshop, we will not need to use the entire data file. To just take the first 50,000 reads from the original file without unzipping it, we'll use the following three commands, `zcat`, `head`, and `>`. Before doing this, it's important to remember the format of a fastq file. Each entry in a fastq file looks like this:
 
 ```
 @SEQ_ID
