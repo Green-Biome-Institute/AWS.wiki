@@ -138,6 +138,9 @@ blastn -task blastn -num_descriptions 1 -num_alignments 1 -num_threads 2 -query 
 
 Since this can take a moment, the outputfile is already provided on S3. We will download it to our EC2 instance to simulate blast creating it for us. In order to download it, use the following command:
 
+```
+aws s3 cp s3://gbi-batch1-data/athal_workshop_data/SRR1946554_1_4k_blast.out .
+```
 
 Now, we can SCP this BLAST result file to our own computer. In order to do this, open up a second window of the CLI of your personal computer and, similar to the SSH command used to connect to the EC2 instance, use the SCP command to download results off of it (more detailed description of this process here: [https://github.com/Green-Biome-Institute/AWS/wiki/Section-6:-Interacting-with-Other-Computers-&-Virtual-Terminal-Sessions](https://github.com/Green-Biome-Institute/AWS/wiki/Section-6:-Interacting-with-Other-Computers-&-Virtual-Terminal-Sessions)). This looks like:
 
