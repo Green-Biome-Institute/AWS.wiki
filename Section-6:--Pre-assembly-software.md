@@ -136,7 +136,20 @@ The BLAST command syntax for a nucleotide search that we will use is:
 blastn -task blastn -num_descriptions 1 -num_alignments 1 -num_threads 2 -query SRR1946554_1_50k.fa -db /home/ubuntu/GBI-Bioinformatics-Softwares/BLAST/db/nt -out SRR1946554_1_50k_blast.out
 ```
 
-This output file can directly be used in MEGAN, which has an ok GUI
+Since this can take a moment, the outputfile is already provided on S3. We will download it to our EC2 instance to simulate blast creating it for us. In order to download it, use the following command:
+
+
+Now, we can SCP this BLAST result file to our own computer. In order to do this, open up a second window of the CLI of your personal computer and, similar to the SSH command used to connect to the EC2 instance, use the SCP command to download results off of it (more detailed description of this process here: [https://github.com/Green-Biome-Institute/AWS/wiki/Section-6:-Interacting-with-Other-Computers-&-Virtual-Terminal-Sessions](https://github.com/Green-Biome-Institute/AWS/wiki/Section-6:-Interacting-with-Other-Computers-&-Virtual-Terminal-Sessions)). This looks like:
+
+```
+scp -i [path/to/keypair.pem] ubuntu@ec2instance-ip-address:[path/to/blast/resultfile_blast.out] .
+```
+
+Now that you have the blast result file on your computer, open up MEGAN (if you need to download it, you can do so here: [https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/megan6/](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/megan6/)). 
+
+Under the `File` dropdown menu, select `Import from BLAST...` and then find and upload the blast result file you just downloaded from the EC2 instance. Click "Apply" and then wait for the program to finish. When it is done it will output a chart with a taxonomic analysis of the blast result.
+
+For further exploration of the MEGAN tool, check out the tutorial here: [https://software-ab.informatik.uni-tuebingen.de/download/public/tutorial-aug2021/DIAMOND+MEGAN-Tutorial-August-2021.pdf](https://software-ab.informatik.uni-tuebingen.de/download/public/tutorial-aug2021/DIAMOND+MEGAN-Tutorial-August-2021.pdf)
 
 ####
 
