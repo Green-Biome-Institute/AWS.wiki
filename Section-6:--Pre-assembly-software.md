@@ -147,7 +147,7 @@ scp -i [path/to/keypair.pem] ubuntu@ec2instance-ip-address:[path/to/blast/result
 
 Now that you have the blast result file on your computer, open up MEGAN (if you need to download it, you can do so here: [https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/megan6/](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/megan6/)). 
 
-Under the `File` dropdown menu, select `Import from BLAST...` and then find and upload the blast result file you just downloaded from the EC2 instance. Click "Apply" and then wait for the program to finish. When it is done it will output a chart with a taxonomic analysis of the blast result.
+Under the `File` dropdown menu, select `Import from BLAST...` and then find and upload the blast result file you just downloaded from the EC2 instance. Click `Apply` and then wait for the program to finish. When it is done it will output a chart with a taxonomic analysis of the blast result.
 
 For further exploration of the MEGAN tool, check out the tutorial here: [https://software-ab.informatik.uni-tuebingen.de/download/public/tutorial-aug2021/DIAMOND+MEGAN-Tutorial-August-2021.pdf](https://software-ab.informatik.uni-tuebingen.de/download/public/tutorial-aug2021/DIAMOND+MEGAN-Tutorial-August-2021.pdf)
 
