@@ -118,7 +118,7 @@ $ open *.html
 
 Clearly in this example, the reads have been trimmed and have a higher overall quality score now. This is still just test data, however, so bear in mind that it will not be perfect.
 
-## BLAST and MEGAN
+## BLAST
 
 In order to use BLAST, we will first need to transform our fastq datafile into fasta format. To do this we will use a command from the `seqtk` toolkit. From their [github](https://github.com/lh3/seqtk), we see that the syntax for this command looks like:
 ```
@@ -147,6 +147,8 @@ Now, we can SCP this BLAST result file to our own computer. In order to do this,
 ```
 scp -i [path/to/keypair.pem] ubuntu@ec2instance-ip-address:[path/to/blast/resultfile_blast.out] .
 ```
+
+## MEGAN
 
 Now that you have the blast result file on your computer, open up MEGAN (if you need to download it, you can do so here: [https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/megan6/](https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/informatik/lehrstuehle/algorithms-in-bioinformatics/software/megan6/)). 
 
