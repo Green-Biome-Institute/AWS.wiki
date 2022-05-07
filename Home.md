@@ -43,6 +43,7 @@
 - [Using the SRA toolkit for downloading SRA files](https://github.com/Green-Biome-Institute/AWS/wiki/Using-the-SRA-toolkit-for-downloading-SRA-files)
 - [SNS messages for alerts](https://github.com/Green-Biome-Institute/AWS/wiki/SNS-messages)
 - [Walkthrough of assembly pipeline](https://github.com/Green-Biome-Institute/AWS/wiki/Analysis-pipeline:-From-scratch-to-assembled-genome-on-AWS)
+- [Checking what old AWS EBS snapshots contain (and deleting them)](https://github.com/Green-Biome-Institute/AWS/wiki/Checking-to-see-what-is-in-old-AWS-EBS-Snapshots)
 
 
 ### Genome Assembly! 
