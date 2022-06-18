@@ -67,7 +67,7 @@ scp -i /Users/flintmitchell/AWS_keypairs/flints-keypair-1.pem local_path_to_data
 ```
 8. Assemble your genome with Flye! Here's an example for oxford nanopore data of Lambda Phage: 
 ```
-flye --nano-raw /home/ubuntu/lambda-ont-data/fastq_runid_5dd3f31631aaf8b094e6dfd522b916c92d81e5a c_0.fastq --genome-size 48502 --out-dir ~/lambda-ont-flye-results/ --threads 4 
+flye --nano-raw /home/ubuntu/lambda-ont-data/fastq_runid_5dd3f31631aaf8b094e6dfd522b916c92d81e5a/c_0.fastq --genome-size 48502 --out-dir ~/lambda-ont-flye-results/ --threads 4 
 ```
 9. Downloading your results.
   - Results from Flye are saved in the folder that you direct it to with the flag `--out-dir [folder-name]`. We can once again use the scp command from step 8 (with a slight change) to copy the results to our local storage. We will also use the flag `-r`, which will copy through all the files in a given folder recursively (2 flags can be sent together, so `-r` and `-i` will be `-ri` [note, not `-ir`, order matters]) scp, -ir, keypair, results-on-ec2-instance, local file:
