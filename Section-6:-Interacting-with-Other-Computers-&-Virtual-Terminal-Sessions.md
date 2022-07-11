@@ -41,8 +41,8 @@ Let’s do an example of this. I have a program on my EC2 instance that you will
 
 To start, the keypair for my EC2 instance is the same as for yours, so you already have that information (it’s the same path and file as you used in the SSH command to re-log onto your EC2 instance earlier in this section. 
 
-Next, we need the path to the file on my computer. My username is also `ubuntu` and my hostname address is `ec2-xx-xx-xxx-xxx.us-west-2.compute.amazonaws.com` (this will change...). 
-The path to the file is `~/example6/endlesscounting.sh`
+Next, we need the path to the file on my computer. My username is also `ubuntu` and my hostname address is `ec2-xx-xx-xxx-xxx.us-west-2.compute.amazonaws.com` (I will give you this address in class. If you are doing this on your own you can skip this step, just try to understand the concept). 
+The path to the file is `~/ex5-dir/endlesscounting.sh`
 
 Lastly, let’s just put it into your home directory, which is `~/`
 
