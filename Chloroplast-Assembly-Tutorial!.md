@@ -225,6 +225,8 @@ Let’s download the images and give them a look.
 
 Within them, you can see a series of annotations pointing out genes that code for ribosomal proteins, NADH dehydrogenases, RNA polymerases, ATP synthases, and more! 
 
+It's worth giving a look at the annotations provided by the paper we took the data from, which used substantially more data (had more coverage) to see what our annotations could possibly look like if we, too, used all the data: [https://gatesopenresearch.org/articles/2-41/v1](https://gatesopenresearch.org/articles/2-41/v1)
+
 Hopefully this has helped you connect the dots between the files containing just a bunch of A’s C’s G’s and T’s, the command line, a whole bunch of software tools, and the actual biology that they can help us understand. 
 
 Sources:
