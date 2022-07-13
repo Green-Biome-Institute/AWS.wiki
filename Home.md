@@ -12,6 +12,7 @@
 
 - [Command Line Tutorials!](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
 - [Amazon Web Services Tutorials!](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
+- [Chloroplast Assembly Tutorial!]
 
 ### Informational Content:
 
