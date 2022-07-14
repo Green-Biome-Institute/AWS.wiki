@@ -68,7 +68,7 @@ To use jellyfish we can use the following commands:
 
 Then when that finishes:
 
-`jellyfish histo arabidopsis21.jf > arabidopsis21_full.histo`
+`jellyfish histo arabidopsis21.jf > arabidopsis21.histo`
 
 ## Plotting with R
 
