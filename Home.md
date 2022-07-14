@@ -13,7 +13,7 @@
 - [Command Line Tutorials!](https://github.com/Green-Biome-Institute/AWS/wiki/The-Command-Line-Tutorial-(For-Scientists!))
 - [Amazon Web Services Tutorials!](https://github.com/Green-Biome-Institute/AWS/wiki/Amazon-Web-Services-Tutorials-(For-Scientists)!)
 - [Chloroplast Assembly Tutorial!](https://github.com/Green-Biome-Institute/AWS/wiki/Chloroplast-Assembly-Tutorial!)
-
+- [Trimming, Filtering, Genome Size Estimation](https://github.com/Green-Biome-Institute/AWS/wiki/Trimming,-Filtering,-Genome-Size-Estimation)
 ### Informational Content:
 
 - [Introduction to Amazon Web Services (AWS)](https://github.com/Green-Biome-Institute/AWS/wiki/Introduction-to-Amazon-Web-Services-(AWS)) 
