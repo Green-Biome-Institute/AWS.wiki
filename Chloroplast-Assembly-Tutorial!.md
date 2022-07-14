@@ -131,7 +131,7 @@ Here we can see that the output of our assembly was just 3 contigs! That means t
 
 One way of looking at these contigs is to look at the .gfa file, which is the format that stands for Graphical Fragment Assembly. In this context, this filetype is used to catalog genetic sequences and their overlap or relationship to each other (meaning are they touching, could they be close to each other with a gap, etc.). In order to view this file, lets turn it into a png picture using the software Bandage. Use the following command:
 
-Bandage image assembly_graph.gfa sweetpotatogfa.png
+`Bandage image assembly_graph.gfa sweetpotatogfa.png`
 
 Oh no! Another software not available to us. In order to download and install this one, we will go about it a slightly different way than we did before. Instead of using `pip`, we are going to download the software from their github and then install it ourselves. This is fairly common to have to do for many 3rd party softwares. Follow these instructions:
 
