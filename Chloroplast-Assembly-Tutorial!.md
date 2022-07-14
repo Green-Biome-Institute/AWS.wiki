@@ -177,6 +177,40 @@ Next, lets us the short reads (Illumina) to generate another assembly. For this,
 You will see an error message appear, but don’t worry about it, the software will still function well enough for us in this case. It is because ABySS expects mate-pair reads, and we are only giving it a single read. Because of this, the software is unable to generate what are called scaffolds. Fortunately, since this is a simple genome assembly problem with a very small reference genome for the chloroplast at 160Kb (instead of Gb), we do not need these scaffolds.
 
 
+## Polishing the long read assembly with short reads (BWA, Samtools, Pilon)
+
+Alright! So we have a long read assembly and a short read assembly. We will compare those in a bit. Before that, however, let's generate one more assembly, this time using both the long-read assembly we have already created and the high quality short reads. In order to do this we will use a couple different softwares. The first is BWA, which allows us to map align our short-read data to our long-read assembly (identifying the location of those reads on the assembly). Then we will play around with the format of this alignment so that the polishing tool, Pilon, can receieve the long-read assembly and the alignments of the short-read data to it and try to correct the long read assembly using it. 
+
+First, use the following command:
+
+`bwa index assembly.fasta`
+
+Then let's copy the short reads to our current directory:
+
+`cp ~/seqdata/sweet-potato-chloroplast-illumina-reduced.fastq .`
+
+Next we have a command that creates the alignment between the short reads and the long-read assembly:
+
+`bwa mem assembly.fasta ../../../seqdata/sweet-potato-chloroplast-illumina-reduced.fastq > aln-se.sam`
+
+After this we need to convert the output file (which is the `.sam` file) into something thats easier for the computer to read. The SAM file is human-readable and less efficient, where as the BAM file is in binary:
+
+`samtools view -S -b aln-se.sam > aln-se.bam`
+
+Then we have to do some further editing to this BAM file with the following two commands:
+
+`samtools sort aln-se.bam -o aln-se.sorted.bam`
+
+and
+
+`samtools index aln-se.sorted.bam`
+
+And finally we are ready to do the actual polishing of our long read assembly with the short reads using `pilon`:
+
+`java -Xmx12G -jar pilon-1.24.jar --genome assembly.fasta --bam aln-se.sorted.bam`
+
+Nice job! Let's see what happened!
+
 ## Check quality of assemblies (QUAST)
 
 Alright, let’s look at these assemblies that we just generated! First, to make this easier, please copy the assembly result files to your home directory. To do this, navigate to the directory where each file is and use the following commands:
@@ -197,7 +231,11 @@ And
 
 `quast.py -o illumina-chloroplast-assembly --est-ref-size 160000 --min-contig 100 spotato-chloroplast-k50-071422-unitigs.fa`
 
-Let’s now read the report of our two assemblies:
+And
+
+`quast.py -o polished-assembly --est-ref-size 160000 --min-contig 100 pilon.fasta`
+
+Let’s now read the report of our three assemblies:
 
 `cat illumina-chloroplast-assembly/report.txt`
 
@@ -205,7 +243,11 @@ And
 
 `cat nanopore-chloroplast-assembly/report.txt`
 
-We can see a couple of differences between these two assemblies. Firstly, our short-read assembly has 20 contigs, where the long-read assembly has 3! This is because it is more difficult (and sometimes impossible) to connect gaps where you don’t have enough coverage or through repetitive genetic sequences that are too long for the short reads to cross. Another note to mention, is that the total length for each of the assemblies is very different. 
+And 
+
+`cat polished-assembly/report.txt`
+
+We can see a couple of differences between these two assemblies. Firstly, our short-read assembly has 20 contigs, where the long-read assembly has 3! This is because it is more difficult (and sometimes impossible) to connect gaps where you don’t have enough coverage or through repetitive genetic sequences that are too long for the short reads to cross. Another note to mention, is that the total length for each of the assemblies is very different. Also, we can see that in the polished assembly, our total length and longest contigs are larger than that of the unpolished, long-read assembly. Let's brainstorm why this could be...
 
 Next, we will annotate this long read assembly to see if we found any genes in the chloroplast we put together!
 
