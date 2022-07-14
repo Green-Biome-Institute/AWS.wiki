@@ -62,7 +62,7 @@ where L is the genome length
 
 Let's take the sequencing data file that we have and use a program established for counting k-mers called jellyfish. For this example, we are just going to use the nanopore data to make it simple because I will be giving you a result from the entire dataset afterwards.
 
-To use jellyfish we can use the following commands:
+To use jellyfish to count the k-mers of size 21 in, we can use the following commands:
 
 `jellyfish count -m 21 -o arabidopsis21.jf -C -s 4000M -t 4 SRR11968809_pass_trimmed_10k.fq`
 
