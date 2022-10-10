@@ -79,6 +79,20 @@ In order to copy multiple files with similar names you can use wild cards and do
 
 
 
+## How do we store data at the GBI?
+
+Since the hope is that if you are reading this page you will be doing analysis work for the GBI! That means you will be generating results of some sort. In order to help you store these results on our S3, here is an overview of the structure of our S3 infrastructure.
+
+We have 4 main buckets of information. These consist of:
+- `gbi-raw-data` This is where we store the sequencing data for the rare and endangered plants that the GBI is working with. There is no student access to store or edit any files in this bucket as this data is sensitive. These files _can_ be copied and worked with, just not edited in any way. For any files that you feel should be stored in this bucket, please talk to your professor. Within this bucket you will find a folder for every single plant that we have data on. Inside of each folder will have that plants corresponding raw sequencing data (or any other relevant data files.
+- `gbi-analysis` This bucket has a similar structure as the `gbi-raw-data` bucket, with one folder for each plant. Instead of containing the raw data associated with that plant, these folders will instead have all analysis results. Most students will also not have access to edit files within this bucket. If you are doing work that will generate files that you think should be stored here, please ask your professor.
+- `gbi-faculty-projects` and `gbi-student-projects` These two buckets will have folders within them respective to students or faculty who are doing analysis work on the GBI AWS account. If you are a student and you have been given permission to store data on our AWS account, please create a folder with you name on it inside of the `gbi-student-projects` bucket and store your data and results there. 
+
+It is worth looking in the `gbi-analysis` bucket to see how we organize results within the plant analysis files. You will likely see folders that contain information that is very specific to whatever experiment or analysis is being done. This might include folder names with the software name being tested, certain variables that are being changed, dates, plant names, the type of analysis (assembly vs annotation for example), etc. Please be very descriptive when storing your data and do not be afraid to use lots of folders to create good organization. It will save you lots of time in the future (and potentially save your entire project if you end up needing to go back and see what you did or re-do analysis work!)
+
+
+
+
 ***
 
 
