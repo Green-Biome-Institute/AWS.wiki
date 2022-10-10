@@ -39,6 +39,7 @@
   - Creating S3 buckets
   - Uploading data
   - CLI commands
+  - How do we store data at the GBI?
 - [Filetypes and File Compression](https://github.com/Green-Biome-Institute/AWS/wiki/Filetypes-and-File-Compression)
 - [Having processes continue to run after leaving the command line interface / terminal.](https://github.com/Green-Biome-Institute/AWS/wiki/Multiplexing-terminals-so-that-programs-run-in-the-background)
 - [Using the SRA toolkit for downloading SRA files](https://github.com/Green-Biome-Institute/AWS/wiki/Using-the-SRA-toolkit-for-downloading-SRA-files)
