@@ -2,8 +2,7 @@
 
 ## Assembly Tutorial with a Chloroplast Genome:
 
-Genome assembly is the process of joining together fragments of DNA sequences into larger pieces, called contigs. The larger goal is for a contig to represent an entire chromosome, however for most sequencing projects, that is an extremely lofty (and currently unachievable goal).
-Genome assembly is the process of joining together DNA sequencing fragments into longer pieces, ideally up to chromosome lengths. Currently, most reads are from Illumina (short), PacBio (long) or Oxford Nanopore (long and extra-long).
+Genome assembly is the process of joining together fragments of DNA sequences into larger pieces, called contigs. The larger goal is for a scaffold to represent an entire chromosome, however for most sequencing projects, that is an extremely lofty (and currently unachievable goal). Currently, most reads are from Illumina (short), PacBio (long) or Oxford Nanopore (long and extra-long).
 
 Plant genomes are notoriously difficult to assemble because of their often very large size (gigabases!), highly repetitive content, and ploidy Knowing that, we will first try to do a genome assembly for a smaller data set - the plant chloroplast genome - a single circular chromosome which is typically about 160,000 base pairs (kilobases). 
 
