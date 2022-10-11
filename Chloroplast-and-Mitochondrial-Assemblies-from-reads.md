@@ -8,7 +8,7 @@ The general command looks like:
 
 Command:
 ```
-get_organelle_from_reads.py -1 myfastq_01.fastq.gz -2 myfastq_02.fastq.gz -t [number of desired threads] -o [desired output directory name] -F [plant organelle database name] -R [seed value] -k [desired k-mer value or series of k-mer values] -s [custom seed database, if necessary]
+get_organelle_from_reads.py -1 [first FASTQ file] -2 [second FASTQ file] -t [number of desired threads] -o [desired output directory name] -F [plant organelle database name] -R [seed value] -k [desired k-mer value or series of k-mer values] -s [custom seed database, if necessary]
 ```
 
 Now for examples:
