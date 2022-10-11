@@ -1,5 +1,6 @@
+[Go back to GBI AWS Wiki](https://github.com/Green-Biome-Institute/AWS/wiki)
 
-## Chloroplast Assembly:
+## Assembly Tutorial with a Chloroplast Genome:
 
 Genome assembly is the process of joining together fragments of DNA sequences into larger pieces, called contigs. The larger goal is for a contig to represent an entire chromosome, however for most sequencing projects, that is an extremely lofty (and currently unachievable goal).
 Genome assembly is the process of joining together DNA sequencing fragments into longer pieces, ideally up to chromosome lengths. Currently, most reads are from Illumina (short), PacBio (long) or Oxford Nanopore (long and extra-long).
