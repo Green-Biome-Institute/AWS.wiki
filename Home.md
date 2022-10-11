@@ -47,6 +47,7 @@
 - [Walkthrough of assembly pipeline](https://github.com/Green-Biome-Institute/AWS/wiki/Analysis-pipeline:-From-scratch-to-assembled-genome-on-AWS)
 - [Estimating what k-mer parameter to use for a de bruijn graph based assembly (ABySS, Soapdenovo, Velvet)](https://github.com/Green-Biome-Institute/AWS/wiki/Estimating-what-k-mer-parameter-to-use-for-a-de-bruijn-graph-based-assembly-(ABySS,-Soapdenovo,-Velvet))
 - [Checking what old AWS EBS snapshots contain (and deleting them)](https://github.com/Green-Biome-Institute/AWS/wiki/Checking-to-see-what-is-in-old-AWS-EBS-Snapshots)
+- [Chloroplast and Mitochondrial Assemblies from reads](https://github.com/Green-Biome-Institute/AWS/wiki/Chloroplast-and-Mitochondrial-Assemblies-from-reads)
 
 
 ### Genome Assembly! 
