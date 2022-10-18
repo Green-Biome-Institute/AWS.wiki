@@ -39,15 +39,22 @@ For copying from your computer to the remote computer host, just flip the last t
 
 Let’s do an example of this. I have a program on my EC2 instance that you will need to copy onto your own! Let’s figure out how to get that file.
 
-To start, the keypair for my EC2 instance is the same as for yours. It’s the same file as you used in the SSH command to log onto your EC2 instance earlier in this section. I have place a copy of this file in the `~/extra/` directory on your EC2 instance. The path to this keypair file is `~/ex5-dir/GBI-Bioinformatics-Class.pem.sh`.
+To start, the keypair for my EC2 instance is the same as for yours. It’s the same file as you used in the SSH command to log onto your EC2 instance earlier in this section. I have placed a copy of this file in the `~/ex5-dir/` directory on your EC2 instance. You'll see two keypair files in there, so make sure to choose the right one. It is named `GBI-Bioinformatics-Class.pem.sh`. Therefore the path to this keypair file is:
 
-Next, we need the path to the file on my computer. My username is also `ubuntu` and my hostname address is `ec2-xx-xx-xxx-xxx.us-west-2.compute.amazonaws.com` (I will give you this address in class. If you are doing this on your own you can skip this step, just try to understand the concept). 
+`~/extra/GBI-Bioinformatics-Class.pem.sh`
 
-Lastly, let’s just put it into your personal directory that you created on the home directory, which is `~/[your-directory-name]/`
+Next, we need the path to the file on my computer. We can use the following information to create that path:
+- My username is also `ubuntu` 
+- My hostname address is `ec2-xx-xx-xxx-xxx.us-west-2.compute.amazonaws.com` (I will give you this address in class. If you are doing this on your own you can skip this step, just try to understand the concept). 
+- The path to the file I want you to copy from my EC2 instance is `~/extra/endlesscounting.sh`
+
+Lastly, let’s just put it into your personal directory that you created on the home directory, which is 
+
+`~/[your-directory-name]/`
 
 Putting that all together, we get something like:
 
-`scp -i ~/ex5-dir/GBI-Bioinformatics-Class.pem.sh ubuntu@ec2-xx-xx-xxx-xxx.us-west-2.compute.amazonaws.com:~/example6/endlesscounting.sh ~/[your-directory-name]/ ~/[your-directory-name]/`
+`scp -i ~/extra/GBI-Bioinformatics-Class.pem.sh ubuntu@ec2-xx-xx-xxx-xxx.us-west-2.compute.amazonaws.com:~/extra/endlesscounting.sh ~/[your-directory-name]/`
 
 And there you go! You’ve successfully created a secure connection from your EC2 instance to mine and copied a file from it to your home directory.
 
