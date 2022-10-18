@@ -39,9 +39,7 @@ For copying from your computer to the remote computer host, just flip the last t
 
 Let’s do an example of this. I have a program on my EC2 instance that you will need to copy onto your own! Let’s figure out how to get that file.
 
-To start, the keypair for my EC2 instance is the same as for yours. It’s the same file as you used in the SSH command to log onto your EC2 instance earlier in this section. I have place a copy of this file in the `~/extra/` directory on your EC2 instance. The path to this is `~/extra/
-
-The path to this keypair file is `~/ex5-dir/GBI-Bioinformatics-Class.pem.sh`
+To start, the keypair for my EC2 instance is the same as for yours. It’s the same file as you used in the SSH command to log onto your EC2 instance earlier in this section. I have place a copy of this file in the `~/extra/` directory on your EC2 instance. The path to this keypair file is `~/ex5-dir/GBI-Bioinformatics-Class.pem.sh`.
 
 Next, we need the path to the file on my computer. My username is also `ubuntu` and my hostname address is `ec2-xx-xx-xxx-xxx.us-west-2.compute.amazonaws.com` (I will give you this address in class. If you are doing this on your own you can skip this step, just try to understand the concept). 
 
