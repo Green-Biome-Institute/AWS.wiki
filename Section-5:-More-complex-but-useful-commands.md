@@ -265,7 +265,17 @@ Another command for this purpose is `curl`.
 ### `tar`, `gzip`, `zip`
 
 
-Many times, when you download a file, there will actually be many files within it that have been compressed into that one file. You may have seen this before with “zipped” files. There are a variety of different types of these compressed files. This will be denoted at the end of the file with `.filetype`. One of the most common is `.tar` To open / uncompress a `.tar` file, you use the `tar` command! For example, navigate back into your home directory, then into the directory `ex4-folder` (use the `cd` command!), and then list the contents. You will see there are some files in here, one with the `.tar` file extension, one with the `.zip`, and one with `tar.gz`. Let’s open all of them.
+Many times, when you download a file, there will actually be many files within it that have been compressed into that one file. You may have seen this before with “zipped” files. There are a variety of different types of these compressed files. This will be denoted at the end of the file with `.filetype`. One of the most common is `.tar` To open / uncompress a `.tar` file, you use the `tar` command! For example, navigate back into your home directory. You will see the next example in `ex4-dir`. Before we go into that, let's each make a copy of this directory for our own use, so as to not mess with that of the other student on this EC2 instance. 
+
+Use the following command, but replacing [your-initials] with your name or initials:
+
+`cp ex4-dir ex4-dir-[your-initials]`
+
+For example for me, I will use 
+
+`cp ex4-dir ex4-dir-FM`
+
+Now enter the directory `ex4-dir-[your-initials]` that you just made (use the `cd` command!), and then list the contents. You will see there are some files in here, one with the `.tar` file extension, one with the `.zip`, and one with `tar.gz`. Let’s open all of them.
 
 First using `tar`:
 
