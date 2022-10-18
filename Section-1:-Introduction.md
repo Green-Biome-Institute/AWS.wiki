@@ -39,7 +39,9 @@ Second, because once we’ve logged onto AWS, we will not have the graphical des
 
 ### Example 1
 
-First, everyone needs to log into an EC2 instance. This means finding the command line interface on your computer and opening it up. You will then copy the command given to you with the correct EC2 instance name.
+First, everyone needs to log into an EC2 instance. This means finding the command line interface on your computer and opening it up. On Windows it is called PowerShell. You will then copy the command given to you with the correct EC2 instance name. The command will look like this:
+
+`ssh -i ~/Desktop/GBI-Bioinformatics-Class.pem ubuntu@[your-IP-Address]`
 
 For the live teaching of this module, commands will be sent out at the beginning of the session. For attempting this on your own, you must contact your teacher / PI to set up an EC2 instance for you work on. They will give you a command that will log you into the EC2 instance
 
