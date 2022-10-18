@@ -196,14 +196,14 @@ One other cool thing we can do is go search and change files without having to g
 
 For example, looking at our original data file in this example, let’s imagine that instead of having it read “Oct” in the date, we need it to use the full month for some sort of documentation purpose. Instead of going into our data.csv file in the `nano` editor and editing every “Oct” (I’m fairly confident you don’t want to do this on a file with 10,000 data entries, right?), we can use the `sed` command to just look for the word “Oct” and replace it with “October”! The syntax for this command looks like:
 
-`sed ‘s/[text-to-search-for]/[text-to-replace-with]/’ [file-to-edit] > [new-file-with-edits]`
+`sed ‘s/[text-to-search-for]/[text-to-replace-with]/’ [file-to-edit] > [new-file-with-edits_your-initials]`
 
-So for this example we will use:
+So using my initials, FM, for this example we will use:
 ```
-$ sed 's/Oct/October/' data.csv > edited.csv
-$ cat edited.csv
+$ sed 's/Oct/October/' data.csv > edited_FM.csv
+$ cat edited_FM.csv
 ```
-Now when we read the newly created file `edited.csv`, it is an exact copy of  `data.csv`, but all of the locations with “Oct” have been changed to “October". 
+Now when we read the newly created file `edited_FM.csv`, it is an exact copy of  `data.csv`, but all of the locations with “Oct” have been changed to “October". 
 
 Note: This exact command will actually only change the first “Oct” to “October” on each line. There are more options for `sed` to use for changing every occurrence of the pattern you want to replace, inserting or deleting text, etc. Read the `man` page if you’re more interested!
 Downloading software and information
