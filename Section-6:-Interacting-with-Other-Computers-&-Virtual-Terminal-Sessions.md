@@ -56,12 +56,12 @@ Putting that all together, we get something like:
 
 `scp -i ~/extra/GBI-Bioinformatics-Class.pem.sh ubuntu@ec2-xx-xx-xxx-xxx.us-west-2.compute.amazonaws.com:~/extra/endlesscounting.sh ~/[your-directory-name]/`
 
-And there you go! You’ve successfully created a secure connection from your EC2 instance to mine and copied a file from it to your home directory.
+And there you go! You’ve successfully created a secure connection from your EC2 instance to mine and copied a file from it to your personal directory.
 
 ## Force Exiting Programs
 ### `(Control + c)`
 
-Let’s now use that file to show how we can force exit programs. The name of the file is `endlesscounting.sh`, I wonder what it does? Let’s try it out. Navigate to your home directory and execute the program:
+Let’s now use that file to show how we can force exit programs. The name of the file is `endlesscounting.sh`, I wonder what it does? Let’s try it out. Navigate to your personal directory and execute the program:
 ```
 $ cd ~
 $ ./endlesscounting.sh
