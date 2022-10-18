@@ -27,7 +27,7 @@ Before continuing on, we are going to log out of the EC2 instance and re-log in,
 
 This will log you out of the ec2 instance and move you back to your own physical computer. From here, we can log back in using the command given in example 1:
 
-`ssh -i ~/Desktop/GBI/AWS/AWS_keypairs/r5large-gbi-keypair.pem ubuntu@IP-Address`
+`ssh -i ~/Desktop/GBI-Bioinformatics-Class.pem ubuntu@[your-IP-Address]`
 
 Now, before typing anything, let’s just look at the information given to us. When logging onto an AWS instance, we get a whole bunch of information:
 
