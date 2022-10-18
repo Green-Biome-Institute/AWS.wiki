@@ -135,15 +135,15 @@ Now how do we find out what is in this home directory? Use the command `ls`, whi
 ## Changing directories
 You can see that there are a bunch of files and folders already on this computer within your home directory. Now how do we access them if we can’t click on them with our computer mouse or touchpad? We use the command `cd`, which is short for _“change directory”_. Try the following command:
 
-`$ cd ex1-folder/`
+`$ cd ex1-dir/`
 
-Your CLI has now changed to the subdirectory `ex1-folder`. Let’s list the contents of this directory:
+Your CLI has now changed to the subdirectory `ex1-dir`. Let’s list the contents of this directory:
 
 `$ ls`
 
 You can see the two files that we used at the beginning of this training module, count.sh and multi-variable-assembly.sh. Let’s try using them again. Use the same command as we did before for the count.sh file:
 
-`$ ./ex1-folder/count.sh`
+`$ ./ex1-dir/count.sh`
 
 But wait, why isn’t it working now? Let’s look at a change that happened to our command prompt. Instead of reading 
 
@@ -151,13 +151,13 @@ But wait, why isn’t it working now? Let’s look at a change that happened to 
 
 it is now showing 
 
-`(base) ubuntu@ip-172-31-52-167:~/ex1-folder$`
+`(base) ubuntu@ip-172-31-52-167:~/ex1-dir$`
 
-This is because by using `cd`, we changed our current directory to _“ex1-folder”_. To confirm this, let’s use the “pwd” again:
+This is because by using `cd`, we changed our current directory to _“ex1-dir”_. To confirm this, let’s use the “pwd” again:
 
 `$ pwd`
 
-The output is no longer `/home/ubuntu`. It is now `/home/ubuntu/ex1-folder`. Let’s look at the command we used to execute the count.sh file beforehand: “$ ./ex1-folder/count.sh” Within this command, we are executing the file `count.sh` within the directory `ex1-folder`. But we are already in the ex1-folder after changing our directory! That means we can immediately access the count.sh from within the directory we are currently in. In order to do that, we’ll take `ex1-folder/` out of the command and try again:
+The output is no longer `/home/ubuntu`. It is now `/home/ubuntu/ex1-dir`. Let’s look at the command we used to execute the count.sh file beforehand: “$ ./ex1-dir/count.sh” Within this command, we are executing the file `count.sh` within the directory `ex1-dir`. But we are already in the ex1-dir after changing our directory! That means we can immediately access the count.sh from within the directory we are currently in. In order to do that, we’ll take `ex1-dir/` out of the command and try again:
 
 `$ ./count.sh`
 
