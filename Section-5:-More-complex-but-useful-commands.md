@@ -269,11 +269,11 @@ Many times, when you download a file, there will actually be many files within i
 
 Use the following command, but replacing [your-initials] with your name or initials:
 
-`cp ex4-dir ex4-dir-[your-initials]`
+`cp -r ex4-dir ex4-dir-[your-initials]`
 
 For example for me, I will use 
 
-`cp ex4-dir ex4-dir-FM`
+`cp -r ex4-dir ex4-dir-FM`
 
 Now enter the directory `ex4-dir-[your-initials]` that you just made (use the `cd` command!), and then list the contents. You will see there are some files in here, one with the `.tar` file extension, one with the `.zip`, and one with `tar.gz`. Let’s open all of them.
 
