@@ -117,7 +117,7 @@ The long read assembly we are doing will use a software called `flye`, which use
 
 First, let’s start with the long read assembly with the following command:
 
-`flye --genome-size 160000 --nano-raw sweet-potato-chloroplast-nanopore-reduced.fastq -t 16 --out-dir sweet-potato-chloroplast-ont-assembly-071322`
+`flye --genome-size 160000 --nano-raw sweet-potato-chloroplast-nanopore-reduced.fastq -t 1 --out-dir sweet-potato-chloroplast-ont-assembly-102522`
 
 Great!
 
