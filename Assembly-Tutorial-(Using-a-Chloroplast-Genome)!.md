@@ -207,6 +207,8 @@ and
 
 And finally we are ready to do the actual polishing of our long read assembly with the short reads using `pilon`:
 
+`wget https://github.com/broadinstitute/pilon/releases/download/v1.24/pilon-1.24.jar`
+
 `java -Xmx12G -jar pilon-1.24.jar --genome assembly.fasta --bam aln-se.sorted.bam`
 
 Nice job! Let's see what happened!
