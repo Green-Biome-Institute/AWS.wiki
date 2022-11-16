@@ -30,5 +30,6 @@ get_organelle_from_reads.py -1 GBI-2_Cmolli_S78_R1_001_val_1.fq.gz -2 GBI-2_Cmol
 
 To see an example of running these three commands above in one script that eventually stops the EC2 instance you are running it on, check out the following bash script: [https://github.com/Green-Biome-Institute/AWS/blob/master/get_organelles.sh](https://github.com/Green-Biome-Institute/AWS/blob/master/get_organelles.sh)
 
-citation:
+Citations:
+
 Freudenthal, J.A., Pfaff, S., Terhoeven, N. et al. A systematic comparison of chloroplast genome assembly tools. Genome Biol 21, 254 (2020). [https://doi.org/10.1186/s13059-020-02153-6](https://doi.org/10.1186/s13059-020-02153-6)
