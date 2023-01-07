@@ -13,6 +13,12 @@ I am using a program called `dstat` to output the current CPU and Memory usage a
 Then, edit the following lines (I found this [here](https://bugs.launchpad.net/ubuntu/+source/dstat/+bug/1905665)):
 Edit /usr/bin/dstat and change lines 547 and 552
 
+You can do this by using (be careful with sudo):
+
+```
+sudo vim ~/../../usr/bin/dstat
+```
+
 Change line 547 to:
 ```
    if isinstance(self.val[name], (tuple, list)):
