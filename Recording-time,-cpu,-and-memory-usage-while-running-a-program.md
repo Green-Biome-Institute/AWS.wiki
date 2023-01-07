@@ -19,7 +19,7 @@ You can do this by using (be careful with sudo):
 sudo vim ~/../../usr/bin/dstat
 ```
 
-Change line 547 to:
+Change line 547 to (you can type 547 then press "j" in vim to navigate 547 lines down):
 ```
    if isinstance(self.val[name], (tuple, list)):
 ```
@@ -28,6 +28,31 @@ Change line 552 to:
    elif isinstance(self.val[name], str):
 ```
 
+Done correctly the function "showcsv" will look like:
+```
+    def showcsv(self):
+        def printcsv(var):
+            if var != round(var):
+                return '%.3f' % var
+            return '%d' % int(round(var))
+
+        line = ''
+        for i, name in enumerate(self.vars):
+            if isinstance(self.val[name], (tuple, list)):
+            #if isinstance(self.val[name], types.ListType) or isinstance(self.val[name], types.TupleType):
+                for j, val in enumerate(self.val[name]):
+                    line = line + printcsv(val)
+                    if j + 1 != len(self.val[name]):
+                        line = line + char['sep']
+            elif isinstance(self.val[name], str):
+            #elif isinstance(self.val[name], types.StringType):
+                line = line + self.val[name]
+            else:
+                line = line + printcsv(self.val[name])
+            if i + 1 != len(self.vars):
+                line = line + char['sep']
+        return line
+```
 
 To do this, we will need to set up a bash script with two functions. One will be for the software you want to run and one will be for the monitoring. You can also find the below script in the code section of this Github repository.
 
