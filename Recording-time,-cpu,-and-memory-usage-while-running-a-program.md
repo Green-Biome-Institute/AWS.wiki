@@ -54,6 +54,27 @@ Done correctly the function "showcsv" will look like:
         return line
 ```
 
+To check that it worked, enter 
+```
+dstat
+```
+
+And you will get an output something like:
+```
+(base) ubuntu@ip-172-31-60-231:~/APACI$ dstat
+You did not select any stats, using -cdngy by default.
+--total-cpu-usage-- -dsk/total- -net/total- ---paging-- ---system--
+usr sys idl wai stl| read  writ| recv  send|  in   out | int   csw 
+  1   1  96   2   0|1125k   73M|   0     0 |   0     0 |  12k 5455 
+  0   0 100   0   0|   0     0 | 104B  790B|   0     0 |  58    82 
+  0   0 100   0   0|   0     0 | 228B  486B|   0     0 |  29    38 
+  0   0 100   0   0|   0     0 |  52B  342B|   0     0 |  30    38 
+  0   0 100   0   0|   0     0 |  52B  342B|   0     0 |  25    37 
+  0   0 100   0   0|   0     0 |  52B  342B|   0     0 |  59    81 
+  0   0 100   0   0|   0     0 |  52B  342B|   0     0 |  22    34
+```
+That will keep going until you force exit the program (CONTROL + C)
+
 To do this, we will need to set up a bash script with two functions. One will be for the software you want to run and one will be for the monitoring. You can also find the below script in the code section of this Github repository.
 
 ```
