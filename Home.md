@@ -1,4 +1,4 @@
-## Welcome to the AWS wiki!
+## Welcome to the GBI AWS wiki!
 
 ### Here you will find information on the following:
 1) Using Amazon Web Services for the purpose of genome assembly,
